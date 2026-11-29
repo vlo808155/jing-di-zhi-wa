@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】
+# 无期迷途丨三体 联动主题活动——「群星终将应答」
 
-> 来源：哔哩哔哩热门 · 排名：第 17 位 · 热度：599557 · 分类：手机游戏 · 更新：2026-11-29T06:56:02+08:00
+> 来源：哔哩哔哩热门 · 排名：第 17 位 · 热度：280849 · 分类：手机游戏 · 更新：2026-11-29T11:28:17+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】”位列第 17 位，公开热度指标为 599557，榜单分类为“手机游戏”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“无期迷途丨三体 联动主题活动——「群星终将应答」”位列第 17 位，公开热度指标为 280849，榜单分类为“手机游戏”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：当一个角色在剧情里已经天下无敌了，让人觉得什么敌人他们都能解决，那戏剧的张力从何而来？ 《芙莉莲》和《罗小黑》这两个作品，对这个问题给出了截然不同，但堪称教科书级别的答案。《芙莉莲》使用的是叙事学上我们称之为“戏剧性反讽”的手法，而《罗小黑》则是用机制去制造难题。 那这两种手法是如何起作用的？以及为什么强大的力量，有时候甚至会带来困境。
+来源公开摘要显示：无期迷途丨三体「群星终将应答」联动主题活动12月9日开启 活动影像&gt;&gt;传输成功 ■影像坐标 [未知区域] ■收件者 [MBCC管理局局长] ■解锁等级 [最高机密] ✨本次联动主题曲改编自电视剧《三体》经典配乐《跟太阳系说再见》。 ■原曲作者：祝乾亮 ■原曲版权人：祝乾亮 ■编曲：Antonio Ibrahine@Glissando Music ■原曲著作权管理方：三体宇宙 ■录音版权人：自意网络 ▼游戏下载地址：https://www.biligame.com/detail/?id=10711
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [柳岩时隔一年半更新动态](xiong-you-cheng-zhu.md)
-- [霍家三个儿媳三种国籍](yun-chou-wei-wo.md)
-- [岳云鹏在开演唱会的场地办相声专场](shen-mou-yuan-lv.md)
-- [2627赛季英超联赛英超第12轮曼联 0:4 布伦特福德，如何评价这场比赛？](ming-cha-qiu-hao.md)
+- [老楼换电梯 居民爬楼犯难](xiong-you-cheng-zhu.md)
+- [许飞 很牌子对不对](yun-chou-wei-wo.md)
+- [俄乌桥战愈演愈烈](shen-mou-yuan-lv.md)
+- [如何评价 NOIP2026？](ming-cha-qiu-hao.md)
 
 ## 站内推荐
 
-- [“冰雪+”释放消费热动能](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
-- [厌蠢症这个词为啥让我生理不适？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
-- [《下一个是谁》第七季（6）](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
-- [“机甲启动的轰鸣，是人类反击的号角！”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
-- [50余人摘走数百斤橘子，只留下一张10元纸币。警方称“没有违法事实”，果园主人一纸诉状把公安局告了。（编辑：1M）](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
+- [外国观众眼中的高交会：真的太酷了](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
+- [马斯克再画大饼](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
+- [国台办回应台湾“九合一”选举结果](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
+- [《爱的缄默法则》首曝PV丨归来](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
+- [他本想救自己的孩子，最后救了1.8万人](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [最强厄尔尼诺将影响我国今冬明春](http://www.movie.hkepx.cn/movie/7491355.htm)
-- [我军45架艘次军机舰船位台岛周边活动](http://www.movie.hkepx.cn/movie/6352008.htm)
-- [易烊千玺回复了王俊凯王源](http://www.play.hengshemaoyi.cn/kongbu/7644353.htm)
-- [多平台下架“纸质短剧”](http://www.daogukj.com/ywhitats/)
-- [女子身高153难买衣服怒而自己做](http://www.movie.hkepx.cn/movie/3484420.htm)
-- [陈吉宁等被查 中纪委发声](http://www.movie.hkepx.cn/movie/9834457.htm)
-- [徐良演唱会伴舞火了 颜值不输女明星](http://www.daogukj.com/7853746)
-- [曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？](http://www.daogukj.com/fwtacuny/)
-- [模特七海发博表示 「我的脸已经成 AI 短剧里的赛博恶役」，AI 融脸为什么维权难？](http://www.play.hengshemaoyi.cn/kongbu/1303344.htm)
-- [李思潼获金狮大赏最佳女主](http://www.movie.hkepx.cn/movie/9793548.htm)
-- [巨鳄生吞NPC？GTA6中把鳄鱼运到市中心到底多费劲！](http://www.movie.hkepx.cn/xiju/5225700.htm)
-- [【独家】《凡人修仙传之慕兰之战》第26集【总第202集】](http://www.play.hengshemaoyi.cn/xiju/1079547.htm)
-- [根本没有这样的干员](http://www.daogukj.com/cppelcpa/)
-- [司机送还遗失手机收100元乘客报警](http://www.play.hengshemaoyi.cn/xiju/9936698.htm)
-- [女生回应酒吧蹦迪偶遇于东来](http://www.play.hengshemaoyi.cn/xiju/3875070.htm)
-- [曝寡姐美队卷入私密录像风波](http://www.play.hengshemaoyi.cn/xiju/9037846.htm)
-- [52人摘橘仅留10元警方提级办理](http://www.play.hengshemaoyi.cn/xiju/5500139.htm)
-- [别惹奶奶！吴家村不养闲人！](http://www.movie.hkepx.cn/movie/3660898.htm)
-- [新疆一高速公路发生泥石流？假的](http://www.play.hengshemaoyi.cn/xiju/4097066.htm)
-- [美媒卧底中国电子市场闹大笑话](http://www.daogukj.com/3797954)
-- [极客湾预估 PC 版《GTA6》2K60 帧整机预算约 1.4 万元，你会为玩这款游戏升级整机吗？](http://www.movie.hkepx.cn/movie/1081634.htm)
-- [跟于东来在酒吧合影女生：他很接地气](http://www.play.hengshemaoyi.cn/kongbu/6230935.htm)
-- [安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？](http://www.movie.hkepx.cn/xiju/6125548.htm)
-- [海南推139元高铁一日票 不限次数](http://www.play.hengshemaoyi.cn/xiju/0444256.htm)
-- [专家提醒冰箱里的肉别再泡水化冻](http://www.play.hengshemaoyi.cn/kongbu/3739402.htm)
-- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.daogukj.com/4846112)
-- [户籍工作人员把刘招男改成刘照嫣](http://www.play.hengshemaoyi.cn/kongbu/6216021.htm)
-- [宇树机器人杀进美国达人秀总决赛](http://www.play.hengshemaoyi.cn/xiju/2439055.htm)
-- [两个人随便吃点就是一百多，为什么现在的烧烤这么贵？](http://www.movie.hkepx.cn/xiju/9305926.htm)
-- [巴航天员为何只在中国空间站待几天](http://www.daogukj.com/3174256)
-- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](http://www.movie.hkepx.cn/xiju/7583013.htm)
-- [歼-35A被“护送” 歼-10C：我沉默哈](http://www.daogukj.com/8189876)
-- [vibe知识大赏：人体战争01——甲流保卫战](http://www.movie.hkepx.cn/xiju/6446029.htm)
-- [如何解决近未来太阳系内战太空设定里地球太过强大的问题？](http://www.movie.hkepx.cn/movie/5734451.htm)
-- [50余人摘走数百斤橘子，只留下一张10元纸币。警方称“没有违法事实”，果园主人一纸诉状把公安局告了。（编辑：1M）](http://www.movie.hkepx.cn/movie/8002281.htm)
-- [2627赛季英超联赛英超第12轮曼联 0:4 布伦特福德，如何评价这场比赛？](http://www.daogukj.com/7860194)
-- [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](http://www.movie.hkepx.cn/movie/8408075.htm)
-- [董明珠直播中数次训斥员工，魏建军帮忙解围，怎样看待魏建军的处理和董明珠对员工的管理方式？](http://www.play.hengshemaoyi.cn/xiju/8943117.htm)
-- [如何看待省文科状元石松称同窗年薪百万，自己月光，普通人参加文科高考的出路是什么?](http://www.play.hengshemaoyi.cn/xiju/6486531.htm)
-- [在《大明王朝 1566》中，赵贞吉在殿前面圣说的都是套话，为什么嘉靖却没有怪罪他？](http://www.play.hengshemaoyi.cn/kongbu/5235529.htm)
-- [【绝区零】挽昼+知更鸟综合测评：虚狩+结使级强者！三合一超级加倍！武器对比+技能解读+驱动盘选择+影画提升！](http://www.movie.hkepx.cn/movie/0595206.htm)
-- [【纪录片】守护解放西·传承季 第2集 星城“奇幻夜”](http://www.movie.hkepx.cn/movie/8425375.htm)
-- [王安宇王楚然抽象开团秒跟](http://www.daogukj.com/4621288)
-- [绵竹辟谣“多次违停也要去烤肉店”](http://www.movie.hkepx.cn/movie/1333265.htm)
-- [中国一旦解决EUV光刻机技术，高端芯片能实现白菜价吗？](http://www.daogukj.com/4564701)
-- [我锻造了全宇宙最贵的剑](http://www.daogukj.com/zedewqov/)
+- [宇树机器人杀进美国达人秀总决赛](http://www.movie.hkepx.cn/movie/7491355.htm)
+- [巴基斯坦航天员返回后会做什么](http://www.movie.hkepx.cn/movie/6352008.htm)
+- [《绝区零》挽昼EP | Triple Threat](http://www.play.hengshemaoyi.cn/kongbu/7644353.htm)
+- [霍启刚首次公开追求郭晶晶全过程](http://www.daogukj.com/ywhitats/)
+- [王传福现身仰望展台](http://www.movie.hkepx.cn/movie/3484420.htm)
+- [52人摘橘仅留10元警方提级办理](http://www.movie.hkepx.cn/movie/9834457.htm)
+- [梅朗雄：没有人能在军事上击败中国](http://www.daogukj.com/7853746)
+- [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](http://www.daogukj.com/fwtacuny/)
+- [厌蠢症这个词为啥让我生理不适？](http://www.play.hengshemaoyi.cn/kongbu/1303344.htm)
+- [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](http://www.movie.hkepx.cn/movie/9793548.htm)
+- [这下琳奈可惨了](http://www.movie.hkepx.cn/xiju/5225700.htm)
+- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.play.hengshemaoyi.cn/xiju/1079547.htm)
+- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.daogukj.com/cppelcpa/)
+- [iPhoneDuo直播中爆屏](http://www.play.hengshemaoyi.cn/xiju/9936698.htm)
+- [女子从领证到结婚400多天减了160斤](http://www.play.hengshemaoyi.cn/xiju/3875070.htm)
+- [新人新婚夜被20个闹钟连环叫醒](http://www.play.hengshemaoyi.cn/xiju/9037846.htm)
+- [梅朗雄称没有人能在军事上击败中国](http://www.play.hengshemaoyi.cn/xiju/5500139.htm)
+- [肯德基为什么总想下架吮指原味鸡？](http://www.movie.hkepx.cn/movie/3660898.htm)
+- [“20万办篮球二级运动员证”系骗局](http://www.play.hengshemaoyi.cn/xiju/4097066.htm)
+- [受过伤的树木，是好不了的](http://www.daogukj.com/3797954)
+- [如何评价美国一名16岁高中生使用GPT-Astra6.2推翻三位专业数学研究者提出的猜想？](http://www.movie.hkepx.cn/movie/1081634.htm)
+- [50多人摘橘留10元 果园主人拒绝和解](http://www.play.hengshemaoyi.cn/kongbu/6230935.htm)
+- [洛杉矶发生地震](http://www.movie.hkepx.cn/xiju/6125548.htm)
+- [梅朗雄：不会帮美国人对付中国人](http://www.play.hengshemaoyi.cn/xiju/0444256.htm)
+- [A股明起实施重要调整](http://www.play.hengshemaoyi.cn/kongbu/3739402.htm)
+- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](http://www.daogukj.com/4846112)
+- [国考](http://www.play.hengshemaoyi.cn/kongbu/6216021.htm)
+- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.play.hengshemaoyi.cn/xiju/2439055.htm)
+- [芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？](http://www.movie.hkepx.cn/xiju/9305926.htm)
+- [30万亿市场大调整：大额存单10万能买](http://www.daogukj.com/3174256)
+- [张水华7周7赛夺得6冠](http://www.movie.hkepx.cn/xiju/7583013.htm)
+- [根本没有这样的干员](http://www.daogukj.com/8189876)
+- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.movie.hkepx.cn/xiju/6446029.htm)
+- [「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发布者将承担哪些责任？](http://www.movie.hkepx.cn/movie/5734451.htm)
+- [他本想救自己的孩子，最后救了1.8万人](http://www.movie.hkepx.cn/movie/8002281.htm)
+- [如何评价 NOIP2026？](http://www.daogukj.com/7860194)
+- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.movie.hkepx.cn/movie/8408075.htm)
+- [柳岩印小天感情时间线](http://www.play.hengshemaoyi.cn/xiju/8943117.htm)
+- [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](http://www.play.hengshemaoyi.cn/xiju/6486531.htm)
+- [后会友期剪辑删减争议](http://www.play.hengshemaoyi.cn/kongbu/5235529.htm)
+- [宝马7系所理解的豪华](http://www.movie.hkepx.cn/movie/0595206.htm)
+- [男子失明36年种20亩地养21头猪](http://www.movie.hkepx.cn/movie/8425375.htm)
+- [警方回应司机送还遗失手机收100元](http://www.daogukj.com/4621288)
+- [为什么中国人没有使用牙线的习惯？](http://www.movie.hkepx.cn/movie/1333265.htm)
+- [日本拟调整「老人」定义，将老年人年龄标准从65岁调整为70岁或75岁，背后出于哪些考量？将带来啥影响？](http://www.daogukj.com/4564701)
+- [《顶蜂作案》](http://www.daogukj.com/zedewqov/)
 - [【海洋奇缘：启航】不谈恋爱只谈冒险！](http://www.daogukj.com/flvtssow/)
-- [中国电视开机率降至30%](http://www.movie.hkepx.cn/movie/2764293.htm)
-- [霍家三个儿媳三种国籍](http://www.movie.hkepx.cn/xiju/9847609.htm)
-- [“机甲启动的轰鸣，是人类反击的号角！”](http://www.play.hengshemaoyi.cn/kongbu/4804429.htm)
+- [一句“你好” 0.000528元](http://www.movie.hkepx.cn/movie/2764293.htm)
+- [许飞 很牌子对不对](http://www.movie.hkepx.cn/xiju/9847609.htm)
+- [《爱的缄默法则》首曝PV丨归来](http://www.play.hengshemaoyi.cn/kongbu/4804429.htm)
 
 </details>
 
 ## 原始来源
 
-- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](https://b23.tv/BV13A17zPEDP)
+- [无期迷途丨三体 联动主题活动——「群星终将应答」](https://b23.tv/BV1as18zqEPK)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: bd408beb538521810cbd -->
+<!-- content-fingerprint: 2eddd84b89f62b3afd9c -->
