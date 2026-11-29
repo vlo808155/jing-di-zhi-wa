@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 7岁女童捡到明城墙砖送入博物馆
+# 如何看待 TheShy 被曝将于 2027 年入选英雄联盟名人堂，作为首位入选的上单选手？
 
-> 来源：百度热搜 · 排名：第 19 位 · 热度：5990893 · 更新：2026-11-29T11:28:17+08:00
+> 来源：知乎热榜 · 排名：第 19 位 · 热度：216 万热度 · 分类：问答 · 更新：2026-11-29T20:24:53+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“7岁女童捡到明城墙砖送入博物馆”位列第 19 位，公开热度指标为 5990893。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待 TheShy 被曝将于 2027 年入选英雄联盟名人堂，作为首位入选的上单选手？”位列第 19 位，公开热度指标为 216 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，7岁女童‌在‌江滩‌捡到‌明城墙砖‌后拒绝私留，与母亲坚决将其‌送交博物馆‌。经博物馆初步鉴定，该砖块确认为‌洪武城砖‌。‌‌
+来源公开摘要显示：TheShy据报道将于 2027 年入选英雄联盟电竞名人堂他将是继 Faker、Uzi 和 Caps 之后首位入选的上单选手 #曝TheShy入选2027英雄联盟名人堂#首位上单？TheShy被曝将入选27年LOL名人堂 外网开出预测入口
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [青稚宝宝锁经历](miao-bi-sheng-hua.md)
-- [王传福现身仰望展台](sheng-dong-huo-po.md)
-- [行测平时刷题正确率不低，考试时为什么仍然做不完？](xu-xu-ru-sheng.md)
-- [【海洋奇缘：启航】不谈恋爱只谈冒险！](huo-ling-huo-xian.md)
+- [饥饿站台](miao-bi-sheng-hua.md)
+- [直-20F抵达珠海首次亮相](sheng-dong-huo-po.md)
+- [法国某机场野蛮卸行李画面曝光](xu-xu-ru-sheng.md)
+- [周末利好扎堆 周一盘面怎么看](huo-ling-huo-xian.md)
 
 ## 站内推荐
 
-- [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [霍启山娜然官宣照细节](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [老楼换电梯 居民爬楼犯难](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [AI解决了黎曼猜想，为什么室温超导还没被AI解决？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [为什么中国人没有使用牙线的习惯？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [青稚打完比赛回来家变天了](http://www.movie.hkepx.cn/movie/8910900.htm)
-- [《不会上路么学上路》休赛期珍贵录像](http://www.play.hengshemaoyi.cn/kongbu/1452959.htm)
-- [50多人摘橘留10元 果园主人拒绝和解](http://www.movie.hkepx.cn/movie/4326545.htm)
+- [警方通报50余人摘橘逃单](http://www.movie.hkepx.cn/movie/8910900.htm)
+- [灭霸这个臭校尉，打个三国杀口糊一整把](http://www.play.hengshemaoyi.cn/kongbu/1452959.htm)
+- [国考笔试难度引热议](http://www.movie.hkepx.cn/movie/4326545.htm)
 - [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](http://www.movie.hkepx.cn/movie/1643509.htm)
-- [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](http://www.daogukj.com/3734905)
-- [我锻造了全宇宙最贵的剑](http://www.play.hengshemaoyi.cn/kongbu/4707077.htm)
-- [天霸首次无缘G赛](http://www.play.hengshemaoyi.cn/xiju/9679366.htm)
-- [成毅一路小跑入场少年感扑面而来](http://www.movie.hkepx.cn/movie/8897904.htm)
-- [国台办回应台湾“九合一”选举结果](http://www.play.hengshemaoyi.cn/xiju/8041326.htm)
-- [梅朗雄称没有人能在军事上击败中国](http://www.daogukj.com/8279615)
-- [国考](http://www.movie.hkepx.cn/xiju/6205852.htm)
-- [爷爷从来没有把刘星当成后孙](http://www.movie.hkepx.cn/xiju/0712642.htm)
-- [如何评价 NOIP2026？](http://www.movie.hkepx.cn/xiju/6035249.htm)
-- [厌蠢症这个词为啥让我生理不适？](http://www.daogukj.com/4744923)
-- [老楼换电梯 居民爬楼犯难](http://www.movie.hkepx.cn/movie/5089029.htm)
-- [国考今日开考](http://www.movie.hkepx.cn/movie/2615772.htm)
-- [🐧当你没写作业却碰上老师突击检查Big like：](http://www.play.hengshemaoyi.cn/kongbu/7334127.htm)
-- [宝马7系所理解的豪华](http://www.daogukj.com/ptpekaap/)
-- [霍启山获铜紫荆霍震霆满脸骄傲](http://www.daogukj.com/7356664)
-- [青稚宝宝锁经历](http://www.daogukj.com/ayichqdz/)
-- [宇树机器人杀进美国达人秀总决赛](http://www.movie.hkepx.cn/xiju/2706147.htm)
-- [许飞 很牌子对不对](http://www.play.hengshemaoyi.cn/xiju/6688215.htm)
-- [李若彤获奖感谢金庸《神雕侠侣》](http://www.daogukj.com/cndcdbte/)
-- [iPhoneDuo直播中爆屏](http://www.daogukj.com/3515388)
-- [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](http://www.movie.hkepx.cn/movie/2280366.htm)
-- [内塔尼亚胡妥协](http://www.movie.hkepx.cn/xiju/9102843.htm)
-- [马斯克再画大饼](http://www.movie.hkepx.cn/xiju/6537051.htm)
-- [男子失明36年种20亩地养21头猪](http://www.daogukj.com/vzsgeebf/)
-- [肯德基为什么总想下架吮指原味鸡？](http://www.play.hengshemaoyi.cn/kongbu/3922698.htm)
-- [新人新婚夜被20个闹钟连环叫醒](http://www.play.hengshemaoyi.cn/kongbu/6040149.htm)
-- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.daogukj.com/4077362)
-- [丈夫遇害妻子仓促改嫁被疑15年](http://www.movie.hkepx.cn/movie/8186635.htm)
-- [混团世界杯国乒vs巴西](http://www.daogukj.com/hrahgoeh/)
-- [法总统候选人称不帮美国对付中国](http://www.movie.hkepx.cn/xiju/7623213.htm)
-- [霍启山娜然宣布恋情](http://www.play.hengshemaoyi.cn/kongbu/4814140.htm)
-- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.daogukj.com/3537481)
-- [新教材错字连篇？官方辟谣](http://www.play.hengshemaoyi.cn/kongbu/7154027.htm)
-- [张水华7周7赛夺得6冠](http://www.play.hengshemaoyi.cn/xiju/0242395.htm)
-- [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](http://www.play.hengshemaoyi.cn/xiju/7718342.htm)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，对此你怎么看？](http://www.play.hengshemaoyi.cn/kongbu/7089205.htm)
-- [A股明起实施重要调整](http://www.play.hengshemaoyi.cn/xiju/7227900.htm)
-- [袁记云饺赚的不是饺子钱](http://www.daogukj.com/9191044)
-- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.daogukj.com/6256754)
-- [“20万办篮球二级运动员证”系骗局](http://www.play.hengshemaoyi.cn/kongbu/3838323.htm)
-- [俄乌桥战愈演愈烈](http://www.movie.hkepx.cn/movie/3822357.htm)
-- [日本拟调整「老人」定义，将老年人年龄标准从65岁调整为70岁或75岁，背后出于哪些考量？将带来啥影响？](http://www.movie.hkepx.cn/movie/9519234.htm)
+- [为什么中国人没有使用牙线的习惯？](http://www.daogukj.com/3734905)
+- [脑机接口为渐冻症患者守住表达权利](http://www.play.hengshemaoyi.cn/kongbu/4707077.htm)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.play.hengshemaoyi.cn/xiju/9679366.htm)
+- [结婚13年 丈夫竟睡了8年沙发](http://www.movie.hkepx.cn/movie/8897904.htm)
+- [国考多岗位无人报名](http://www.play.hengshemaoyi.cn/xiju/8041326.htm)
+- [东风着陆场将首次迎回外籍航天员](http://www.daogukj.com/8279615)
+- [干部卧底送外卖14天发现145个问题](http://www.movie.hkepx.cn/xiju/6205852.htm)
+- [申论大作文](http://www.movie.hkepx.cn/xiju/0712642.htm)
+- [于谦墓前摆满止咳片和手写信](http://www.movie.hkepx.cn/xiju/6035249.htm)
+- [迪丽热巴完全豪门千金](http://www.daogukj.com/4744923)
+- [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](http://www.movie.hkepx.cn/movie/5089029.htm)
+- [这些上过天的种子 已经端上你的餐桌](http://www.movie.hkepx.cn/movie/2615772.htm)
+- [莫高义当选云南省委书记](http://www.play.hengshemaoyi.cn/kongbu/7334127.htm)
+- [警方通报50余人摘橘逃单仅留10元](http://www.daogukj.com/ptpekaap/)
+- [神舟二十三号载人飞船返回倒计时](http://www.daogukj.com/7356664)
+- [饥饿站台](http://www.daogukj.com/ayichqdz/)
+- [炸弹人时光倒流，坦克造炮塔，我用这台手机实现童年游戏梦](http://www.movie.hkepx.cn/xiju/2706147.htm)
+- [「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/6688215.htm)
+- [这些老旧设备变身“抢手货”](http://www.daogukj.com/cndcdbte/)
+- [王楚钦孙颖莎混双上场](http://www.daogukj.com/3515388)
+- [50 多人摘走果农数百斤蜜桔仅留 10 元，警方称双方仍在协商调解，这种行为要承担哪些责任？](http://www.movie.hkepx.cn/movie/2280366.htm)
+- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.movie.hkepx.cn/xiju/9102843.htm)
+- [被画进老版人民币的侗族女子亮相](http://www.movie.hkepx.cn/xiju/6537051.htm)
+- [意大利总理怼泽连斯基：我受够了](http://www.daogukj.com/vzsgeebf/)
+- [怎么看 OpenCode 预测未来半年大多开源模型将收紧商业许可，只有 DeepSeek 会长期开放？](http://www.play.hengshemaoyi.cn/kongbu/3922698.htm)
+- [人民日报发文定调资本市场](http://www.play.hengshemaoyi.cn/kongbu/6040149.htm)
+- [【独家】牧神记 第111集 神船](http://www.daogukj.com/4077362)
+- [《绝区零》挽昼EP | 妈妈](http://www.movie.hkepx.cn/movie/8186635.htm)
+- [如何评价 2027 年度国考申论的难度？你考得怎么样？](http://www.daogukj.com/hrahgoeh/)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.movie.hkepx.cn/xiju/7623213.htm)
+- [许飞厉娜关系现状](http://www.play.hengshemaoyi.cn/kongbu/4814140.htm)
+- [普洱市委书记李庆元当选云南省委常委](http://www.daogukj.com/3537481)
+- [小伙为女友办完后事身亡 两人已合葬](http://www.play.hengshemaoyi.cn/kongbu/7154027.htm)
+- [女子买养老保险发现两平台金额不一样](http://www.play.hengshemaoyi.cn/xiju/0242395.htm)
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.play.hengshemaoyi.cn/xiju/7718342.htm)
+- [王一博被海底捞了](http://www.play.hengshemaoyi.cn/kongbu/7089205.htm)
+- [2027国考难度到底有多大](http://www.play.hengshemaoyi.cn/xiju/7227900.htm)
+- [央视曝光后 湖北成立联合调查组](http://www.daogukj.com/9191044)
+- [新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？](http://www.daogukj.com/6256754)
+- [猛灌水能排毒养身体系谣言](http://www.play.hengshemaoyi.cn/kongbu/3838323.htm)
+- [王志军当选湖南省委书记](http://www.movie.hkepx.cn/movie/3822357.htm)
+- [曝沈佳润黄忆慈陆雨萱确定参加浪妹](http://www.movie.hkepx.cn/movie/9519234.htm)
 - [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.play.hengshemaoyi.cn/xiju/4782804.htm)
-- [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](http://www.daogukj.com/urxbddis/)
-- [无期迷途丨三体 联动主题活动——「群星终将应答」](http://www.movie.hkepx.cn/xiju/7315864.htm)
-- [警方回应司机送还遗失手机收100元](http://www.play.hengshemaoyi.cn/xiju/8904435.htm)
+- [肯德基为什么总想下架吮指原味鸡？](http://www.daogukj.com/urxbddis/)
+- [出现四种症状小心暖气病](http://www.movie.hkepx.cn/xiju/7315864.htm)
+- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.play.hengshemaoyi.cn/xiju/8904435.htm)
 
 </details>
 
 ## 原始来源
 
-- [7岁女童捡到明城墙砖送入博物馆](https://www.baidu.com/s?wd=7%E5%B2%81%E5%A5%B3%E7%AB%A5%E6%8D%A1%E5%88%B0%E6%98%8E%E5%9F%8E%E5%A2%99%E7%A0%96%E9%80%81%E5%85%A5%E5%8D%9A%E7%89%A9%E9%A6%86&sa=fyb_news&rsv_dl=fyb_news)
+- [如何看待 TheShy 被曝将于 2027 年入选英雄联盟名人堂，作为首位入选的上单选手？](https://www.zhihu.com/question/2108170849987708820)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 800dc4b8c8ea0f6e51df -->
+<!-- content-fingerprint: c5516e9f39578d74714e -->

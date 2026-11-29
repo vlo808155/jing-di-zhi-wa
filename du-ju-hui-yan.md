@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 梅朗雄：没有人能在军事上击败中国
+# 不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？
 
-> 来源：百度热搜 · 排名：第 18 位 · 热度：6087150 · 更新：2026-11-29T11:28:17+08:00
+> 来源：知乎热榜 · 排名：第 18 位 · 热度：218 万热度 · 分类：问答 · 更新：2026-11-29T20:24:53+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“梅朗雄：没有人能在军事上击败中国”位列第 18 位，公开热度指标为 6087150。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？”位列第 18 位，公开热度指标为 218 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，法国总统候选人梅朗雄表示，没有人能在军事上击败中国。他批评美国试图在军事上对抗中国是一种妄想，强调中国拥有庞大规模与强大自卫能力。他呼吁必须通过对话和谈判解决问题，除此之外没有其他出路。
+来源公开摘要显示：文｜木棉 “去学校上学，太耽误孩子学习了。”最近，一句看似荒诞的调侃引发热议。 这句话来自一位北京网友，该网友在微博发帖，吐槽本地不少家长让孩子只上半天学，下午接回家自己安排，理由就是“去学校上学，太耽误孩子学习了”。转发区迅速变成大型“认亲现场”——“我们孩子上小学，很多同学下午都去辅导班强化”“不仅仅是北京吧”…随后，这一现象经半月谈、北京日报等多家媒体关注报道后，彻底出圈。 说出这句话的家长，心里自有一番考量。统一的课堂进度，很难适配每一个孩子的接受节奏。有的孩子学得快，觉得课堂后半段效率不高；有的家长希望省下时间，按自家规划安排阅读、运动或是针对
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [法总统候选人称不帮美国对付中国](bie-ju-jiang-xin.md)
-- [波兰科学家：中国为航天合作提供平台](qiao-duo-tian-gong.md)
-- [「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发布者将承担哪些责任？](gui-fu-shen-gong.md)
-- [他本想救自己的孩子，最后救了1.8万人](jin-shang-tian-hua.md)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](bie-ju-jiang-xin.md)
+- [印小天方辟谣和柳岩结婚传闻](qiao-duo-tian-gong.md)
+- [张朝阳庆幸搜狐没做大模型](gui-fu-shen-gong.md)
+- [河北新一届省委领导班子亮相](jin-shang-tian-hua.md)
 
 ## 站内推荐
 
-- [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [梅朗雄：不会帮美国人对付中国人](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [内塔尼亚胡妥协](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [霍启刚首次公开追求郭晶晶全过程](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [50 多人摘走果农数百斤蜜桔仅留 10 元，警方称双方仍在协商调解，这种行为要承担哪些责任？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [洛杉矶5.0级地震航站楼玻璃碎裂](http://www.daogukj.com/7203067)
-- [如何评价美国一名16岁高中生使用GPT-Astra6.2推翻三位专业数学研究者提出的猜想？](http://www.daogukj.com/gowgjlqg/)
-- [燃油车时代要终结了吗](http://www.daogukj.com/7329084)
-- [根本没有这样的干员](http://www.daogukj.com/tafakdgo/)
-- [新一轮雨雪大风来袭](http://www.play.hengshemaoyi.cn/kongbu/6822731.htm)
-- [霍启刚首次公开追求郭晶晶全过程](http://www.movie.hkepx.cn/movie/9763774.htm)
-- [行测平时刷题正确率不低，考试时为什么仍然做不完？](http://www.movie.hkepx.cn/movie/5499528.htm)
-- [李若彤获奖感谢金庸《神雕侠侣》](http://www.movie.hkepx.cn/xiju/2091376.htm)
-- [巴基斯坦航天员返回后会做什么](http://www.movie.hkepx.cn/movie/3384485.htm)
-- [俄乌桥战愈演愈烈](http://www.play.hengshemaoyi.cn/kongbu/9864265.htm)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，对此你怎么看？](http://www.daogukj.com/0541072)
-- [iPhoneDuo直播中爆屏](http://www.daogukj.com/jyvgfrcg/)
-- [为什么中国人没有使用牙线的习惯？](http://www.daogukj.com/3891590)
-- [波兰科学家：中国为航天合作提供平台](http://www.play.hengshemaoyi.cn/kongbu/5312309.htm)
-- [日本前首相为日本侵略历史道歉](http://www.movie.hkepx.cn/xiju/8805715.htm)
-- [法总统候选人称不帮美国对付中国](http://www.daogukj.com/5398424)
-- [我锻造了全宇宙最贵的剑](http://www.movie.hkepx.cn/xiju/6277332.htm)
-- [丈夫遇害妻子仓促改嫁被疑15年](http://www.movie.hkepx.cn/xiju/7873556.htm)
-- [国考](http://www.play.hengshemaoyi.cn/xiju/9370456.htm)
-- [梅朗雄称没有人能在军事上击败中国](http://www.daogukj.com/nzepuewx/)
-- [混团世界杯国乒vs巴西](http://www.play.hengshemaoyi.cn/kongbu/8521505.htm)
-- [vibe知识大赏：人体战争01——甲流保卫战](http://www.movie.hkepx.cn/movie/0752879.htm)
-- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.movie.hkepx.cn/xiju/3642771.htm)
-- [宝马7系所理解的豪华](http://www.daogukj.com/5617601)
-- [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](http://www.daogukj.com/8998145)
-- [天霸首次无缘G赛](http://www.play.hengshemaoyi.cn/kongbu/4217571.htm)
-- [销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？](http://www.movie.hkepx.cn/xiju/8984384.htm)
-- [青稚宝宝锁经历](http://www.movie.hkepx.cn/xiju/1180114.htm)
-- [“有些缘分命中注定”](http://www.movie.hkepx.cn/movie/0847312.htm)
-- [许飞 很牌子对不对](http://www.play.hengshemaoyi.cn/xiju/5895126.htm)
-- [日本拟调整「老人」定义，将老年人年龄标准从65岁调整为70岁或75岁，背后出于哪些考量？将带来啥影响？](http://www.play.hengshemaoyi.cn/kongbu/4629386.htm)
-- [老楼换电梯 居民爬楼犯难](http://www.movie.hkepx.cn/xiju/6763243.htm)
-- [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](http://www.movie.hkepx.cn/xiju/9186695.htm)
-- [爷爷从来没有把刘星当成后孙](http://www.daogukj.com/pxvooxke/)
-- [宇树机器人杀进美国达人秀总决赛](http://www.movie.hkepx.cn/xiju/1116357.htm)
-- [无期迷途丨三体 联动主题活动——「群星终将应答」](http://www.movie.hkepx.cn/xiju/0923150.htm)
-- [内塔尼亚胡妥协](http://www.daogukj.com/wwpryopq/)
-- [洛杉矶发生地震](http://www.play.hengshemaoyi.cn/kongbu/1228272.htm)
-- [男子失明36年种20亩地养21头猪](http://www.movie.hkepx.cn/xiju/6581777.htm)
-- [袁记云饺赚的不是饺子钱](http://www.daogukj.com/ydetypas/)
-- [女子从领证到结婚400多天减了160斤](http://www.movie.hkepx.cn/xiju/1440565.htm)
-- [张水华7周7赛夺得6冠](http://www.movie.hkepx.cn/movie/0748348.htm)
-- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.daogukj.com/7529047)
-- [50多人摘橘留10元 果园主人拒绝和解](http://www.play.hengshemaoyi.cn/kongbu/4951936.htm)
-- [《不会上路么学上路》休赛期珍贵录像](http://www.movie.hkepx.cn/movie/9462286.htm)
+- [90后姑娘胆道引流后管子里惊现活虫](http://www.daogukj.com/7203067)
+- [国考行测难度引考生吐槽](http://www.daogukj.com/gowgjlqg/)
+- [村民反映污染问题被怼园区贡献更大](http://www.daogukj.com/7329084)
+- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/tafakdgo/)
+- [日本前首相为日本侵略历史道歉](http://www.play.hengshemaoyi.cn/kongbu/6822731.htm)
+- [网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？](http://www.movie.hkepx.cn/movie/9763774.htm)
+- [法国某机场野蛮卸行李画面曝光](http://www.movie.hkepx.cn/movie/5499528.htm)
+- [这些老旧设备变身“抢手货”](http://www.movie.hkepx.cn/xiju/2091376.htm)
+- [A股重要调整明起实施](http://www.movie.hkepx.cn/movie/3384485.htm)
+- [王志军当选湖南省委书记](http://www.play.hengshemaoyi.cn/kongbu/9864265.htm)
+- [王一博被海底捞了](http://www.daogukj.com/0541072)
+- [王楚钦孙颖莎混双上场](http://www.daogukj.com/jyvgfrcg/)
+- [为什么可复用火箭领域几乎只有中美在进取？](http://www.daogukj.com/3891590)
+- [印小天方辟谣和柳岩结婚传闻](http://www.play.hengshemaoyi.cn/kongbu/5312309.htm)
+- [歼-35A将首次静态展示释放哪些信号](http://www.movie.hkepx.cn/xiju/8805715.htm)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.daogukj.com/5398424)
+- [脑机接口为渐冻症患者守住表达权利](http://www.movie.hkepx.cn/xiju/6277332.htm)
+- [《绝区零》挽昼EP | 妈妈](http://www.movie.hkepx.cn/xiju/7873556.htm)
+- [干部卧底送外卖14天发现145个问题](http://www.play.hengshemaoyi.cn/xiju/9370456.htm)
+- [东风着陆场将首次迎回外籍航天员](http://www.daogukj.com/nzepuewx/)
+- [如何评价 2027 年度国考申论的难度？你考得怎么样？](http://www.play.hengshemaoyi.cn/kongbu/8521505.htm)
+- [我不仅用了屏障，还修改了Minecraft](http://www.movie.hkepx.cn/movie/0752879.htm)
+- [新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？](http://www.movie.hkepx.cn/xiju/3642771.htm)
+- [警方通报50余人摘橘逃单仅留10元](http://www.daogukj.com/5617601)
+- [为什么中国人没有使用牙线的习惯？](http://www.daogukj.com/8998145)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.play.hengshemaoyi.cn/kongbu/4217571.htm)
+- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](http://www.movie.hkepx.cn/xiju/8984384.htm)
+- [饥饿站台](http://www.movie.hkepx.cn/xiju/1180114.htm)
+- [快逃！那个动画又来了！2027年一月新番扫雷推荐【瓶子君152】](http://www.movie.hkepx.cn/movie/0847312.htm)
+- [「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/5895126.htm)
+- [曝沈佳润黄忆慈陆雨萱确定参加浪妹](http://www.play.hengshemaoyi.cn/kongbu/4629386.htm)
+- [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](http://www.movie.hkepx.cn/xiju/6763243.htm)
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.movie.hkepx.cn/xiju/9186695.htm)
+- [申论大作文](http://www.daogukj.com/pxvooxke/)
+- [炸弹人时光倒流，坦克造炮塔，我用这台手机实现童年游戏梦](http://www.movie.hkepx.cn/xiju/1116357.htm)
+- [出现四种症状小心暖气病](http://www.movie.hkepx.cn/xiju/0923150.htm)
+- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.daogukj.com/wwpryopq/)
+- [两京十五日大结局](http://www.play.hengshemaoyi.cn/kongbu/1228272.htm)
+- [意大利总理怼泽连斯基：我受够了](http://www.movie.hkepx.cn/xiju/6581777.htm)
+- [央视曝光后 湖北成立联合调查组](http://www.daogukj.com/ydetypas/)
+- [混团世界杯国乒vs印度](http://www.movie.hkepx.cn/xiju/1440565.htm)
+- [女子买养老保险发现两平台金额不一样](http://www.movie.hkepx.cn/movie/0748348.htm)
+- [普洱市委书记李庆元当选云南省委常委](http://www.daogukj.com/7529047)
+- [国考笔试难度引热议](http://www.play.hengshemaoyi.cn/kongbu/4951936.htm)
+- [灭霸这个臭校尉，打个三国杀口糊一整把](http://www.movie.hkepx.cn/movie/9462286.htm)
 - [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.movie.hkepx.cn/xiju/6577988.htm)
-- [国考今日开考](http://www.movie.hkepx.cn/movie/1711969.htm)
-- [巨鳄生吞NPC？GTA6中把鳄鱼运到市中心到底多费劲！](http://www.movie.hkepx.cn/movie/1556531.htm)
-- [来自天宫的礼物即将抵达地球](http://www.play.hengshemaoyi.cn/kongbu/3467795.htm)
-- [成毅一路小跑入场少年感扑面而来](http://www.movie.hkepx.cn/movie/2027222.htm)
+- [这些上过天的种子 已经端上你的餐桌](http://www.movie.hkepx.cn/movie/1711969.htm)
+- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.movie.hkepx.cn/movie/1556531.htm)
+- [我国成功发射一箭四星](http://www.play.hengshemaoyi.cn/kongbu/3467795.htm)
+- [结婚13年 丈夫竟睡了8年沙发](http://www.movie.hkepx.cn/movie/2027222.htm)
 
 </details>
 
 ## 原始来源
 
-- [梅朗雄：没有人能在军事上击败中国](https://www.baidu.com/s?wd=%E6%A2%85%E6%9C%97%E9%9B%84%EF%BC%9A%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD&sa=fyb_news&rsv_dl=fyb_news)
+- [不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？](https://www.zhihu.com/question/2109635198744909734)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c80e81693a85f4623e1a -->
+<!-- content-fingerprint: c675ebaa4ea1cdd79f8e -->
