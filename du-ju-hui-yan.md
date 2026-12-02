@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 加油站作弊获利超百万仅罚1900元
+# 巴菲特曾说中国是彻底的经济奇迹
 
-> 来源：百度热搜 · 排名：第 18 位 · 热度：6095163 · 更新：2026-12-02T00:21:28+08:00
+> 来源：今日头条热榜 · 排名：第 19 位 · 热度：5742626 · 分类：热门事件 · 更新：2026-12-02T21:59:30+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“加油站作弊获利超百万仅罚1900元”位列第 18 位，公开热度指标为 6095163。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“巴菲特曾说中国是彻底的经济奇迹”位列第 19 位，公开热度指标为 5742626，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：江西修水一加油站加装作弊设备，通过加油机多计数少给油，违法获利超110万元，被罚没收违法所得并罚款1900元。该处罚引发热议，律师解释，依据1987年计量法实施细则，此罚款已接近法定上限。
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
 
 ## 相关热点
 
-- [腾讯被曝砍亏损业务买芯片](bie-ju-jiang-xin.md)
-- [三位歼-11BS女飞同框](qiao-duo-tian-gong.md)
-- [贵州「猪屎坪」改名为「珠饰坪」，四川「杀人坳、屙屎梁」等多地也将改名，这背后有哪些考量？你支持改名吗？](gui-fu-shen-gong.md)
-- [一盘大棋悄然启动](jin-shang-tian-hua.md)
+- [U17 国足世少赛止步 32 强却获国际足坛认可，这批球员该如何规划后续成长路径？](bie-ju-jiang-xin.md)
+- [【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄](qiao-duo-tian-gong.md)
+- [受贿1.44亿 王莉霞被判无期徒刑](gui-fu-shen-gong.md)
+- [张雪峰女儿模仿父亲手势与郑大合影](jin-shang-tian-hua.md)
 
 ## 站内推荐
 
-- [【纪录片】蓝色星球 第三季 05 幽暗深海](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [都是因为漫画，才让我遇见你啊](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [迟到的性教育](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [人均60元的韩餐漂亮饭正在攻占县城](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [国少门将心态崩了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [如果去纽约旅游但不去任何景点！还好不好玩？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [馄饨店用抹布擦狗屁股 品牌解除授权](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [DeepSeek推理验证昇腾950DT](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [河南99%以上艾滋感染为性传播](http://www.daogukj.com/7203067)
-- [谢霆锋如何把卖烤肠做成十几亿的生意](http://www.daogukj.com/gowgjlqg/)
-- [曝多家槟榔企业暂停原果收购、代加工下料，槟榔行业进入倒计时了吗？](http://www.daogukj.com/7329084)
-- [35岁保时捷女销冠再夺第一](http://www.daogukj.com/tafakdgo/)
-- [12 月 1 日，朝鲜劳动党总书记、国务委员长金正恩抵达北京，哪些信息值得关注？](http://www.play.hengshemaoyi.cn/kongbu/6822731.htm)
-- [国少门将心态崩了](http://www.movie.hkepx.cn/movie/9763774.htm)
-- [如何看待「中餐」申遗成功？中餐作为融入一日三餐的饮食文化，其非遗价值体现在哪些方面？](http://www.movie.hkepx.cn/movie/5499528.htm)
-- [万项世界波破门](http://www.movie.hkepx.cn/xiju/2091376.htm)
-- [曝追觅资金货物双缺、业务停摆两月，随后追觅否认传闻并称公司业务稳定，现在其真实的运营情况到底如何？](http://www.movie.hkepx.cn/movie/3384485.htm)
-- [比亚迪方程豹11月销量50258台](http://www.play.hengshemaoyi.cn/kongbu/9864265.htm)
-- [如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？](http://www.daogukj.com/0541072)
-- [于东来余承东聚餐](http://www.daogukj.com/jyvgfrcg/)
-- [当灭世灾异降临修仙世界，文明会如何发展？（1）](http://www.daogukj.com/3891590)
-- [三位歼-11BS女飞同框](http://www.play.hengshemaoyi.cn/kongbu/5312309.htm)
-- [转转就5090显卡回收道歉](http://www.movie.hkepx.cn/xiju/8805715.htm)
-- [腾讯被曝砍亏损业务买芯片](http://www.daogukj.com/5398424)
-- [嘿！死鬼！](http://www.movie.hkepx.cn/xiju/6277332.htm)
-- [原来皮肤好是可以养出来的](http://www.movie.hkepx.cn/xiju/7873556.htm)
-- [杉杉来了赶上好时候了](http://www.play.hengshemaoyi.cn/xiju/9370456.htm)
-- [车企 11 月交付成绩单出炉，小鹏单月首次突破 6 万台，小米交付超 5 万台，如何评价各家车企表现？](http://www.daogukj.com/nzepuewx/)
-- [3700吨“水果贵族”上岸了](http://www.play.hengshemaoyi.cn/kongbu/8521505.htm)
-- [金正恩首次对中国国事访问](http://www.movie.hkepx.cn/movie/0752879.htm)
-- [这小跑车也太难评了！](http://www.movie.hkepx.cn/xiju/3642771.htm)
-- [《西游记》里龙王为何对孙悟空掏心掏肺？好像是全书里唯一对孙悟空好的？](http://www.daogukj.com/5617601)
-- [Hello大家好，我是来自XLG的ZmjjKK](http://www.daogukj.com/8998145)
-- [男子突发脑梗自救捡回一命](http://www.play.hengshemaoyi.cn/kongbu/4217571.htm)
-- [都是因为漫画，才让我遇见你啊](http://www.movie.hkepx.cn/xiju/8984384.htm)
-- [日本推人下站台男子称清楚可能致死](http://www.movie.hkepx.cn/xiju/1180114.htm)
-- [满身勋章的老兵走了一上午没到检票口](http://www.movie.hkepx.cn/movie/0847312.htm)
-- [婚礼前一天发现93年新娘是86年的](http://www.play.hengshemaoyi.cn/xiju/5895126.htm)
-- [12名师范生通过人才引进入职三个月后被口头解聘，校方有权要求其解约吗？由此产生的损失该由谁承担？](http://www.play.hengshemaoyi.cn/kongbu/4629386.htm)
-- [一艘前往欧洲的移民船倾覆上百人死亡](http://www.movie.hkepx.cn/xiju/6763243.htm)
-- [遗憾吗](http://www.movie.hkepx.cn/xiju/9186695.htm)
-- [日本被美国敲了一笔大竹杠](http://www.daogukj.com/pxvooxke/)
-- [U17国足 门将](http://www.movie.hkepx.cn/xiju/1116357.htm)
-- [星临者，一起来探寻这世间的因缘吧！](http://www.movie.hkepx.cn/xiju/0923150.htm)
-- [人均60元的韩餐漂亮饭正在攻占县城](http://www.daogukj.com/wwpryopq/)
-- [俄40枚导弹近百架无人机空袭乌克兰](http://www.play.hengshemaoyi.cn/kongbu/1228272.htm)
-- [如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？](http://www.movie.hkepx.cn/xiju/6581777.htm)
-- [星光大赏](http://www.daogukj.com/ydetypas/)
-- [长相思曾连夜开会救杨紫梅林戏](http://www.movie.hkepx.cn/xiju/1440565.htm)
-- [杨毅透露男篮集训有球员未对抗就称腿疼要走，宁让俱乐部开除也不肯留训，这暴露出哪些问题？](http://www.movie.hkepx.cn/movie/0748348.htm)
-- [一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】](http://www.daogukj.com/7529047)
-- [U17国足vs塞尔维亚U17](http://www.play.hengshemaoyi.cn/kongbu/4951936.htm)
-- [苹果彻底告别刘海屏](http://www.movie.hkepx.cn/movie/9462286.htm)
-- [太飒了！三位歼-11BS女飞行员同框](http://www.movie.hkepx.cn/xiju/6577988.htm)
-- [男子恋爱被骗还被感染艾滋](http://www.movie.hkepx.cn/movie/1711969.htm)
-- [“石门桔子含致癌物”不实](http://www.movie.hkepx.cn/movie/1556531.htm)
-- [“中餐”申遗成功 带你解码中式生活](http://www.play.hengshemaoyi.cn/kongbu/3467795.htm)
-- [梁咏琪11岁女儿身高已170公分](http://www.movie.hkepx.cn/movie/2027222.htm)
+- [HIV感染者赤膊拍照被健身房退卡](http://www.daogukj.com/7203067)
+- [如何看待雅迪CEO在武汉送一天外卖跑了15单，自称只是入门感受？评论区里骑手说的建议他真能带回吗？](http://www.daogukj.com/gowgjlqg/)
+- [腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？](http://www.daogukj.com/7329084)
+- [“谢娜盗图”引热议 摄影师致歉](http://www.daogukj.com/tafakdgo/)
+- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](http://www.play.hengshemaoyi.cn/kongbu/6822731.htm)
+- [篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？](http://www.movie.hkepx.cn/movie/9763774.htm)
+- [杭州女子48元租到58平廉租房](http://www.movie.hkepx.cn/movie/5499528.htm)
+- [爱奇艺认证肖战小城良方年末爆剧](http://www.movie.hkepx.cn/xiju/2091376.htm)
+- [广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？](http://www.movie.hkepx.cn/movie/3384485.htm)
+- [莫菲丝的入职测试！【明日方舟】](http://www.play.hengshemaoyi.cn/kongbu/9864265.htm)
+- [癌症从“感染型”向“生活型”转变](http://www.daogukj.com/0541072)
+- [湖南省委原书记沈晓明被查](http://www.daogukj.com/jyvgfrcg/)
+- [纵万物终朽，你予我的注视比一生更长久——沈星回「不朽者的眠歌」系列活动PV公开！](http://www.daogukj.com/3891590)
+- [【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄](http://www.play.hengshemaoyi.cn/kongbu/5312309.htm)
+- [曝后会友期回门宴变动](http://www.movie.hkepx.cn/xiju/8805715.htm)
+- [U17 国足世少赛止步 32 强却获国际足坛认可，这批球员该如何规划后续成长路径？](http://www.daogukj.com/5398424)
+- [王一博新歌在暗示什么](http://www.movie.hkepx.cn/xiju/6277332.htm)
+- [【魔塞剧场】一个防爆男人的落寞](http://www.movie.hkepx.cn/xiju/7873556.htm)
+- [华为给鸿蒙6.2万员工加工资](http://www.play.hengshemaoyi.cn/xiju/9370456.htm)
+- [黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？](http://www.daogukj.com/nzepuewx/)
+- [运-20旁神秘新型战车亮相](http://www.play.hengshemaoyi.cn/kongbu/8521505.htm)
+- [王楚钦打得小勒布伦摔球拍](http://www.movie.hkepx.cn/movie/0752879.htm)
+- [侠盗猎车手6 第二集，GTA 6 Part 2](http://www.movie.hkepx.cn/xiju/3642771.htm)
+- [中方对法、英、德、意、日、韩等 49 国单方面免签政策，延长至 2028 年年底，如何看待此次延期？](http://www.daogukj.com/5617601)
+- [灭霸吐槽老师，结果全校都听见了【AI整活放映厅】](http://www.daogukj.com/8998145)
+- [王力宏自曝婚姻真相](http://www.play.hengshemaoyi.cn/kongbu/4217571.htm)
+- [【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】](http://www.movie.hkepx.cn/xiju/8984384.htm)
+- [华为给鸿蒙 6 万员工加工资，并授予鸿蒙团队集体大功连，对此你怎么看？](http://www.movie.hkepx.cn/xiju/1180114.htm)
+- [华为超6.1万名员工工资升一等](http://www.movie.hkepx.cn/movie/0847312.htm)
+- [新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？](http://www.play.hengshemaoyi.cn/xiju/5895126.htm)
+- [如何看待吴艳妮通过拉力学院考核，拿到拉力赛照跨界玩赛车？](http://www.play.hengshemaoyi.cn/kongbu/4629386.htm)
+- [韩国和日本在人口增长上开始分化](http://www.movie.hkepx.cn/xiju/6763243.htm)
+- [《我乘着风飞过来》素不相识的网友一人一句](http://www.movie.hkepx.cn/xiju/9186695.htm)
+- [王楚钦把小勒布伦打摔拍了](http://www.daogukj.com/pxvooxke/)
+- [比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？](http://www.movie.hkepx.cn/xiju/1116357.htm)
+- [谢娜摄影师道歉](http://www.movie.hkepx.cn/xiju/0923150.htm)
+- [DeepSeek推理验证昇腾950DT](http://www.daogukj.com/wwpryopq/)
+- [娃哈哈多个工厂停产发生了什么](http://www.play.hengshemaoyi.cn/kongbu/1228272.htm)
+- [12月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？](http://www.movie.hkepx.cn/xiju/6581777.htm)
+- [王楚钦把小勒布伦打得摔拍了](http://www.daogukj.com/ydetypas/)
+- [巴菲特 避税](http://www.movie.hkepx.cn/xiju/1440565.htm)
+- [黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？](http://www.movie.hkepx.cn/movie/0748348.htm)
+- [如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！](http://www.daogukj.com/7529047)
+- [任正非称芯片终将超越美国](http://www.play.hengshemaoyi.cn/kongbu/4951936.htm)
+- [运油-20“鲲”之大 一个屏幕装不下](http://www.movie.hkepx.cn/movie/9462286.htm)
+- [杨毅硬刚篮协](http://www.movie.hkepx.cn/xiju/6577988.htm)
+- [超越苹果的MR头显，会是它吗？PICO Space Pro上手](http://www.movie.hkepx.cn/movie/1711969.htm)
+- [“金沙江畔有人偷拆成昆铁路”不实](http://www.movie.hkepx.cn/movie/1556531.htm)
+- [文明交通 共启新程](http://www.play.hengshemaoyi.cn/kongbu/3467795.htm)
+- [巴菲特出生在今天还能成股神吗](http://www.movie.hkepx.cn/movie/2027222.htm)
 
 </details>
 
 ## 原始来源
 
-- [加油站作弊获利超百万仅罚1900元](https://www.baidu.com/s?wd=%E5%8A%A0%E6%B2%B9%E7%AB%99%E4%BD%9C%E5%BC%8A%E8%8E%B7%E5%88%A9%E8%B6%85%E7%99%BE%E4%B8%87%E4%BB%85%E7%BD%9A1900%E5%85%83&sa=fyb_news&rsv_dl=fyb_news)
+- [巴菲特曾说中国是彻底的经济奇迹](https://www.toutiao.com/trending/7714126101647654975/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714126101647654975%22%2C%22hot_board_impr_id%22%3A%22202612022159279558E03D47FDE58CBB65%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 46c2ecc4e60e8d57bfb6 -->
+<!-- content-fingerprint: 9dd8dea55558f8f43992 -->
