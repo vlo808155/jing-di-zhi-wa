@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 郭晶晶晚宴桌牌上写霍郭晶晶
+# 【纪录片】人生一串 第四季 05 往事回味
 
-> 来源：百度热搜 · 排名：第 20 位 · 热度：5905814 · 更新：2026-12-04T00:28:37+08:00
+> 来源：哔哩哔哩热门 · 排名：第 20 位 · 热度：967471 · 分类：社会·美食·旅行 · 更新：2026-12-04T16:58:51+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“郭晶晶晚宴桌牌上写霍郭晶晶”位列第 20 位，公开热度指标为 5905814。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“【纪录片】人生一串 第四季 05 往事回味”位列第 20 位，公开热度指标为 967471，榜单分类为“社会·美食·旅行”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，郭晶晶因晚宴桌牌上写着“霍郭晶晶”被疑冠夫姓登上热搜。网友解释称，此为香港老派宴会社交署名习惯。此前，二人结婚14年育有3名子女。
+来源公开摘要显示：本集不追新味，只听旧响。炉火照见的是人与岁月的对坐：有些故事早已过了能说清的年纪，只适合在炭火星子里半明半灭地搁着。串在签上翻动，像年轮在慢速回放；不必复盘得失，油脂落进炭膛的那一声，就是往事最体面的回音。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `社会·美食·旅行`
 
 ## 相关热点
 
-- [没想到是我们冤枉了许飞](jing-di-zhi-wa.md)
-- [俄方回应网传英法领导人聊天记录](hai-kuo-tian-kong.md)
-- [2627赛季NBA常规赛湖人 129:123 鹈鹕，如何评价这场比赛？](gao-zhan-yuan-zhu.md)
-- [《来生缘》中式志怪故事#神话故事#来生缘#AI短剧](xiong-you-cheng-zhu.md)
+- [AI时代 人们更需要干点“笨活儿”](jing-di-zhi-wa.md)
+- [张凌赫丞磊合作女主全重复了](hai-kuo-tian-kong.md)
+- [蔡天凤案3人被判终身监禁](gao-zhan-yuan-zhu.md)
+- [那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？](xiong-you-cheng-zhu.md)
 
 ## 站内推荐
 
-- [多 动 症 王 子](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
-- [《底层代码の冲突》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
-- [河南一地猪瘟致大量生猪死亡？不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
-- [胖东来收藏金条955元/克](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
-- [奈雪的茶创始人夫妇已申报缴纳个税](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
+- [《鸣潮》特别影像记录 | 联邦旧事](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
+- [《背对背哈气》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
+- [【去你的岛】我们总会和好的](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
+- [挑战那些年我们拍过的写真，还记得当年这些风格吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
+- [异人之下游戏 | 联动PV | 中式异能宇宙](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [成都：已全域取消“积分落户”](http://www.daogukj.com/vrzctubb/)
-- [【纪录片】人生一串 第四季 05 往事回味](http://www.daogukj.com/6886560)
-- [异人之下游戏 | 联动PV | 中式异能宇宙](http://www.movie.hkepx.cn/movie/9717106.htm)
-- [《来生缘》中式志怪故事#神话故事#来生缘#AI短剧](http://www.play.hengshemaoyi.cn/xiju/5241849.htm)
-- [女儿被爸爸打扮成了那个年代的“非主流”](http://www.daogukj.com/0392707)
-- [魏建军呼吁汽车保持「4 年一换代」节奏避免车型过快贬值，落地有哪些现实难点？](http://www.play.hengshemaoyi.cn/kongbu/2803464.htm)
-- [奶茶大战又要来了吗](http://www.movie.hkepx.cn/xiju/1334432.htm)
-- [那威1996年开讲五子棋](http://www.play.hengshemaoyi.cn/kongbu/2200403.htm)
-- [那威去世](http://www.play.hengshemaoyi.cn/kongbu/7911895.htm)
-- [俄方回应网传英法领导人聊天记录](http://www.movie.hkepx.cn/movie/9434304.htm)
-- [千年传承的刺客组织，练成子弹拐弯才毕业！脑洞大开的《通缉令》背后，连漫威都要谢谢他？](http://www.daogukj.com/9720422)
-- [央行将开展8000亿买断式逆回购操作](http://www.daogukj.com/5290019)
-- [金正恩逛天津提走一袋特产麻花](http://www.movie.hkepx.cn/movie/2595562.htm)
-- [吴孟达遗作《骗我一辈子》定档跨年](http://www.movie.hkepx.cn/movie/1663396.htm)
-- [男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？](http://www.daogukj.com/xmeoocun/)
-- [12306 新增「请不要为我分配静音车厢」选项，此举能减少乘客因乘车环境不同产生的矛盾吗？](http://www.daogukj.com/srvnzwkb/)
-- [【BLG】Viper·新的约定](http://www.daogukj.com/9309214)
-- [著名主持人那威去世 年仅58岁](http://www.play.hengshemaoyi.cn/kongbu/8088630.htm)
-- [花海发怒了](http://www.play.hengshemaoyi.cn/xiju/2775140.htm)
-- [《我乘着风飞过来》素不相识的网友一人一句](http://www.play.hengshemaoyi.cn/kongbu/3428499.htm)
-- [如何评价Minimax 发布的模型 M4？](http://www.daogukj.com/3278515)
-- [五笔打字为何无人问津了](http://www.movie.hkepx.cn/xiju/0756083.htm)
-- [张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？](http://www.daogukj.com/yszfskeo/)
-- [日媒：中国军方罕见点名日本](http://www.daogukj.com/exnmuhvg/)
-- [买瓜剧组的日常](http://www.play.hengshemaoyi.cn/kongbu/0838017.htm)
-- [张展硕破世界纪录夺冠](http://www.movie.hkepx.cn/xiju/4430016.htm)
-- [金正恩参观天津随行人员一路记笔记](http://www.play.hengshemaoyi.cn/xiju/8509628.htm)
-- [莎士比亚为什么能凭一己之力创造众多英文词汇？](http://www.daogukj.com/4084559)
-- [中戏演员说600一天没法接](http://www.play.hengshemaoyi.cn/kongbu/7290776.htm)
-- [2627赛季NBA常规赛湖人 129:123 鹈鹕，如何评价这场比赛？](http://www.movie.hkepx.cn/xiju/8703656.htm)
-- [又到凤凰花开的路口了](http://www.daogukj.com/xgwhpfta/)
-- [女子称妇科手术后体内发现一只手套](http://www.play.hengshemaoyi.cn/kongbu/5234043.htm)
-- [没想到是我们冤枉了许飞](http://www.play.hengshemaoyi.cn/xiju/0981929.htm)
-- [40秒回顾那威生平](http://www.daogukj.com/8836439)
-- [BLG官宣Viper离队](http://www.daogukj.com/syjkuwqb/)
-- [胖东来收藏金条955元/克](http://www.play.hengshemaoyi.cn/kongbu/5357592.htm)
-- [孩子把所有钱都充游戏了，中午在学校吃9.9的拼好饭，家长该多给孩子钱吃好点还是不闻不问？](http://www.daogukj.com/5545136)
-- [任正非感谢特朗普](http://www.daogukj.com/myafughb/)
-- [《不完全燃烧》首曝PV | 原爆点](http://www.daogukj.com/drenvtnu/)
-- [世界泳联回应张展硕夺冠](http://www.movie.hkepx.cn/movie/8190790.htm)
-- [李一桐塑料袋飞天舞惊艳全场](http://www.daogukj.com/uthpzicf/)
-- [太空中只能用铅笔，是真的吗？对此你有何了解？](http://www.play.hengshemaoyi.cn/kongbu/9527939.htm)
-- [“五险一金”升级为“六险一金”](http://www.daogukj.com/2678664)
-- [“短途蹭饭商务座”将成历史](http://www.daogukj.com/qevzlmky/)
-- [《背对背哈气》](http://www.play.hengshemaoyi.cn/kongbu/2252968.htm)
-- [“中餐”申遗成功 都经历了什么](http://www.movie.hkepx.cn/movie/6923701.htm)
-- [俄敦促各国撤离驻乌外交人员](http://www.daogukj.com/2329215)
-- [睡前9分钟修复皮质醇快速入睡](http://www.movie.hkepx.cn/movie/1652771.htm)
-- [全面推行中小学教师交流轮岗](http://www.play.hengshemaoyi.cn/xiju/2768861.htm)
-- [男子中千万大奖瞒妻12年](http://www.daogukj.com/8449888)
+- [微信明确：禁止账号多开](http://www.daogukj.com/vrzctubb/)
+- [【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】](http://www.daogukj.com/6886560)
+- [《重返未来：1999》「众声漫游夜」官方录播](http://www.movie.hkepx.cn/movie/9717106.htm)
+- [那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？](http://www.play.hengshemaoyi.cn/xiju/5241849.htm)
+- [尼泊尔宣布泥石流灾害中失踪的 3915 人全部遇难，哪些信息值得关注？](http://www.daogukj.com/0392707)
+- [开水烫一下餐具能杀菌？假的](http://www.play.hengshemaoyi.cn/kongbu/2803464.htm)
+- [张云龙提醒虞书欣讲话注意](http://www.movie.hkepx.cn/xiju/1334432.htm)
+- [浙江推行小学每周一天无作业日](http://www.play.hengshemaoyi.cn/kongbu/2200403.htm)
+- [开水烫一下餐具能杀菌？谣言](http://www.play.hengshemaoyi.cn/kongbu/7911895.htm)
+- [张凌赫丞磊合作女主全重复了](http://www.movie.hkepx.cn/movie/9434304.htm)
+- [颜宁否认 Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？](http://www.daogukj.com/9720422)
+- [杭州四季青冬装卖不动了](http://www.daogukj.com/5290019)
+- [中戏演员回应没法接600一天的戏](http://www.movie.hkepx.cn/movie/2595562.htm)
+- [中国中小学幼儿园教师1577万人](http://www.movie.hkepx.cn/movie/1663396.htm)
+- [如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？](http://www.daogukj.com/xmeoocun/)
+- [金正恩为何去了天津](http://www.daogukj.com/srvnzwkb/)
+- [《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！](http://www.daogukj.com/9309214)
+- [《底层代码の冲突》](http://www.play.hengshemaoyi.cn/kongbu/8088630.htm)
+- [近百名挑山工抬1.5吨变压器上泰山](http://www.play.hengshemaoyi.cn/xiju/2775140.htm)
+- [多个沉寂长达 17 年的比特币地址被激活，这意味着什么？会对加密货币市场产生什么影响？](http://www.play.hengshemaoyi.cn/kongbu/3428499.htm)
+- [人形机器兵首次亮相中国航展，这是什么？与机器狼协同执行任务，展现了哪些作战能力？背后涉及哪些突破？](http://www.daogukj.com/3278515)
+- [娜扎这一段比AI还美](http://www.movie.hkepx.cn/xiju/0756083.htm)
+- [金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？](http://www.daogukj.com/yszfskeo/)
+- [黄金这是咋了](http://www.daogukj.com/exnmuhvg/)
+- [演员叶璇称影视行业缺高学历创作者，「没有学数学怎么写《流浪地球》」，有道理吗？这行需要怎样的创作者？](http://www.play.hengshemaoyi.cn/kongbu/0838017.htm)
+- [《此刻的生活》开播口碑](http://www.movie.hkepx.cn/xiju/4430016.htm)
+- [世界线混乱 我大意了没有闪](http://www.play.hengshemaoyi.cn/xiju/8509628.htm)
+- [条子哥辟谣去世](http://www.daogukj.com/4084559)
+- [明年 我们会没有电影看吗](http://www.play.hengshemaoyi.cn/kongbu/7290776.htm)
+- [蔡天凤案3人被判终身监禁](http://www.movie.hkepx.cn/xiju/8703656.htm)
+- [买瓜剧组的日常](http://www.daogukj.com/xgwhpfta/)
+- [曝青稚与前女友新合照](http://www.play.hengshemaoyi.cn/kongbu/5234043.htm)
+- [AI时代 人们更需要干点“笨活儿”](http://www.play.hengshemaoyi.cn/xiju/0981929.htm)
+- [黄仁勋听证会特朗普都看不下去了](http://www.daogukj.com/8836439)
+- [马斯克要烧毁1000颗卫星](http://www.daogukj.com/syjkuwqb/)
+- [挑战那些年我们拍过的写真，还记得当年这些风格吗？](http://www.play.hengshemaoyi.cn/kongbu/5357592.htm)
+- [AI继续发展对人类有何影响](http://www.daogukj.com/5545136)
+- [黄仁勋听证会遭炮轰 特朗普声援](http://www.daogukj.com/myafughb/)
+- [早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？](http://www.daogukj.com/drenvtnu/)
+- [曝无畏九尾一诺春季赛休息](http://www.movie.hkepx.cn/movie/8190790.htm)
+- [【105分钟/MC大电影】在一个区块生存3000天后，它变成了....](http://www.daogukj.com/uthpzicf/)
+- [林诗栋上场前发现穿错衣服](http://www.play.hengshemaoyi.cn/kongbu/9527939.htm)
+- [官方回应卖个人闲置品要交税](http://www.daogukj.com/2678664)
+- [【BLG】Viper·新的约定](http://www.daogukj.com/qevzlmky/)
+- [婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？](http://www.play.hengshemaoyi.cn/kongbu/2252968.htm)
+- [中国的三张“身份牌”亮了](http://www.movie.hkepx.cn/movie/6923701.htm)
+- [两京十五日豆瓣分型](http://www.daogukj.com/2329215)
+- [“敌人看到它得多绝望啊”](http://www.movie.hkepx.cn/movie/1652771.htm)
+- [清清来狼队降薪降了一半](http://www.play.hengshemaoyi.cn/xiju/2768861.htm)
+- [蔡天凤案警员听到裁决后落泪](http://www.daogukj.com/8449888)
 
 </details>
 
 ## 原始来源
 
-- [郭晶晶晚宴桌牌上写霍郭晶晶](https://www.baidu.com/s?wd=%E9%83%AD%E6%99%B6%E6%99%B6%E6%99%9A%E5%AE%B4%E6%A1%8C%E7%89%8C%E4%B8%8A%E5%86%99%E9%9C%8D%E9%83%AD%E6%99%B6%E6%99%B6&sa=fyb_news&rsv_dl=fyb_news)
+- [【纪录片】人生一串 第四季 05 往事回味](https://b23.tv/BV1tL1kzwEkx)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 70ef97a88c53e00e2bc7 -->
+<!-- content-fingerprint: 655f8585b148deae0c6c -->
