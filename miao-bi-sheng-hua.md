@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 22岁男生爬山失联28天家属发声
+# Windows XP经典壁纸作者去世
 
-> 来源：百度热搜 · 排名：第 19 位 · 热度：5990979 · 更新：2026-12-06T01:15:11+08:00
+> 来源：百度热搜 · 排名：第 19 位 · 热度：6000952 · 更新：2026-12-06T07:16:19+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“22岁男生爬山失联28天家属发声”位列第 19 位，公开热度指标为 5990979。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“Windows XP经典壁纸作者去世”位列第 19 位，公开热度指标为 6000952。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：22岁985直博生攀登大板召雪山，失联28天仍无音讯。他和另外3人非法穿越，同伴下撤后其独自冲顶失联；当地已开展两轮搜救，均未找到人，男生父亲发声感谢救援人员，仍期盼奇迹发生。
+来源公开摘要显示：据美媒报道，Windows XP经典壁纸《幸福》摄影师查尔斯·奥里尔于11月17日去世，享年84岁。他于1996年拍下该照片，以10万美元将版权出售给微软。该照片覆盖超10亿台设备，尽管错失巨额收益，他仍为照片未经过后期处理感到骄傲。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [最帅保洁大叔再就业](sheng-dong-huo-po.md)
-- [孙千黑色抹胸礼服冷艳飒爽](xu-xu-ru-sheng.md)
-- [想学量子力学，线性代数需要学成什么水平？](huo-ling-huo-xian.md)
-- [“烂大街的爱 不如妈妈炒的一盘菜 爱你老妈”](you-sheng-you-se.md)
+- [家里恶臭瘦十几斤竟因楼上私改管道](sheng-dong-huo-po.md)
+- [基础教育迎来全方位改革](xu-xu-ru-sheng.md)
+- [小学班主任1天没收3本“纸质短剧”，内容不是霸总就是重生，这对孩子的危害有多大？卖“纸质短剧”违法吗？](huo-ling-huo-xian.md)
+- [《临阵突破》](you-sheng-you-se.md)
 
 ## 站内推荐
 
-- [《仙剑奇侠传四：重制》——浮生万象](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [《G T A : 上 海》](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [我确实拿这卡没办法【水无月菌】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
 - [【纪录片】守护解放西·传承季 第3集 停！越界了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [领导叫我拍竖屏但是太难了](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [李乃文胡军内场“闹掰”](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [隧道事故客车乘客多为福建籍务工人员](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [马斯克回应“冯骥之问”](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [第一次来俄罗斯，被陌生人邀请去家里住？](http://www.play.hengshemaoyi.cn/xiju/5042626.htm)
+- [《仙剑奇侠传四：重制》——浮生万象](http://www.play.hengshemaoyi.cn/xiju/5042626.htm)
 - [22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？](http://www.play.hengshemaoyi.cn/xiju/7956106.htm)
 - [世界最快高铁列车完成设计定型](http://www.movie.hkepx.cn/movie/4841456.htm)
-- [逐玉年度剧王](http://www.movie.hkepx.cn/xiju/7247523.htm)
+- [币圈继续崩盘](http://www.movie.hkepx.cn/xiju/7247523.htm)
 - [专家：歼-35性能大大超过美国F-35](http://www.movie.hkepx.cn/movie/5948248.htm)
 - [最帅保洁大叔入职4A级景区](http://www.daogukj.com/jeqkpawe/)
-- [上线就送十连抽](http://www.daogukj.com/4687345)
-- [我确实拿这卡没办法【水无月菌】](http://www.daogukj.com/vpnhlcyn/)
-- [曝江疏影结婚了](http://www.movie.hkepx.cn/movie/1315163.htm)
-- [白鹿裙子被沈腾椅子压住了](http://www.daogukj.com/rwppwnza/)
-- [小伙吃一次槟榔最终确诊口腔癌](http://www.play.hengshemaoyi.cn/kongbu/1523322.htm)
-- [如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？](http://www.daogukj.com/2194242)
+- [【AI娘在大学】5~8集合集篇](http://www.daogukj.com/4687345)
+- [「神圣的誓约」——《少女前线2：追放》莉丝贝特角色PV公开](http://www.daogukj.com/vpnhlcyn/)
+- [王楚然尖叫之夜内场最忙的人](http://www.movie.hkepx.cn/movie/1315163.htm)
+- [高市早苗长文回应高额化妆费](http://www.daogukj.com/rwppwnza/)
+- [王楚钦：中国队永远是最强的](http://www.play.hengshemaoyi.cn/kongbu/1523322.htm)
+- [如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？](http://www.daogukj.com/2194242)
 - [张凌赫获尖叫男演员奖](http://www.play.hengshemaoyi.cn/xiju/4017132.htm)
 - [田曦薇获尖叫女演员奖](http://www.movie.hkepx.cn/xiju/3408542.htm)
 - [火焰笼罩全身 消防员死战不退救11人](http://www.daogukj.com/awgjlldl/)
-- [沈海高速隧道事故已致26人死亡](http://www.play.hengshemaoyi.cn/xiju/6207562.htm)
-- [《仙剑奇侠传四：重制》——浮生万象](http://www.daogukj.com/mrofapbq/)
-- [又有3550枚BTC被激活](http://www.play.hengshemaoyi.cn/kongbu/5453073.htm)
-- [特斯拉辅助驾驶在华推送意味什么](http://www.play.hengshemaoyi.cn/xiju/6087046.htm)
-- [黄景瑜关晓彤同框](http://www.movie.hkepx.cn/movie/8965197.htm)
-- [巴菲特对成功的定义是「你爱的人是否也爱你」，如何理解这句话？](http://www.play.hengshemaoyi.cn/kongbu/7748359.htm)
-- [你的宠物可能早已经被替换了！小心伪生物！](http://www.movie.hkepx.cn/xiju/0862966.htm)
-- [小区禁止外卖上楼 机器人送1次0.99元](http://www.play.hengshemaoyi.cn/kongbu/9726074.htm)
-- [李乃文胡军内场“闹掰”](http://www.movie.hkepx.cn/movie/4830470.htm)
-- [孙千黑色抹胸礼服冷艳飒爽](http://www.play.hengshemaoyi.cn/xiju/3660611.htm)
-- [南昌某地起火致3名消防员牺牲？假](http://www.daogukj.com/7984737)
-- [赵丽颖 浪琴](http://www.movie.hkepx.cn/movie/5738447.htm)
+- [逐玉年度剧王](http://www.play.hengshemaoyi.cn/xiju/6207562.htm)
+- [《G T A : 上 海》](http://www.daogukj.com/mrofapbq/)
+- [美官员证实黄仁勋安全许可被撤销](http://www.play.hengshemaoyi.cn/kongbu/5453073.htm)
+- [小伙吃一次槟榔最终确诊口腔癌](http://www.play.hengshemaoyi.cn/xiju/6087046.htm)
+- [这类粗粮会让血糖飙升](http://www.movie.hkepx.cn/movie/8965197.htm)
+- [有哪些事，你去了美国才知道？](http://www.play.hengshemaoyi.cn/kongbu/7748359.htm)
+- [如何评价珠海航展展出的最新一款五代机LDMF以及和苏75一样拥有有人无人的双形态？](http://www.movie.hkepx.cn/xiju/0862966.htm)
+- [“直播间爆单”实际是贴片](http://www.play.hengshemaoyi.cn/kongbu/9726074.htm)
+- [马斯克回应“冯骥之问”](http://www.movie.hkepx.cn/movie/4830470.htm)
+- [基础教育迎来全方位改革](http://www.play.hengshemaoyi.cn/xiju/3660611.htm)
+- [曝江疏影结婚了](http://www.daogukj.com/7984737)
+- [疑似港男怒吼内地酒店前台职员](http://www.movie.hkepx.cn/movie/5738447.htm)
 - [陆毅女儿出道首秀](http://www.daogukj.com/cjltxhnp/)
-- [王楚然尖叫之夜内场最忙的人](http://www.play.hengshemaoyi.cn/kongbu/7175788.htm)
-- [人类为啥至今无法根治糖尿病](http://www.movie.hkepx.cn/movie/4124367.htm)
-- [顶尖华人AI人才为何集体离开美国](http://www.play.hengshemaoyi.cn/xiju/7951635.htm)
-- [网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办？](http://www.play.hengshemaoyi.cn/xiju/9311263.htm)
-- [灭霸这个臭校尉，打个三国杀口糊一整把（2）](http://www.daogukj.com/qhynwuoo/)
-- [如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？](http://www.play.hengshemaoyi.cn/xiju/2836720.htm)
-- [遭围殴身亡华人厨师每天工作超11小时](http://www.daogukj.com/0046089)
-- [张雪宣布新厂将开工，投资超 9 亿元，年产能 50 万台，这对机车行业来说意味着什么？](http://www.play.hengshemaoyi.cn/kongbu/6160337.htm)
-- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](http://www.play.hengshemaoyi.cn/kongbu/7581667.htm)
+- [肖战不参加单视频平台活动好几年了](http://www.play.hengshemaoyi.cn/kongbu/7175788.htm)
+- [宝宝表情加手势催促妈妈哄睡觉](http://www.movie.hkepx.cn/movie/4124367.htm)
+- [最帅保洁大叔决定继续干保洁](http://www.play.hengshemaoyi.cn/xiju/7951635.htm)
+- [12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？](http://www.play.hengshemaoyi.cn/xiju/9311263.htm)
+- [上线就送十连抽](http://www.daogukj.com/qhynwuoo/)
+- [183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？](http://www.play.hengshemaoyi.cn/xiju/2836720.htm)
+- [父母给精神发育迟滞女儿留千万遗产](http://www.daogukj.com/0046089)
+- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](http://www.play.hengshemaoyi.cn/kongbu/6160337.htm)
+- [我确实拿这卡没办法【水无月菌】](http://www.play.hengshemaoyi.cn/kongbu/7581667.htm)
 - [业内：后续房价或全面上涨](http://www.movie.hkepx.cn/movie/1557680.htm)
-- [12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？](http://www.movie.hkepx.cn/movie/5183784.htm)
-- [小老虎进村睡觉被相关部门带走救助](http://www.movie.hkepx.cn/xiju/8111897.htm)
+- [小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？](http://www.movie.hkepx.cn/movie/5183784.htm)
+- [未来10年孩子要往这些方向培养](http://www.movie.hkepx.cn/xiju/8111897.htm)
 - [有参照物才知道万吨级导弹驱逐舰多大](http://www.play.hengshemaoyi.cn/kongbu/4378701.htm)
 - [国务院安委会对福建隧道火灾挂牌督办](http://www.daogukj.com/7904792)
-- [如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？](http://www.movie.hkepx.cn/xiju/7283893.htm)
-- [【虎纹章鱼】哈基米音乐官方实录来啦！！](http://www.daogukj.com/4389315)
-- [领导叫我拍竖屏但是太难了](http://www.movie.hkepx.cn/xiju/0722929.htm)
-- [终于懂了亲人离世是一辈子的潮湿](http://www.play.hengshemaoyi.cn/kongbu/4443491.htm)
-- [孙楠李佳薇再次搭档唱《海阔天空》](http://www.daogukj.com/4354382)
+- [钟南山不认同未来医生会失业，称AI无法替代医生沟通与共情能力，有道理吗？AI时代医生的核心价值是什么？](http://www.movie.hkepx.cn/xiju/7283893.htm)
+- [灭霸这个臭校尉，打个三国杀口糊一整把（2）](http://www.daogukj.com/4389315)
+- [隧道事故客车乘客多为福建籍务工人员](http://www.movie.hkepx.cn/xiju/0722929.htm)
+- [南天门计划一战机原地垂直起飞](http://www.play.hengshemaoyi.cn/kongbu/4443491.htm)
+- [鸿蒙盛典竖屏直播设备是22台手机](http://www.daogukj.com/4354382)
 - [为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？](http://www.daogukj.com/4226089)
-- [狂揽近800万元？赵露思卖耳机大赚](http://www.movie.hkepx.cn/xiju/3342028.htm)
-- [神舟二十三航天员着陆时为何连续喊发](http://www.daogukj.com/jkvkxuzz/)
+- [在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】](http://www.movie.hkepx.cn/xiju/3342028.htm)
+- [人类为啥至今无法根治糖尿病](http://www.daogukj.com/jkvkxuzz/)
 
 </details>
 
 ## 原始来源
 
-- [22岁男生爬山失联28天家属发声](https://www.baidu.com/s?wd=22%E5%B2%81%E7%94%B7%E7%94%9F%E7%88%AC%E5%B1%B1%E5%A4%B1%E8%81%9428%E5%A4%A9%E5%AE%B6%E5%B1%9E%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news)
+- [Windows XP经典壁纸作者去世](https://www.baidu.com/s?wd=Windows+XP%E7%BB%8F%E5%85%B8%E5%A3%81%E7%BA%B8%E4%BD%9C%E8%80%85%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 2408d957715f3aafda17 -->
+<!-- content-fingerprint: 0870e2761b577a0e71e0 -->
