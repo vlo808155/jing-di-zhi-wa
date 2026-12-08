@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 外交部回应中国公民在纽约遇袭身亡
+# 美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？
 
-> 来源：今日头条热榜 · 排名：第 20 位 · 热度：3665602 · 分类：热门事件 · 更新：2026-12-07T20:10:01+08:00
+> 来源：知乎热榜 · 排名：第 20 位 · 热度：80 万热度 · 分类：问答 · 更新：2026-12-08T10:06:57+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“外交部回应中国公民在纽约遇袭身亡”位列第 20 位，公开热度指标为 3665602，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？”位列第 20 位，公开热度指标为 80 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：北京时间12月7日上午10点，美国纳斯达克交易所将正式启动每周五个交易日、每天23小时的交易机制，也就是通宵交易模式。意味着全球不同时区的投资者有更长时间参与美股市场交易。 此前，纳斯达克的常规交易时段为美东时间上午9点半至下午4点，算上盘前和盘后交易，纳斯达克一天可以交易16小时。按照新安排，美东时间晚上8点盘后交易结束，晚上9点开启隔夜交易，持续至次日凌晨3点55分。由此，纳斯达克进入每周五天、每天近23小时的交易模式。 按冬令时换算，纳斯达克首个隔夜交易时段从北京时间12月7日上午10点持续到下午4点55分，与A股上午10点至11点半、下午1点至3
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [中本聪的 110 万枚 BTC 是否应该冻结？](miao-bi-sheng-hua.md)
-- [多 动 症 王 子 2.0](sheng-dong-huo-po.md)
-- [上海一鲁迅雕像手上香烟只剩烟头](xu-xu-ru-sheng.md)
-- [赵丽颖说这波热度送姐妹](huo-ling-huo-xian.md)
+- [【第一视角】我做了三辆痛车！硬控甲亢哥！！！](miao-bi-sheng-hua.md)
+- [张震岳的妻子是ALin的表妹](sheng-dong-huo-po.md)
+- [躺着吃利息的时代结束了吗](xu-xu-ru-sheng.md)
+- [特斯拉与SpaceX终止合并谈判，双方未能就估值等条款达成一致，造成双方合并谈判黄了的最大原因是啥？](huo-ling-huo-xian.md)
 
 ## 站内推荐
 
-- [华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [如何看视频博主「无穷小亮的科普日常」所讨论的「基围虾」问题？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [王牌10阵容](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [于东来发文自剖：35岁前心眼小爱计较](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [航展中东榜一大哥开启买买买模式](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [人类统一不爽行为：](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [后会友期2](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [如何评价「翼龙」系列无人机？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [《红与黑》的主人公于连为什么最终会选择去死而不接受上诉？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？](http://www.movie.hkepx.cn/movie/8910900.htm)
-- [甲亢哥中国行直播](http://www.play.hengshemaoyi.cn/kongbu/1452959.htm)
-- [美国防部宣布停用“友军误击”](http://www.movie.hkepx.cn/movie/4326545.htm)
-- [为什么家财万贯的奇异博士，只是因为遭遇了一场小车祸导致手骨折了，就彻底返贫了呢？](http://www.movie.hkepx.cn/movie/1643509.htm)
-- [王牌10阵容](http://www.daogukj.com/3734905)
-- [小米18](http://www.play.hengshemaoyi.cn/kongbu/4707077.htm)
-- [为什么Kimi K3总是用英语思考？](http://www.play.hengshemaoyi.cn/xiju/9679366.htm)
-- [【登陆少年】《ō、ó、ǒ、ò、o！》EP44 桌游大作战](http://www.movie.hkepx.cn/movie/8897904.htm)
-- [男子捂死女友扔下楼 从无罪改判死缓](http://www.play.hengshemaoyi.cn/xiju/8041326.htm)
-- [官方证实：梁杰财是中国公民](http://www.daogukj.com/8279615)
-- [纽约地铁又发生一起命案](http://www.movie.hkepx.cn/xiju/6205852.htm)
-- [大连公交雪天打滑全车人一起蹦](http://www.movie.hkepx.cn/xiju/0712642.htm)
-- [苏姿丰为遇害华人厨师梁杰财捐款](http://www.movie.hkepx.cn/xiju/6035249.htm)
-- [梁杰财案15岁嫌疑人曾8次被捕](http://www.daogukj.com/4744923)
-- [航展中东榜一大哥开启买买买模式](http://www.movie.hkepx.cn/movie/5089029.htm)
-- [磊哥为什么老玩这些原始人，因为这是另一个机制的问题](http://www.movie.hkepx.cn/movie/2615772.htm)
-- [体坛](http://www.play.hengshemaoyi.cn/kongbu/7334127.htm)
-- [今天吃腊肉糯米稀饭](http://www.daogukj.com/ptpekaap/)
-- [40分钟超长大合集！【豪物语】豪想做个普通人 1-5集精剪完整版！有彩蛋！【UP动画】](http://www.daogukj.com/7356664)
-- [中本聪的 110 万枚 BTC 是否应该冻结？](http://www.daogukj.com/ayichqdz/)
-- [如何向孩子解释住在雪屋里的人冷不冷？生火的话冰屋会融化吗？](http://www.movie.hkepx.cn/xiju/2706147.htm)
-- [《欢迎来龙餐馆》里的托尼王为什么一再强调自己是一等兵？](http://www.play.hengshemaoyi.cn/xiju/6688215.htm)
-- [顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？](http://www.daogukj.com/cndcdbte/)
-- [两名试飞员牺牲前说再做一遍一二三](http://www.daogukj.com/3515388)
-- [量子纠缠现象太神奇了，两个粒子能瞬间相互影响，哪怕离得超级远，这背后的原理是什么呢？](http://www.movie.hkepx.cn/movie/2280366.htm)
-- [中国厨师遇害案17岁嫌犯或终身监禁](http://www.movie.hkepx.cn/xiju/9102843.htm)
-- [赵福民回归？](http://www.movie.hkepx.cn/xiju/6537051.htm)
+- [既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？](http://www.movie.hkepx.cn/movie/8910900.htm)
+- [英伟达、微软、OpenAI宣布结盟](http://www.play.hengshemaoyi.cn/kongbu/1452959.htm)
+- [多家车企智驾要收费了](http://www.movie.hkepx.cn/movie/4326545.htm)
+- [独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如何维权？](http://www.movie.hkepx.cn/movie/1643509.htm)
+- [后会友期2](http://www.daogukj.com/3734905)
+- [歼-35A马赫环太炫了](http://www.play.hengshemaoyi.cn/kongbu/4707077.htm)
+- [【短的发布会】星光盛典“亿数成分”爆表！科技春晚拉开鸿蒙生态新序幕](http://www.play.hengshemaoyi.cn/xiju/9679366.htm)
+- [迪迦×诺亚～我们天下第一好！【手搓定格动画】](http://www.movie.hkepx.cn/movie/8897904.htm)
+- [中方强烈谴责巴基斯坦恐袭事件](http://www.play.hengshemaoyi.cn/xiju/8041326.htm)
+- [绍伊古抵京](http://www.daogukj.com/8279615)
+- [没有成本全是利润](http://www.movie.hkepx.cn/xiju/6205852.htm)
+- [解放军拎出了珠海航展最靓的包](http://www.movie.hkepx.cn/xiju/0712642.htm)
+- [梁杰财遇袭身亡案2人被控谋杀罪](http://www.movie.hkepx.cn/xiju/6035249.htm)
+- [曝黄旭熙要结婚](http://www.daogukj.com/4744923)
+- [《红与黑》的主人公于连为什么最终会选择去死而不接受上诉？](http://www.movie.hkepx.cn/movie/5089029.htm)
+- [3.8万余份孕妇血样被非法走私出境](http://www.movie.hkepx.cn/movie/2615772.htm)
+- [山西男篮主场力克北京男篮](http://www.play.hengshemaoyi.cn/kongbu/7334127.htm)
+- [张震岳方回应低俗言论](http://www.daogukj.com/ptpekaap/)
+- [爸爸用针筒为女儿手搓抓娃娃机](http://www.daogukj.com/7356664)
+- [【第一视角】我做了三辆痛车！硬控甲亢哥！！！](http://www.daogukj.com/ayichqdz/)
+- [卷！接着卷！](http://www.movie.hkepx.cn/xiju/2706147.htm)
+- [陈翔六点半：有人卖炒饭，有人在“炒饭”](http://www.play.hengshemaoyi.cn/xiju/6688215.htm)
+- [你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？](http://www.daogukj.com/cndcdbte/)
+- [已婚女子趁男友午睡将其杀害](http://www.daogukj.com/3515388)
+- [【纪录片】蓝色和声 01 蓝色](http://www.movie.hkepx.cn/movie/2280366.htm)
+- [奥迪中国被曝裁员，涉及研发、销售、公关多个部门，补偿方案为「N+4」，裁员的原因是啥？将带来哪些影响？](http://www.movie.hkepx.cn/xiju/9102843.htm)
+- [儿子今年初二，最近我发现他偷偷吸烟，告诉他太小不能吸，他说朋友都吸，我该怎么制止他？](http://www.movie.hkepx.cn/xiju/6537051.htm)
 - [国家数据集团发布严正声明](http://www.daogukj.com/vzsgeebf/)
-- [卷！接着卷！](http://www.play.hengshemaoyi.cn/kongbu/3922698.htm)
-- [甲亢哥与卤鹅哥再见面激动相拥](http://www.play.hengshemaoyi.cn/kongbu/6040149.htm)
-- [【纪录片】蓝色和声 01 蓝色](http://www.daogukj.com/4077362)
-- [如何看待媒体称「国家队入市不是为了赚钱，而是带着打破市场极度悲观情绪循环的使命入市的」？](http://www.movie.hkepx.cn/movie/8186635.htm)
-- [高层会议1个月三提稳市](http://www.daogukj.com/hrahgoeh/)
-- [上海男篮裁掉拉塞尔，加上此前离队的麦基，「垃基」组合全部离队，NBA明星为何会打不明白CBA？](http://www.movie.hkepx.cn/xiju/7623213.htm)
-- [张国清同志兼任上海市委书记](http://www.play.hengshemaoyi.cn/kongbu/4814140.htm)
-- [SM回应jayjay和yuha恋情](http://www.daogukj.com/3537481)
-- [靠 Vibe Coding 完成整个项目，却看不懂大部分代码，这样的路能走多远？](http://www.play.hengshemaoyi.cn/kongbu/7154027.htm)
-- [甲亢哥抵达上海，在外滩打太极、跳闪身步，他这次亚洲之行有哪些看点？](http://www.play.hengshemaoyi.cn/xiju/0242395.htm)
-- [华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？](http://www.play.hengshemaoyi.cn/xiju/7718342.htm)
-- [谁说“胖妞”不灵活](http://www.play.hengshemaoyi.cn/kongbu/7089205.htm)
-- [数码博主爆料 iPhone18 全球首发 9G 内存，苹果推出 9G 这种特殊内存规格有哪些考量？](http://www.play.hengshemaoyi.cn/xiju/7227900.htm)
-- [王克强将军逝世 享年94岁](http://www.daogukj.com/9191044)
-- [马年最长的两个“月”要来了](http://www.daogukj.com/6256754)
-- [工行 2025 年总资产达 53.48 万亿，成全球首家突破 50 万亿的银行，怎样解读这一业绩？](http://www.play.hengshemaoyi.cn/kongbu/3838323.htm)
-- [《临阵突破》](http://www.movie.hkepx.cn/movie/3822357.htm)
-- [吴彦祖：看厨师被围殴视频恶心又愤怒](http://www.movie.hkepx.cn/movie/9519234.htm)
-- [现在就出发4大爆综](http://www.play.hengshemaoyi.cn/xiju/4782804.htm)
-- [奥迪中国被曝裁员，涉及研发、销售、公关多个部门，补偿方案为「N+4」，裁员的原因是啥？将带来哪些影响？](http://www.daogukj.com/urxbddis/)
-- [丞磊徐若晗尖叫之夜0互动](http://www.movie.hkepx.cn/xiju/7315864.htm)
-- [娃哈哈下沙基地被曝多产线停摆，员工待岗收入锐减，部分或按0.6N签离职，大桶水出现缺货，具体情况如何？](http://www.play.hengshemaoyi.cn/xiju/8904435.htm)
+- [《 窝 很 胆 小 ！》](http://www.play.hengshemaoyi.cn/kongbu/3922698.htm)
+- [几十名挑山工抬1.5吨变压器游客发声](http://www.play.hengshemaoyi.cn/kongbu/6040149.htm)
+- [直击中国航展](http://www.daogukj.com/4077362)
+- [中国30年前是买家 30年后是卖家](http://www.movie.hkepx.cn/movie/8186635.htm)
+- [「南天门计划」亮相珠海航展，新机型「寒光」乙型首次亮相，有哪些值得期待的亮点？](http://www.daogukj.com/hrahgoeh/)
+- [“乌龟大师，我悟了！”](http://www.movie.hkepx.cn/xiju/7623213.htm)
+- [桂D7B755隧道教科书式救援](http://www.play.hengshemaoyi.cn/kongbu/4814140.htm)
+- [甲亢哥打卡C罗巨型雕像](http://www.daogukj.com/3537481)
+- [你 到 底 有 几 个 妈 妈？！](http://www.play.hengshemaoyi.cn/kongbu/7154027.htm)
+- [华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？](http://www.play.hengshemaoyi.cn/xiju/0242395.htm)
+- [女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？](http://www.play.hengshemaoyi.cn/xiju/7718342.htm)
+- [纯稚](http://www.play.hengshemaoyi.cn/kongbu/7089205.htm)
+- [遇袭中国厨师手机屏保写着平安幸福](http://www.play.hengshemaoyi.cn/xiju/7227900.htm)
+- [梁杰财案两名嫌疑人被控谋杀罪](http://www.daogukj.com/9191044)
+- [感激相遇，家人们有缘再见！](http://www.daogukj.com/6256754)
+- [中国生产了全球约 90% 的烟花，为什么这个行业却几乎跑不出一家稳健的上市公司？](http://www.play.hengshemaoyi.cn/kongbu/3838323.htm)
+- [中央定调2027年经济 释放重要信号](http://www.movie.hkepx.cn/movie/3822357.htm)
+- [女童抑郁住院期间遭患者家属猥亵](http://www.movie.hkepx.cn/movie/9519234.htm)
+- [甲亢哥与卤鹅哥再见面激动相拥](http://www.play.hengshemaoyi.cn/xiju/4782804.htm)
+- [广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？](http://www.daogukj.com/urxbddis/)
+- [星二代集体接班](http://www.movie.hkepx.cn/xiju/7315864.htm)
+- [我的中文还可以吧?](http://www.play.hengshemaoyi.cn/xiju/8904435.htm)
 
 </details>
 
 ## 原始来源
 
-- [外交部回应中国公民在纽约遇袭身亡](https://www.toutiao.com/trending/7716430496279891498/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716430496279891498%22%2C%22hot_board_impr_id%22%3A%222026120720095990257A730ED82C19B275%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？](https://www.zhihu.com/question/2113199512382615940)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 360c0f320697f66d3dfc -->
+<!-- content-fingerprint: 9f698872cc6d56bf6092 -->
