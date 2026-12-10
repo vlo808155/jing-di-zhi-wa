@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 油价
+# “22亿巨贪”杨有林被执行死刑
 
-> 来源：微博热搜 · 排名：第 18 位 · 热度：299839 · 分类：财经 · 更新：2026-12-09T19:05:43+08:00
+> 来源：今日头条热榜 · 排名：第 18 位 · 热度：4576586 · 分类：热门事件 · 更新：2026-12-10T09:26:14+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“油价”位列第 18 位，公开热度指标为 299839，榜单分类为“财经”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，““22亿巨贪”杨有林被执行死刑”位列第 18 位，公开热度指标为 4576586，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `财经`
+`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
 
 ## 相关热点
 
-- [绍伊古：我非常喜欢中国艺术作品](jian-wei-zhi-zhu.md)
-- [毕马威报告估算国内不良资产已超10万亿元，且出现了「银行不愿贱卖、AMC不敢高买」的僵局，如何解读？](du-ju-hui-yan.md)
-- [【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？](bie-ju-jiang-xin.md)
-- [现在的馒头界早已是next level](qiao-duo-tian-gong.md)
+- [卫健委称福建三明医改后医生平均薪资翻倍，是真的吗？医生年薪制这么香吗？](jian-wei-zhi-zhu.md)
+- [灭悟空三陪白骨精](du-ju-hui-yan.md)
+- [甲亢哥吃西湖醋鱼后空翻](bie-ju-jiang-xin.md)
+- [梁杰财的妻子没在广东](qiao-duo-tian-gong.md)
 
 ## 站内推荐
 
-- [杨有林被执行死刑](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
-- [云初令开播](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
-- [沈腾 长剧](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
-- [刘亦菲的三次发声](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
-- [白小纯公主抱青稚 AI图](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
+- [美联储加息落地金价跳水](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
+- [美联储主席：美国经济正强劲扩张](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
+- [香港金管局将基准利率上调25个基点](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
+- [北京消协测试80款羽绒服](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
+- [曝高市主动约见普京反被问有何目的](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [谢娜十年没联系张卫健](http://www.daogukj.com/4857502)
-- [法官法庭安抚凶手 总统怒斥禽兽 亚裔怒火终点燃](http://www.daogukj.com/fxomsuem/)
-- [30年航展 见证航空工业时代跨越](http://www.play.hengshemaoyi.cn/xiju/4881423.htm)
-- [《流浪地球3》新角色](http://www.movie.hkepx.cn/xiju/2224998.htm)
-- [2026中国经济微镜头](http://www.daogukj.com/xislksiq/)
-- [孙颖莎王楚钦3-1逆转德国组合](http://www.play.hengshemaoyi.cn/xiju/6197430.htm)
-- [全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁](http://www.play.hengshemaoyi.cn/kongbu/7579186.htm)
-- [梁杰财案嫌疑人出庭仍在玩手机，出庭状态引发争议，如何看待这种表现？缺乏关爱能成为未成年犯罪的借口吗？](http://www.movie.hkepx.cn/xiju/3925704.htm)
-- [明知道100℃开水几十秒不能杀菌，人们饭前还是坚持用开水烫碗筷的原因是什么？](http://www.daogukj.com/zjqbftsa/)
-- [XXXXL月亮要来了](http://www.daogukj.com/odtszjmj/)
-- [字节内部全员信](http://www.movie.hkepx.cn/movie/8285885.htm)
-- [沈腾 长剧](http://www.movie.hkepx.cn/xiju/1770369.htm)
-- [杨有林被执行死刑](http://www.daogukj.com/8527580)
-- [银行卡里86万被异地转走 银行赔60万](http://www.daogukj.com/9299314)
-- [白敬亭4000万入局建筑装饰生意](http://www.daogukj.com/5812229)
-- [“养了128个人”不是霸座的理由](http://www.play.hengshemaoyi.cn/kongbu/7722959.htm)
-- [12月7日中央政治局会议释放了哪些信号？对普通人有何影响？](http://www.daogukj.com/5338633)
-- [女孩丢失95元报警 民警找回还多给5块](http://www.movie.hkepx.cn/xiju/7272064.htm)
-- [绍伊古：我非常喜欢中国艺术作品](http://www.play.hengshemaoyi.cn/xiju/6013797.htm)
-- [教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？](http://www.daogukj.com/3351222)
-- [周杰伦《纽约地铁》](http://www.play.hengshemaoyi.cn/xiju/0501282.htm)
-- [网友称不要给 AI 乱传文件，容易泄露隐私并被拿去训练，真有这么严重吗？用AI时需要注意哪些隐私安全？](http://www.movie.hkepx.cn/movie/7142641.htm)
-- [刘亦菲的三次发声](http://www.play.hengshemaoyi.cn/xiju/6184047.htm)
-- [如何评价《流浪地球 3》首支片段？](http://www.movie.hkepx.cn/xiju/5072930.htm)
-- [梁杰财](http://www.daogukj.com/mkxvsuhn/)
-- [梁杰财案嫌犯母亲法庭外大骂摄影师](http://www.daogukj.com/9044973)
-- [怎样的座舱，才配得上旗舰SUV？全新智己LS9首发体验！](http://www.daogukj.com/6197852)
+- [评论员：中国已拿回钓鱼岛实际控制权](http://www.daogukj.com/4857502)
+- [上市不到1月降价千元 华为星芒回应](http://www.daogukj.com/fxomsuem/)
+- [“青春小店”如何激发城市活力](http://www.play.hengshemaoyi.cn/xiju/4881423.htm)
+- [阿森纳2比4皇马](http://www.movie.hkepx.cn/xiju/2224998.htm)
+- [科技向新 动能更新](http://www.daogukj.com/xislksiq/)
+- [A股稳市政策](http://www.play.hengshemaoyi.cn/xiju/6197430.htm)
+- [被害华人女工儿子坚称只是手机坏了](http://www.play.hengshemaoyi.cn/kongbu/7579186.htm)
+- [灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】](http://www.movie.hkepx.cn/xiju/3925704.htm)
+- [美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？](http://www.daogukj.com/zjqbftsa/)
+- [韩国网友解释韩裔为何帮华裔](http://www.daogukj.com/odtszjmj/)
+- [美联储再次加息如何影响A股](http://www.movie.hkepx.cn/movie/8285885.htm)
+- [香港金管局将基准利率上调25个基点](http://www.movie.hkepx.cn/xiju/1770369.htm)
+- [美联储加息落地金价跳水](http://www.daogukj.com/8527580)
+- [云初令首日热度超逐玉](http://www.daogukj.com/9299314)
+- [黑人博主称美国黑人因嫉妒讨厌亚裔](http://www.daogukj.com/5812229)
+- [女子购「2 大 1 小」自助餐套餐被告知限 0.6 米以下儿童，这合理吗？这算文字游戏吗？](http://www.play.hengshemaoyi.cn/kongbu/7722959.htm)
+- [如何评价 2026 年 12 月 9 日电影《流浪地球3》主创团队发布首支片段【蚂蚁】？](http://www.daogukj.com/5338633)
+- [爱奇艺首日热度破8000的剧](http://www.movie.hkepx.cn/xiju/7272064.htm)
+- [卫健委称福建三明医改后医生平均薪资翻倍，是真的吗？医生年薪制这么香吗？](http://www.play.hengshemaoyi.cn/xiju/6013797.htm)
+- [全世界最擅长Excel的人出现了](http://www.daogukj.com/3351222)
+- [黄金](http://www.play.hengshemaoyi.cn/xiju/0501282.htm)
+- [“东北咒语”到底是啥？](http://www.movie.hkepx.cn/movie/7142641.htm)
+- [北京消协测试80款羽绒服](http://www.play.hengshemaoyi.cn/xiju/6184047.htm)
+- [河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？](http://www.movie.hkepx.cn/xiju/5072930.htm)
+- [美联储主席：最看重初请失业金人数](http://www.daogukj.com/mkxvsuhn/)
+- [WorkBuddy删完一天工作](http://www.daogukj.com/9044973)
+- [一觉醒来北京路面添新雪](http://www.daogukj.com/6197852)
 - [【自制ai动画】聊斋系列之《陆判》（上）](http://www.daogukj.com/ryrqoiii/)
-- [美联储正在重演1996年那一幕](http://www.play.hengshemaoyi.cn/kongbu/4650876.htm)
-- [行吧](http://www.play.hengshemaoyi.cn/kongbu/7063878.htm)
-- [元旦可以请4休9](http://www.movie.hkepx.cn/movie/2552102.htm)
-- [又又又又又又搬家了](http://www.movie.hkepx.cn/xiju/2129564.htm)
-- [涉案金额超22亿 杨有林被执行死刑](http://www.daogukj.com/1731517)
-- [俄罗斯高颜值展团参加中国航展](http://www.daogukj.com/0178251)
-- [腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？](http://www.movie.hkepx.cn/movie/2491274.htm)
-- [比亚迪天神之眼不收额外费用](http://www.daogukj.com/1710555)
-- [《归环》「再日谈测试」招募实机PV](http://www.daogukj.com/iqnxgakx/)
-- [女子吃霉心苹果就医 医生：应整颗丢弃](http://www.daogukj.com/evhpdqcv/)
-- [【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！](http://www.movie.hkepx.cn/movie/9669872.htm)
-- [字节办公椅原价超8000元](http://www.play.hengshemaoyi.cn/xiju/7739320.htm)
-- [邵永灵谈美国为何不敢制裁中国](http://www.movie.hkepx.cn/xiju/6624711.htm)
-- [哈佛毕业者称梁杰财案非亚裔仇恨](http://www.movie.hkepx.cn/movie/0041132.htm)
-- [现在的馒头界早已是next level](http://www.movie.hkepx.cn/xiju/9486629.htm)
-- [妻儿因木桥断裂坠河离世，丈夫称木桥存在管理过失，当地表示已履行警示职责，政府无责，这个说法站得住脚吗？](http://www.movie.hkepx.cn/movie/9796335.htm)
-- [于和伟：文艺作品首先要真实](http://www.daogukj.com/0823826)
-- [牛吃草的时候，会不会把毛毛虫吃下去？](http://www.play.hengshemaoyi.cn/xiju/2096327.htm)
-- [新模式新业态激发就业新机遇](http://www.movie.hkepx.cn/movie/5397309.htm)
-- [《流浪地球3》为什么分上、下部而不是把上部叫3，下部叫4？](http://www.daogukj.com/0899815)
-- [现发4第一](http://www.play.hengshemaoyi.cn/xiju/2828553.htm)
-- [刘亦菲用自己好莱坞前程去撑一个立场](http://www.daogukj.com/cachqmkl/)
+- [纽约警方每日增派100名警员加强地铁安保，能改善纽约地铁治安吗？纽约地铁为何频繁发生暴力袭击事件?](http://www.play.hengshemaoyi.cn/kongbu/4650876.htm)
+- [“茶楼伤人案致9死通报”系伪造](http://www.play.hengshemaoyi.cn/kongbu/7063878.htm)
+- [腾讯音乐被曝流失6400万月活](http://www.movie.hkepx.cn/movie/2552102.htm)
+- [顺丰道歉：涉事人员全部停职](http://www.movie.hkepx.cn/xiju/2129564.htm)
+- [美联储宣布加息25个基点](http://www.daogukj.com/1731517)
+- [喜欢慢节奏休闲游戏的玩家，《星布谷地》是否能够带来长久稳定的治愈游玩感受？](http://www.daogukj.com/0178251)
+- [中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏，但片酬一天600实在没法接，这个价格是高了还是低了？](http://www.movie.hkepx.cn/movie/2491274.htm)
+- [《流浪地球 3》中，为什么 MOSS 选择将人类文明数据存到黑洞上？](http://www.daogukj.com/1710555)
+- [TVB新版《金枝欲孽》演员阵容公布](http://www.daogukj.com/iqnxgakx/)
+- [梁杰财大部分家人都在海外](http://www.daogukj.com/evhpdqcv/)
+- [日月双轮弹指改，“扎啤”二字逐家寻](http://www.movie.hkepx.cn/movie/9669872.htm)
+- [顺丰回应货到付款事件](http://www.play.hengshemaoyi.cn/xiju/7739320.htm)
+- [受珠海华发影响，城投债发行规模跌至近 10 年最低，如何看待珠海华发的近况？](http://www.movie.hkepx.cn/xiju/6624711.htm)
+- [茶楼伤人案致9死警情通报系伪造](http://www.movie.hkepx.cn/movie/0041132.htm)
+- [梁杰财的妻子没在广东](http://www.movie.hkepx.cn/xiju/9486629.htm)
+- [MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】](http://www.movie.hkepx.cn/movie/9796335.htm)
+- [2026年wtt香港年终总决赛，张本智和4：3力克林昀儒晋级男单八强，怎么评价这一场对决？](http://www.daogukj.com/0823826)
+- [人类的名字失去间隔，像肉块无意义地堆在一起](http://www.play.hengshemaoyi.cn/xiju/2096327.htm)
+- [解码中国能源安全底气](http://www.movie.hkepx.cn/movie/5397309.htm)
+- [放学路上偶遇佛耶戈学长！痛！太痛了！永失吾爱，举目破败！破败之王，从此降临！世上无人可阻拦学长！](http://www.daogukj.com/0899815)
+- [智驾开始收费事故责任还归车主吗](http://www.play.hengshemaoyi.cn/xiju/2828553.htm)
+- [纽约被捅77刀女工儿子不相信妈妈去世](http://www.daogukj.com/cachqmkl/)
 
 </details>
 
 ## 原始来源
 
-- [油价](https://s.weibo.com/weibo?q=%E6%B2%B9%E4%BB%B7)
+- [“22亿巨贪”杨有林被执行死刑](https://www.toutiao.com/trending/7717225967739011110/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717225967739011110%22%2C%22hot_board_impr_id%22%3A%222026121009261365C585AF0FEA4B6B8FC2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 84eb2d64fe839a3fe204 -->
+<!-- content-fingerprint: 8103cbd4846e9295281d -->
