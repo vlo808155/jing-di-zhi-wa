@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# “南京大屠杀”正在日本消失
+# 甘比回应参加霍启山娜然婚礼被拦路
 
-> 来源：今日头条热榜 · 排名：第 19 位 · 热度：9942005 · 更新：2026-12-13T13:58:31+08:00
+> 来源：微博热搜 · 排名：第 19 位 · 热度：31696 · 分类：网红 · 更新：2026-12-14T05:07:36+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，““南京大屠杀”正在日本消失”位列第 19 位，公开热度指标为 9942005。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“甘比回应参加霍启山娜然婚礼被拦路”位列第 19 位，公开热度指标为 31696，榜单分类为“网红”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`微博热搜` `实时热搜` `热点资讯` `网红`
 
 ## 相关热点
 
-- [金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？](gui-fu-shen-gong.md)
-- [【什么意思夫妇】到底何意味](jin-shang-tian-hua.md)
-- [陪看WTT总决赛：王楚钦vs雨果](hua-long-dian-jing.md)
-- [马光远问90%以上散户为何进股市](miao-bi-sheng-hua.md)
+- [陈雨菲领奖时奖金支票不慎滑落](gui-fu-shen-gong.md)
+- [名侦探柯南结局是否会烂尾？](jin-shang-tian-hua.md)
+- [挑战从中国跑步绕地球一圈（一镜到底版）](hua-long-dian-jing.md)
+- [可生食鸡蛋也不建议生吃](miao-bi-sheng-hua.md)
 
 ## 站内推荐
 
-- [深圳市市长李运：在深圳没有外地人](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
-- [曝芒果新综艺友且仅友](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
-- [南京各界民众雨中为遇难同胞默哀](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
-- [刘奕君质疑身份被盗用](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
-- [现在就出发4](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
+- [习近平抵达美国迈阿密出席G20峰会](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
+- [花花FMVP候选上榜](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
+- [2027年中国经济这样干](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
+- [现在就出发](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
+- [王楚钦重返男单世界第二](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件](http://www.movie.hkepx.cn/movie/3926125.htm)
-- [霍启刚致辞郭晶晶帮拿酒杯](http://www.daogukj.com/jbrqqhbh/)
-- [曝朱旺旺分手了](http://www.daogukj.com/6283106)
-- [《猫咪代码解析》](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
-- [【AI娘在大学】9~12集合集篇【AI整活放映厅】](http://www.daogukj.com/tfcvjhpk/)
-- [理发35元 顾客转账1035元潇洒离开](http://www.daogukj.com/4841868)
-- [45岁男子在公厕去世65小时后被发现](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
-- [9图了解G20知识点](http://www.daogukj.com/jehuxdgs/)
-- [我用10000张卡纸，做星月夜](http://www.movie.hkepx.cn/xiju/1384580.htm)
-- [马踏飞燕被国博借走甘博将展出复制品](http://www.daogukj.com/qyeqjnqv/)
-- [在这个小镇上，每个人都玩战争雷霆......](http://www.movie.hkepx.cn/movie/7212048.htm)
-- [Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？](http://www.movie.hkepx.cn/xiju/5780029.htm)
-- [野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？](http://www.daogukj.com/efezhgld/)
-- [大肥鱼适合做女朋友吗？（5）](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
-- [《鸣潮：永明的烬焰》PV｜Time to Dream](http://www.movie.hkepx.cn/xiju/5360773.htm)
-- [如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？](http://www.movie.hkepx.cn/movie/9566975.htm)
-- [82岁任正非现身](http://www.daogukj.com/8649041)
-- [育儿嫂哄睡时把3月龄婴儿当布娃娃甩](http://www.daogukj.com/zvuykujr/)
-- [刘晓燕回应被四六级翻译气晕了](http://www.daogukj.com/smataala/)
-- [泽连斯基回应被指责忘恩负义](http://www.daogukj.com/mzqlfhhq/)
-- [孙颖莎挺进女单决赛](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
-- [金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？](http://www.movie.hkepx.cn/movie/8042143.htm)
-- [《最后の晚餐》](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
-- [今年国家公祭仪式没有幸存者到场](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
-- [李泽楷携外籍女伴出席霍启山婚礼](http://www.daogukj.com/0313251)
+- [赛博朋克：大卫，你太依赖“使俺胃舒坦”了](http://www.movie.hkepx.cn/movie/3926125.htm)
+- [医生：冬天不戴帽像暖壶不盖盖](http://www.daogukj.com/jbrqqhbh/)
+- [金晨综艺效果口碑](http://www.daogukj.com/6283106)
+- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
+- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.daogukj.com/tfcvjhpk/)
+- [8省区部分地区有大到暴雪](http://www.daogukj.com/4841868)
+- [豪车集体大降价](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
+- [一起秒懂G20](http://www.daogukj.com/jehuxdgs/)
+- [《癫佬外传2》一口气纯享版【AI全民制作人】](http://www.movie.hkepx.cn/xiju/1384580.htm)
+- [2026和平精英全球总决赛](http://www.daogukj.com/qyeqjnqv/)
+- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.movie.hkepx.cn/movie/7212048.htm)
+- [‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？](http://www.movie.hkepx.cn/xiju/5780029.htm)
+- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](http://www.daogukj.com/efezhgld/)
+- [酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
+- [车企在发布会上有些营销话术明显就是夸大事实，为什么还有消费者去相信呢？](http://www.movie.hkepx.cn/xiju/5360773.htm)
+- [2627赛季NBA常规赛老鹰 121:114 开拓者，如何评价这场比赛？](http://www.movie.hkepx.cn/movie/9566975.htm)
+- [孙颖莎4比3王艺迪夺得女单冠军](http://www.daogukj.com/8649041)
+- [“之后开车前不会要先看30秒广告吧”](http://www.daogukj.com/zvuykujr/)
+- [孙颖莎总决赛冠军](http://www.daogukj.com/smataala/)
+- [塞尔维亚全国哀悼三天](http://www.daogukj.com/mzqlfhhq/)
+- [孙颖莎夺WTT总决赛女单冠军](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
+- [陈雨菲领奖时奖金支票不慎滑落](http://www.movie.hkepx.cn/movie/8042143.htm)
+- [300年历史的大棒捣坚果饮，地道旁遮普风味](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
+- [雨果总决赛冠军](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
+- [违规销售成瘾性处方药涉事药店被立案](http://www.daogukj.com/0313251)
 - [全麻一次记忆力退三年？真相来了](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
-- [王艺迪与孙颖莎会师决赛](http://www.daogukj.com/btolggbq/)
-- [【什么意思夫妇】到底何意味](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
-- [浙江一大学教师要求签到造假学生凭器官捐献登记截图恢复考试资格，校方称系个人不当行为，如何看待此事？](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
-- [“全麻一次记忆力退三年”系误区](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
+- [多项举措推动经济持续向新向优向好](http://www.daogukj.com/btolggbq/)
+- [名侦探柯南结局是否会烂尾？](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
+- [如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
+- [光伏板辐射大、快充伤电池？谣言](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
 - [【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
-- [骑白马的年轻营长走了86年才“回家”](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
-- [霍启山娜然接吻霍启刚郭晶晶表情](http://www.movie.hkepx.cn/xiju/9886322.htm)
-- [南京大屠杀](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
+- [孙颖莎WTT决赛胜率百分百](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
+- [人民日报评师生互扇耳光辞退教师](http://www.movie.hkepx.cn/xiju/9886322.htm)
+- [山东地震](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
 - [坐飞机带充电宝要求再升级](http://www.movie.hkepx.cn/movie/2301491.htm)
-- [孙颖莎成WTT总决赛首位全满贯](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
-- [92号汽油或每升下跌0.14元](http://www.daogukj.com/fownzino/)
-- [四色跑酷，但是只有一种颜色 2.0](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
-- [现在就出发4](http://www.daogukj.com/7447842)
-- [深圳市市长李运：在深圳没有外地人](http://www.daogukj.com/kzpjmnze/)
+- [六道白烟寄哀思 战鹰奋飞慰忠魂](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
+- [霍启刚致辞郭晶晶帮拿酒杯](http://www.daogukj.com/fownzino/)
+- [黄忠意识到了什么，开始疯狂记录。](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
+- [王楚钦重返男单世界第二](http://www.daogukj.com/7447842)
+- [习近平抵达美国迈阿密出席G20峰会](http://www.daogukj.com/kzpjmnze/)
 - [一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
-- [网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位，如何看待这类观点？](http://www.daogukj.com/5391271)
-- [教师和学生互扇巴掌后被解聘，称对学校将自己姓名对外公布一事感到不适，学校的做法合适吗？教师能追责吗？](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
-- [《封神》剧组全体缺席娜然霍启山婚礼](http://www.daogukj.com/4166842)
-- [经常缺觉的人全身可能处于炎症状态](http://www.movie.hkepx.cn/xiju/6638941.htm)
-- [为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
-- [现在就出发5 金晨王楚然](http://www.daogukj.com/jguwcjlw/)
-- [26万亿资金流向“六张网”](http://www.movie.hkepx.cn/xiju/6322184.htm)
-- [女主是真人男主是AI](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
-- [A股重要调整明起实施](http://www.daogukj.com/5202971)
+- [成年了但心智一直不成熟，像永远长不大的孩子，是什么原因造成的？](http://www.daogukj.com/5391271)
+- [为什么任天堂不把红帽子和绿帽子的IP授权给腾讯做手游？](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
+- [最强厄尔尼诺的短期麻烦与不可逆影响](http://www.daogukj.com/4166842)
+- [日本相机在中国卖不动了](http://www.movie.hkepx.cn/xiju/6638941.htm)
+- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
+- [韩男团发半分钟接吻视频预热新歌](http://www.daogukj.com/jguwcjlw/)
+- [从APEC到G20 中国方案汇聚发展合力](http://www.movie.hkepx.cn/xiju/6322184.htm)
+- [2026最具幸福感城市发布](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
+- [曝芒果新综艺《友且仅友》](http://www.daogukj.com/5202971)
 
 </details>
 
 ## 原始来源
 
-- [“南京大屠杀”正在日本消失](https://www.toutiao.com/trending/7718267812493623338/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718267812493623338%22%2C%22hot_board_impr_id%22%3A%22202612131358275C72312BFCC465FB124E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [甘比回应参加霍启山娜然婚礼被拦路](https://s.weibo.com/weibo?q=%E7%94%98%E6%AF%94%E5%9B%9E%E5%BA%94%E5%8F%82%E5%8A%A0%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E8%A2%AB%E6%8B%A6%E8%B7%AF)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 798fc00dcd0f734ea85c -->
+<!-- content-fingerprint: 7112fed719d218e52ce6 -->
