@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 国家公祭日：以国之名悼念罹难同胞
+# 《鸣潮：永明的烬焰》PV｜Time to Dream
 
-> 来源：今日头条热榜 · 排名：第 20 位 · 热度：3216475 · 更新：2026-12-12T23:14:40+08:00
+> 来源：哔哩哔哩热门 · 排名：第 20 位 · 热度：2256445 · 分类：手机游戏 · 更新：2026-12-13T13:58:31+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“国家公祭日：以国之名悼念罹难同胞”位列第 20 位，公开热度指标为 3216475。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“《鸣潮：永明的烬焰》PV｜Time to Dream”位列第 20 位，公开热度指标为 2256445，榜单分类为“手机游戏”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：奔向太阳吧，一切才刚开始。 穿过美丽的谎言，仍不断追寻真相。 我已在梦的尽头望见一切， 在那尽头，我们并不孤单。 《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！ 《鸣潮》先约电台EP4.0《Time to Dream》由先行公约特邀音乐人@ALI_official 及 Lotus Juice 呈现，即将于各平台上线。 出品：鸣潮先约电台 词曲：LEO 说唱/说唱作词：Lotus Juice 编曲：ALI 演唱：LEO, MOMONADY 吉他：AIICHIRO CESAR 贝斯：Ryozo
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `手机游戏`
 
 ## 相关热点
 
-- [如何评价 2026 年 12 月英语六级考试？你考得怎么样？](you-sheng-you-se.md)
-- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](yin-ren-ru-sheng.md)
-- [女子美容店充值189万 最高单日扣10万](jing-di-zhi-wa.md)
-- [莎头组合首次夺得WTT总决赛混双冠军](hai-kuo-tian-kong.md)
+- [“如果有来生 还要帮中国人”](you-sheng-you-se.md)
+- [肠道最喜欢的水果](yin-ren-ru-sheng.md)
+- [现在就出发4](jing-di-zhi-wa.md)
+- [塞尔维亚全国哀悼三天](hai-kuo-tian-kong.md)
 
 ## 站内推荐
 
-- [中纪委回应一周打6虎](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
-- [航拍塞尔维亚爆炸现场](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
-- [王励勤为王楚钦孙颖莎颁奖](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
-- [叶童段奕宏同框](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
-- [霍启山娜然大婚](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
+- [坐飞机带充电宝要求再升级](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
+- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
+- [母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
+- [Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
+- [AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [孙颖莎王楚钦混双夺冠](http://www.daogukj.com/8005923)
-- [塞尔维亚爆炸致14名中国公民留院治疗](http://www.play.hengshemaoyi.cn/xiju/7463191.htm)
-- [王嘉尔演唱会取消](http://www.movie.hkepx.cn/movie/4169739.htm)
-- [王励勤为王楚钦孙颖莎颁奖](http://www.play.hengshemaoyi.cn/xiju/5874723.htm)
-- [王楚钦与孙颖莎冠军自拍](http://www.movie.hkepx.cn/movie/3447925.htm)
-- [我发现了动画中的奇葩细节？](http://www.play.hengshemaoyi.cn/kongbu/4576162.htm)
-- [王楚钦孙颖莎WTT总决赛混双夺冠](http://www.play.hengshemaoyi.cn/xiju/9969388.htm)
-- [女副部卢小青被查](http://www.play.hengshemaoyi.cn/kongbu/2274251.htm)
-- [不是武峰不给面子](http://www.movie.hkepx.cn/xiju/5546881.htm)
-- [追雪航线火了](http://www.play.hengshemaoyi.cn/kongbu/8488935.htm)
-- [搞笑小品之当人工智能有意识](http://www.play.hengshemaoyi.cn/xiju/5663353.htm)
-- [294万炒股钱 被骗子买成了车厘子](http://www.movie.hkepx.cn/xiju/5950485.htm)
-- [霍启仁老婆腹部隆起疑怀孕](http://www.movie.hkepx.cn/movie/9193128.htm)
-- [网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？](http://www.daogukj.com/atarmjde/)
-- [霍启山娜然婚礼照公布](http://www.play.hengshemaoyi.cn/xiju/9145960.htm)
-- [00后“最快女教师”：没考虑辞职](http://www.movie.hkepx.cn/xiju/2578023.htm)
-- [培育和激发内需潜力，我们有底气](http://www.daogukj.com/5709010)
-- [怎么看《西游记》金鱼精灵感大王吃童男童女，背后是观音授权的？](http://www.daogukj.com/wpzjvegw/)
-- [娜然婚礼发言](http://www.play.hengshemaoyi.cn/xiju/4598532.htm)
-- [中国电车渗透率破72%意味着什么](http://www.play.hengshemaoyi.cn/kongbu/0125652.htm)
-- [「第2晚」假如每晚停电一小时，黑暗里会多出一只怪物](http://www.movie.hkepx.cn/xiju/2411242.htm)
-- [霍启山亲吻娜然](http://www.daogukj.com/6900199)
-- [20余名中企员工在塞军工厂爆炸中受伤](http://www.movie.hkepx.cn/xiju/8302101.htm)
-- [“莎头”首夺WTT总决赛混双冠军](http://www.daogukj.com/vrviqqsc/)
-- [尸潮将至｜《喋血复仇2》首曝PV](http://www.daogukj.com/5803945)
-- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.daogukj.com/pggqhldb/)
-- [舟山马拉松选手「喷水哥」因不文明行为被禁赛两年，如何看待马拉松赛事中的跑者文明与体育精神？](http://www.play.hengshemaoyi.cn/xiju/9613239.htm)
-- [一年1500元富氢水来源竟是自来水](http://www.movie.hkepx.cn/xiju/1355542.htm)
-- [女子吃「苹果糖」上的装饰，咬不烂发现是塑料，但无任何「不可食用」提示，这样的安全隐患该由消费者买单吗？](http://www.play.hengshemaoyi.cn/xiju/7010661.htm)
-- [塞尔维亚军工厂几乎被夷为平地](http://www.movie.hkepx.cn/xiju/1893259.htm)
-- [郭晶晶现身霍启山娜然婚礼现场](http://www.daogukj.com/3906187)
-- [充电宝 新国标](http://www.daogukj.com/3891201)
-- [如何看待一韩国用户因与 Claude 对话时扬言炸Anthropic总部，被FBI 通知韩国警方出动？](http://www.movie.hkepx.cn/movie/0469338.htm)
-- [飞行员签完你的签你的](http://www.play.hengshemaoyi.cn/kongbu/9519674.htm)
-- [顺丰真正的问题是什么](http://www.daogukj.com/8314048)
-- [如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?](http://www.play.hengshemaoyi.cn/xiju/8783645.htm)
-- [为何旱灾发生时，农户不能通过购买水来解决田地干旱的问题？难道一亩田想要达成所需水量是一个天文数字吗?](http://www.play.hengshemaoyi.cn/kongbu/2446487.htm)
-- [12月12日12点！《流放之路：降临》1.0正式版永久免费](http://www.movie.hkepx.cn/xiju/1583083.htm)
-- [全球股市集体跳水三大推手是谁](http://www.movie.hkepx.cn/movie/7949727.htm)
-- [塞尔维亚爆炸逾千人死伤](http://www.movie.hkepx.cn/xiju/7893335.htm)
-- [各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？](http://www.movie.hkepx.cn/movie/6332074.htm)
-- [坐飞机带充电宝要求再升级](http://www.movie.hkepx.cn/xiju/9763550.htm)
-- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](http://www.movie.hkepx.cn/movie/0911321.htm)
-- [女子美容店充值189万 最高单日扣10万](http://www.movie.hkepx.cn/movie/1570496.htm)
-- [中纪委回应一周打6虎](http://www.movie.hkepx.cn/xiju/5460806.htm)
-- [塞尔维亚爆炸已超1000人受伤](http://www.movie.hkepx.cn/xiju/3915542.htm)
-- [王嘉尔突发身体不适](http://www.daogukj.com/obnsavya/)
-- [华为将打造AIDC整体解决方案](http://www.daogukj.com/thtteqlc/)
-- [如何看待演员胡军儿子胡皓康选择不进娱乐圈，而是想当战斗机飞行员的梦想？](http://www.daogukj.com/6398059)
-- [考研政治抄材料（2小时速成大题）](http://www.daogukj.com/5238190)
+- [刘晓燕回应被四六级翻译气晕了](http://www.daogukj.com/8005923)
+- [南京街头车辆停车鸣笛市民驻足默哀](http://www.play.hengshemaoyi.cn/xiju/7463191.htm)
+- [GPT6.3让冯骥直呼惨绝人寰](http://www.movie.hkepx.cn/movie/4169739.htm)
+- [母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？](http://www.play.hengshemaoyi.cn/xiju/5874723.htm)
+- [南京大屠杀](http://www.movie.hkepx.cn/movie/3447925.htm)
+- [和学生互扇巴掌老师再发声](http://www.play.hengshemaoyi.cn/kongbu/4576162.htm)
+- [专家：鼻咽癌可治愈](http://www.play.hengshemaoyi.cn/xiju/9969388.htm)
+- [教师和学生互扇巴掌后被解聘，称对学校将自己姓名对外公布一事感到不适，学校的做法合适吗？教师能追责吗？](http://www.play.hengshemaoyi.cn/kongbu/2274251.htm)
+- [82岁任正非现身](http://www.movie.hkepx.cn/xiju/5546881.htm)
+- [26万亿资金流向“六张网”](http://www.play.hengshemaoyi.cn/kongbu/8488935.htm)
+- [“果然长得好看的都上交国家了”](http://www.play.hengshemaoyi.cn/xiju/5663353.htm)
+- [马踏飞燕被国博借走甘博将展出复制品](http://www.movie.hkepx.cn/xiju/5950485.htm)
+- [霍启刚致辞郭晶晶帮拿酒杯](http://www.movie.hkepx.cn/movie/9193128.htm)
+- [尸潮将至｜《喋血复仇2》首曝PV](http://www.daogukj.com/atarmjde/)
+- [霍启山与娜然在香港举行婚礼，婚宴以私人方式举行，为何如此低调？如何看待这样的婚礼安排？](http://www.play.hengshemaoyi.cn/xiju/9145960.htm)
+- [曝芒果新综艺友且仅友](http://www.movie.hkepx.cn/xiju/2578023.htm)
+- [把准六大问题 抓好明年经济](http://www.daogukj.com/5709010)
+- [陪看WTT总决赛：王楚钦vs雨果](http://www.daogukj.com/wpzjvegw/)
+- [孙颖莎鹰眼挑战成功](http://www.play.hengshemaoyi.cn/xiju/4598532.htm)
+- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.play.hengshemaoyi.cn/kongbu/0125652.htm)
+- [《封神》剧组全体缺席娜然霍启山婚礼](http://www.movie.hkepx.cn/xiju/2411242.htm)
+- [中纪委回应一周打6虎](http://www.daogukj.com/6900199)
+- [浙江一大学教师要求签到造假学生凭器官捐献登记截图恢复考试资格，校方称系个人不当行为，如何看待此事？](http://www.movie.hkepx.cn/xiju/8302101.htm)
+- [野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？](http://www.daogukj.com/vrviqqsc/)
+- [霍家儿媳同框 三人三个不同国籍](http://www.daogukj.com/5803945)
+- [匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？](http://www.daogukj.com/pggqhldb/)
+- [【独家】《镇魂街 第五季》第2集 风林火山【12月国创】](http://www.play.hengshemaoyi.cn/xiju/9613239.htm)
+- [《后会友期》重提许飞发难尚雯婕旧事，有报道称厉娜曾听许飞上台前说要「搞点事情」但厉娜否认，具体咋回事？](http://www.movie.hkepx.cn/xiju/1355542.htm)
+- [《猫咪代码解析》](http://www.play.hengshemaoyi.cn/xiju/7010661.htm)
+- [娜然19岁认识霍启山](http://www.movie.hkepx.cn/xiju/1893259.htm)
+- [现在就出发5 金晨王楚然](http://www.daogukj.com/3906187)
+- [孙颖莎挺进女单决赛](http://www.daogukj.com/3891201)
+- [救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件](http://www.movie.hkepx.cn/movie/0469338.htm)
+- [王艺迪4比1张本美和](http://www.play.hengshemaoyi.cn/kongbu/9519674.htm)
+- [苹果糖热销 店员也希望下架](http://www.daogukj.com/8314048)
+- [民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？](http://www.play.hengshemaoyi.cn/xiju/8783645.htm)
+- [我用10000张卡纸，做星月夜](http://www.play.hengshemaoyi.cn/kongbu/2446487.htm)
+- [李泽楷携外籍女伴出席霍启山婚礼](http://www.movie.hkepx.cn/xiju/1583083.htm)
+- [【什么意思夫妇】到底何意味](http://www.movie.hkepx.cn/movie/7949727.htm)
+- [刘奕君质疑身份被盗用](http://www.movie.hkepx.cn/xiju/7893335.htm)
+- [在这个小镇上，每个人都玩战争雷霆......](http://www.movie.hkepx.cn/movie/6332074.htm)
+- [女主是真人男主是AI](http://www.movie.hkepx.cn/xiju/9763550.htm)
+- [肠道最喜欢的水果](http://www.movie.hkepx.cn/movie/0911321.htm)
+- [现在就出发4](http://www.movie.hkepx.cn/movie/1570496.htm)
+- [坐飞机带充电宝要求再升级](http://www.movie.hkepx.cn/xiju/5460806.htm)
+- [45岁男子在公厕去世65小时后被发现](http://www.movie.hkepx.cn/xiju/3915542.htm)
+- [王艺迪与孙颖莎会师决赛](http://www.daogukj.com/obnsavya/)
+- [泽连斯基回应被指责忘恩负义](http://www.daogukj.com/thtteqlc/)
+- [挑战从中国跑步绕地球一圈（一镜到底版）](http://www.daogukj.com/6398059)
+- [孙颖莎成WTT总决赛首位全满贯](http://www.daogukj.com/5238190)
 
 </details>
 
 ## 原始来源
 
-- [国家公祭日：以国之名悼念罹难同胞](https://www.toutiao.com/trending/7718153922594390026/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718153922594390026%22%2C%22hot_board_impr_id%22%3A%2220261212231440D17B5211C181517B909D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [《鸣潮：永明的烬焰》PV｜Time to Dream](https://b23.tv/BV13PCxzUEV9)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: beb4ff851a3caf837f88 -->
+<!-- content-fingerprint: 8c1a5767b11464535e58 -->
