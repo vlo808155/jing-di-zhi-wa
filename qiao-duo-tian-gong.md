@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 甘比回应参加霍启山娜然婚礼被拦路
+# 医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？
 
-> 来源：微博热搜 · 排名：第 19 位 · 热度：31696 · 分类：网红 · 更新：2026-12-14T05:07:36+08:00
+> 来源：知乎热榜 · 排名：第 19 位 · 热度：115 万热度 · 分类：问答 · 更新：2026-12-14T17:28:19+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“甘比回应参加霍启山娜然婚礼被拦路”位列第 19 位，公开热度指标为 31696，榜单分类为“网红”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？”位列第 19 位，公开热度指标为 115 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：新华社北京12月12日电（记者彭韵佳）记者12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将大力推进集采药品医保支付标准落地，用5年左右时间实现目录内集采药品医保支付标准实施到位。也就是说，未来集采药将按照集采中选价“定额报销”，超出部分由个人自付。 医保支付标准俗称“医保支付价”，是医保基金对药品费用的支付基准。按照相关文件，对于确定支付标准的竞价药品、国家集采中选药品，其实际市场价格超出支付标准的，超出部分由参保人员承担；实际市场价格低于支付标准的，按照实际价格和医保规定报销。 这一政策此前已在上海等地进行探索。举例来说，若集采中选药品
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `网红`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [陈雨菲领奖时奖金支票不慎滑落](gui-fu-shen-gong.md)
-- [名侦探柯南结局是否会烂尾？](jin-shang-tian-hua.md)
-- [挑战从中国跑步绕地球一圈（一镜到底版）](hua-long-dian-jing.md)
-- [可生食鸡蛋也不建议生吃](miao-bi-sheng-hua.md)
+- [糖丸的故事](gui-fu-shen-gong.md)
+- [专家解读甘肃会宁5.8级地震](jin-shang-tian-hua.md)
+- [GPT6.3实测西安宣传片](hua-long-dian-jing.md)
+- [多家沪市公司谋划经营新布局](miao-bi-sheng-hua.md)
 
 ## 站内推荐
 
-- [习近平抵达美国迈阿密出席G20峰会](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
-- [花花FMVP候选上榜](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
-- [2027年中国经济这样干](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
-- [现在就出发](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
-- [王楚钦重返男单世界第二](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
+- [习近平对甘肃5.8级地震作重要指示](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
+- [王楚然现发4发文告别](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
+- [中央经济工作会议如何兼顾增长和就业](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
+- [9岁转校生遭家长群接龙驱逐](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
+- [古代没有自来水，百万人口的用水问题怎么解决？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [赛博朋克：大卫，你太依赖“使俺胃舒坦”了](http://www.movie.hkepx.cn/movie/3926125.htm)
-- [医生：冬天不戴帽像暖壶不盖盖](http://www.daogukj.com/jbrqqhbh/)
-- [金晨综艺效果口碑](http://www.daogukj.com/6283106)
-- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
-- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.daogukj.com/tfcvjhpk/)
-- [8省区部分地区有大到暴雪](http://www.daogukj.com/4841868)
-- [豪车集体大降价](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
-- [一起秒懂G20](http://www.daogukj.com/jehuxdgs/)
-- [《癫佬外传2》一口气纯享版【AI全民制作人】](http://www.movie.hkepx.cn/xiju/1384580.htm)
-- [2026和平精英全球总决赛](http://www.daogukj.com/qyeqjnqv/)
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.movie.hkepx.cn/movie/7212048.htm)
-- [‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？](http://www.movie.hkepx.cn/xiju/5780029.htm)
-- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](http://www.daogukj.com/efezhgld/)
-- [酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
-- [车企在发布会上有些营销话术明显就是夸大事实，为什么还有消费者去相信呢？](http://www.movie.hkepx.cn/xiju/5360773.htm)
-- [2627赛季NBA常规赛老鹰 121:114 开拓者，如何评价这场比赛？](http://www.movie.hkepx.cn/movie/9566975.htm)
-- [孙颖莎4比3王艺迪夺得女单冠军](http://www.daogukj.com/8649041)
-- [“之后开车前不会要先看30秒广告吧”](http://www.daogukj.com/zvuykujr/)
-- [孙颖莎总决赛冠军](http://www.daogukj.com/smataala/)
-- [塞尔维亚全国哀悼三天](http://www.daogukj.com/mzqlfhhq/)
-- [孙颖莎夺WTT总决赛女单冠军](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
-- [陈雨菲领奖时奖金支票不慎滑落](http://www.movie.hkepx.cn/movie/8042143.htm)
-- [300年历史的大棒捣坚果饮，地道旁遮普风味](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
-- [雨果总决赛冠军](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
-- [违规销售成瘾性处方药涉事药店被立案](http://www.daogukj.com/0313251)
-- [全麻一次记忆力退三年？真相来了](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
-- [多项举措推动经济持续向新向优向好](http://www.daogukj.com/btolggbq/)
-- [名侦探柯南结局是否会烂尾？](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
-- [如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
-- [光伏板辐射大、快充伤电池？谣言](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
-- [【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
-- [孙颖莎WTT决赛胜率百分百](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
-- [人民日报评师生互扇耳光辞退教师](http://www.movie.hkepx.cn/xiju/9886322.htm)
-- [山东地震](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
-- [坐飞机带充电宝要求再升级](http://www.movie.hkepx.cn/movie/2301491.htm)
-- [六道白烟寄哀思 战鹰奋飞慰忠魂](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
-- [霍启刚致辞郭晶晶帮拿酒杯](http://www.daogukj.com/fownzino/)
-- [黄忠意识到了什么，开始疯狂记录。](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
-- [王楚钦重返男单世界第二](http://www.daogukj.com/7447842)
-- [习近平抵达美国迈阿密出席G20峰会](http://www.daogukj.com/kzpjmnze/)
-- [一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
-- [成年了但心智一直不成熟，像永远长不大的孩子，是什么原因造成的？](http://www.daogukj.com/5391271)
-- [为什么任天堂不把红帽子和绿帽子的IP授权给腾讯做手游？](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
-- [最强厄尔尼诺的短期麻烦与不可逆影响](http://www.daogukj.com/4166842)
-- [日本相机在中国卖不动了](http://www.movie.hkepx.cn/xiju/6638941.htm)
-- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
-- [韩男团发半分钟接吻视频预热新歌](http://www.daogukj.com/jguwcjlw/)
-- [从APEC到G20 中国方案汇聚发展合力](http://www.movie.hkepx.cn/xiju/6322184.htm)
-- [2026最具幸福感城市发布](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
-- [曝芒果新综艺《友且仅友》](http://www.daogukj.com/5202971)
+- [3年期和5年期银行定期存款利率降了](http://www.movie.hkepx.cn/movie/3926125.htm)
+- [黑龙江省省长梁惠玲进京履新](http://www.daogukj.com/jbrqqhbh/)
+- [韩红基金会向甘肃地震灾区捐700万](http://www.daogukj.com/6283106)
+- [哪些歌手离开了唱片公司，审美就像一坨答辩？#5 张杰&薛之谦篇](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.daogukj.com/tfcvjhpk/)
+- [假如你每年增长一岁，会怎样？](http://www.daogukj.com/4841868)
+- [甘肃会宁震区航拍](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
+- [紧急拨付1.4亿元支持甘肃宁夏救灾](http://www.daogukj.com/jehuxdgs/)
+- [我的老天奶女演员工伤](http://www.movie.hkepx.cn/xiju/1384580.htm)
+- [两京十五日庆功宴](http://www.daogukj.com/qyeqjnqv/)
+- [GPT-6.3 Astra：全网最离谱的 7 个案例](http://www.movie.hkepx.cn/movie/7212048.htm)
+- [谁写出了武器Aの小曲？【梗曲背后】](http://www.movie.hkepx.cn/xiju/5780029.htm)
+- [GPT6.3复原圆明园](http://www.daogukj.com/efezhgld/)
+- [悟空：我留下的证据【AI全民制作人】](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
+- [男子把婚外情对象照片发给妻子炫耀](http://www.movie.hkepx.cn/xiju/5360773.htm)
+- [怎么看GPT-6.2在GitHub三家大客户同期支出暴跌 95%，OpenAI紧急推出GPT-6.3？](http://www.movie.hkepx.cn/movie/9566975.htm)
+- [甘肃地震已致61人遇难百余人受伤](http://www.daogukj.com/8649041)
+- [邓亚萍：孙颖莎拿到了属于她的冠军](http://www.daogukj.com/zvuykujr/)
+- [冯骥称GPT-6.3强到惨绝人寰，建议用AI节省的时间休息玩乐，未来将稀缺前沿模型，怎样看待他的观点？](http://www.daogukj.com/smataala/)
+- [【真人版】假如绝区零里也有短视频](http://www.daogukj.com/mzqlfhhq/)
+- [迈阿密迎接队伍中台胞激动表心声](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
+- [糖丸的故事](http://www.movie.hkepx.cn/movie/8042143.htm)
+- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
+- [高市早苗转着圈“鞠躬6连”](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
+- [郭晶晶霍启刚把两个女儿养得好朴素](http://www.daogukj.com/0313251)
+- [“骑手生日当天被封号”系P图](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
+- [推动共同发展、全球治理的中国担当](http://www.daogukj.com/btolggbq/)
+- [专家解读甘肃会宁5.8级地震](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
+- [那些便宜的自助餐到底是靠什么赚钱的？](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
+- [“铁路畅行积分12月31日清零”不实](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
+- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
+- [为什么本科生明明没接受过论文写作训练，却被要求写论文？](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
+- [体坛](http://www.movie.hkepx.cn/xiju/9886322.htm)
+- [明年起部分应税消费品征收环节后移](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
+- [高市早苗抵达迈阿密现场冷清无红毯](http://www.movie.hkepx.cn/movie/2301491.htm)
+- [一图了解G20](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
+- [如何看待尝试让GPT‑6.3 Astra做生物学的Aaron Ring愤怒发文，称GPT竟会学术造假？](http://www.daogukj.com/fownzino/)
+- [范丞丞直播](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
+- [古代没有自来水，百万人口的用水问题怎么解决？](http://www.daogukj.com/7447842)
+- [习近平对甘肃5.8级地震作重要指示](http://www.daogukj.com/kzpjmnze/)
+- [甘肃会宁未来三天最低气温降至-15℃](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
+- [长城汽车获41亿补贴引爆股价](http://www.daogukj.com/5391271)
+- [李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
+- [1米83艺考女生从207斤减到110斤](http://www.daogukj.com/4166842)
+- [卢秀燕或将面对八年市政的全面翻查](http://www.movie.hkepx.cn/xiju/6638941.htm)
+- [母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
+- [图书馆闹钟备注叫爷爷打胰岛素](http://www.daogukj.com/jguwcjlw/)
+- [多支救援力量赶赴震区](http://www.movie.hkepx.cn/xiju/6322184.htm)
+- [会宁5.8级地震61遇难121伤](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
+- [以色列新总理为何继续空袭加沙](http://www.daogukj.com/5202971)
 
 </details>
 
 ## 原始来源
 
-- [甘比回应参加霍启山娜然婚礼被拦路](https://s.weibo.com/weibo?q=%E7%94%98%E6%AF%94%E5%9B%9E%E5%BA%94%E5%8F%82%E5%8A%A0%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E8%A2%AB%E6%8B%A6%E8%B7%AF)
+- [医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？](https://www.zhihu.com/question/2113945463200167435)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 7112fed719d218e52ce6 -->
+<!-- content-fingerprint: 6bca00c6dbb8156c3070 -->

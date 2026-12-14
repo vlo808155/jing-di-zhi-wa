@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 可生食鸡蛋也不建议生吃
+# 多家沪市公司谋划经营新布局
 
-> 来源：百度热搜 · 排名：第 19 位 · 热度：5989661 · 更新：2026-12-14T05:07:36+08:00
+> 来源：今日头条热榜 · 排名：第 20 位 · 热度：7400730 · 分类：新事件上榜 · 更新：2026-12-14T17:28:19+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“可生食鸡蛋也不建议生吃”位列第 19 位，公开热度指标为 5989661。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“多家沪市公司谋划经营新布局”位列第 20 位，公开热度指标为 7400730，榜单分类为“新事件上榜”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近年来，标注“可生食”的鸡蛋产品增多。可生食鸡蛋虽降低了源头初始污染水平，但不等于零风险，蛋壳破损或储存不当仍可致病。此外，生吃鸡蛋的营养吸收率远低于熟鸡蛋。因此，建议优先选择全熟烹饪，水沸后煮3分钟并焖2分钟，以确保营养吸收与口感。
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`今日头条热榜` `实时热搜` `热点资讯` `新事件上榜`
 
 ## 相关热点
 
-- [孙颖莎WTT决赛胜率百分百](sheng-dong-huo-po.md)
-- [烤红薯为何被称为升糖炸弹](xu-xu-ru-sheng.md)
-- [车企在发布会上有些营销话术明显就是夸大事实，为什么还有消费者去相信呢？](huo-ling-huo-xian.md)
-- [《真正的零工差》](you-sheng-you-se.md)
+- [为什么本科生明明没接受过论文写作训练，却被要求写论文？](sheng-dong-huo-po.md)
+- [猪猪不想提前过年](xu-xu-ru-sheng.md)
+- [男子把婚外情对象照片发给妻子炫耀](huo-ling-huo-xian.md)
+- [霍启刚三个孩子刚好应对了祖孙三代](you-sheng-you-se.md)
 
 ## 站内推荐
 
-- [悟空：我留下的证据](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [医保不再为价高药多付费](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [60秒看G20峰会举办地迈阿密](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [违规销售成瘾性处方药涉事药店被立案](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [日本相机在中国卖不动了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [断眉劝你别读博](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [甘肃会宁地震已致甘肃6380间房屋倒损](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [A股千元股仅剩1只](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [郭晶晶霍启刚把两个女儿养得好朴素](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [卢秀燕或将面对八年市政的全面翻查](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [《癫佬外传2》一口气纯享版【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/5042626.htm)
-- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.play.hengshemaoyi.cn/xiju/7956106.htm)
-- [从APEC到G20 中国方案汇聚发展合力](http://www.movie.hkepx.cn/movie/4841456.htm)
-- [专家提醒这类人最好滴酒不沾](http://www.movie.hkepx.cn/xiju/7247523.htm)
-- [坐飞机带充电宝要求再升级](http://www.movie.hkepx.cn/movie/5948248.htm)
-- [礼兵分列红毯两侧欢迎习主席](http://www.daogukj.com/jeqkpawe/)
-- [赛博朋克：大卫，你太依赖“使俺胃舒坦”了](http://www.daogukj.com/4687345)
-- [300年历史的大棒捣坚果饮，地道旁遮普风味](http://www.daogukj.com/vpnhlcyn/)
-- [豪车集体大降价](http://www.movie.hkepx.cn/movie/1315163.htm)
-- [韩男团发半分钟接吻视频预热新歌](http://www.daogukj.com/rwppwnza/)
-- [徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？](http://www.play.hengshemaoyi.cn/kongbu/1523322.htm)
-- [【独家】牧神记 第113集 父与子](http://www.daogukj.com/2194242)
-- [“之后开车前不会要先看30秒广告吧”](http://www.play.hengshemaoyi.cn/xiju/4017132.htm)
-- [花花FMVP候选上榜](http://www.movie.hkepx.cn/xiju/3408542.htm)
-- [山东济宁邹城市发生3.3级地震](http://www.daogukj.com/awgjlldl/)
-- [90后女子靠AI宠物视频月入超10万](http://www.play.hengshemaoyi.cn/xiju/6207562.htm)
-- [悟空：我留下的证据](http://www.daogukj.com/mrofapbq/)
-- [甘比回应参加霍启山娜然婚礼被拦路](http://www.play.hengshemaoyi.cn/kongbu/5453073.htm)
-- [中央定调2027年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？](http://www.play.hengshemaoyi.cn/xiju/6087046.htm)
-- [奥迪A6L价格低至26万](http://www.movie.hkepx.cn/movie/8965197.htm)
-- [名侦探柯南结局是否会烂尾？](http://www.play.hengshemaoyi.cn/kongbu/7748359.htm)
-- [救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件](http://www.movie.hkepx.cn/xiju/0862966.htm)
-- [张伦硕说王嘉尔病得比较严重](http://www.play.hengshemaoyi.cn/kongbu/9726074.htm)
-- [日本相机在中国卖不动了](http://www.movie.hkepx.cn/movie/4830470.htm)
-- [烤红薯为何被称为升糖炸弹](http://www.play.hengshemaoyi.cn/xiju/3660611.htm)
-- [全麻一次记忆力退三年？真相来了](http://www.daogukj.com/7984737)
-- [现在就出发](http://www.movie.hkepx.cn/movie/5738447.htm)
-- [山东地震](http://www.daogukj.com/cjltxhnp/)
-- [金晨综艺效果口碑](http://www.play.hengshemaoyi.cn/kongbu/7175788.htm)
-- [陈雨菲领奖时奖金支票不慎滑落](http://www.movie.hkepx.cn/movie/4124367.htm)
-- [如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？](http://www.play.hengshemaoyi.cn/xiju/7951635.htm)
-- [妈妈辅导儿子做作业双双崩溃，陪孩子写作业该如何避免情绪失控？](http://www.play.hengshemaoyi.cn/xiju/9311263.htm)
-- [六道白烟寄哀思 战鹰奋飞慰忠魂](http://www.daogukj.com/qhynwuoo/)
-- [“小时候的抽象行为，你还记得几条？”](http://www.play.hengshemaoyi.cn/xiju/2836720.htm)
-- [2026和平精英全球总决赛](http://www.daogukj.com/0046089)
-- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.play.hengshemaoyi.cn/kongbu/6160337.htm)
-- [医保不再为价高药多付费](http://www.play.hengshemaoyi.cn/kongbu/7581667.htm)
-- [为什么AI没有帮助游戏像短剧一样爆发？](http://www.movie.hkepx.cn/movie/1557680.htm)
-- [酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒](http://www.movie.hkepx.cn/movie/5183784.htm)
-- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.movie.hkepx.cn/xiju/8111897.htm)
-- [雨果总决赛冠军](http://www.play.hengshemaoyi.cn/kongbu/4378701.htm)
-- [2027年中国经济这样干](http://www.daogukj.com/7904792)
-- [你心目中凉拌菜的天花板是哪一道菜？](http://www.movie.hkepx.cn/xiju/7283893.htm)
-- [【AI娘在大学】9~12集合集篇【AI整活放映厅】](http://www.daogukj.com/4389315)
-- [违规销售成瘾性处方药涉事药店被立案](http://www.movie.hkepx.cn/xiju/0722929.htm)
-- [多项举措推动经济持续向新向优向好](http://www.play.hengshemaoyi.cn/kongbu/4443491.htm)
-- [塞尔维亚全国哀悼三天](http://www.daogukj.com/4354382)
-- [怎么评价 Blacklight 团队发现 500 篇论文用随机数生成器伪造数据？](http://www.daogukj.com/4226089)
-- [用GPT-6.3Astra做文旅宣传片](http://www.movie.hkepx.cn/xiju/3342028.htm)
-- [手机店老板为何不建议买新千元机](http://www.daogukj.com/jkvkxuzz/)
+- [我的老天奶女演员工伤](http://www.play.hengshemaoyi.cn/xiju/5042626.htm)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.play.hengshemaoyi.cn/xiju/7956106.htm)
+- [多支救援力量赶赴震区](http://www.movie.hkepx.cn/movie/4841456.htm)
+- [男子捡到的狗成网红被原主起诉要收益](http://www.movie.hkepx.cn/xiju/7247523.htm)
+- [高市早苗抵达迈阿密现场冷清无红毯](http://www.movie.hkepx.cn/movie/5948248.htm)
+- [明年起部分消费税调整 涉及小汽车](http://www.daogukj.com/jeqkpawe/)
+- [3年期和5年期银行定期存款利率降了](http://www.daogukj.com/4687345)
+- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.daogukj.com/vpnhlcyn/)
+- [甘肃会宁震区航拍](http://www.movie.hkepx.cn/movie/1315163.htm)
+- [图书馆闹钟备注叫爷爷打胰岛素](http://www.daogukj.com/rwppwnza/)
+- [GPT6.3复原圆明园](http://www.play.hengshemaoyi.cn/kongbu/1523322.htm)
+- [照片迷雾-英国SBS特别舟艇团为什么坐地铁](http://www.daogukj.com/2194242)
+- [邓亚萍：孙颖莎拿到了属于她的冠军](http://www.play.hengshemaoyi.cn/xiju/4017132.htm)
+- [王楚然现发4发文告别](http://www.movie.hkepx.cn/xiju/3408542.htm)
+- [贾跃亭为何放弃造车](http://www.daogukj.com/awgjlldl/)
+- [哈尔滨造空中重卡1.4吨能起飞](http://www.play.hengshemaoyi.cn/xiju/6207562.htm)
+- [断眉劝你别读博](http://www.daogukj.com/mrofapbq/)
+- [医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？](http://www.play.hengshemaoyi.cn/kongbu/5453073.htm)
+- [《狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？](http://www.play.hengshemaoyi.cn/xiju/6087046.htm)
+- [实测 GPT-6.3Astra 后不少用户称眩晕瘫坐，这款模型实际体验如何？](http://www.movie.hkepx.cn/movie/8965197.htm)
+- [专家解读甘肃会宁5.8级地震](http://www.play.hengshemaoyi.cn/kongbu/7748359.htm)
+- [你偷开十吨吸粪车冒充消防车混进校园演习，想在校花面前英雄救美](http://www.movie.hkepx.cn/xiju/0862966.htm)
+- [特朗普海湖庄园设G20晚宴](http://www.play.hengshemaoyi.cn/kongbu/9726074.htm)
+- [卢秀燕或将面对八年市政的全面翻查](http://www.movie.hkepx.cn/movie/4830470.htm)
+- [猪猪不想提前过年](http://www.play.hengshemaoyi.cn/xiju/3660611.htm)
+- [“骑手生日当天被封号”系P图](http://www.daogukj.com/7984737)
+- [9岁转校生遭家长群接龙驱逐](http://www.movie.hkepx.cn/movie/5738447.htm)
+- [明年起部分应税消费品征收环节后移](http://www.daogukj.com/cjltxhnp/)
+- [韩红基金会向甘肃地震灾区捐700万](http://www.play.hengshemaoyi.cn/kongbu/7175788.htm)
+- [糖丸的故事](http://www.movie.hkepx.cn/movie/4124367.htm)
+- [那些便宜的自助餐到底是靠什么赚钱的？](http://www.play.hengshemaoyi.cn/xiju/7951635.htm)
+- [如何看待中科院官网撤下陈学思、徐红星两名院士的简历？](http://www.play.hengshemaoyi.cn/xiju/9311263.htm)
+- [一图了解G20](http://www.daogukj.com/qhynwuoo/)
+- [西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？](http://www.play.hengshemaoyi.cn/xiju/2836720.htm)
+- [两京十五日庆功宴](http://www.daogukj.com/0046089)
+- [哪些歌手离开了唱片公司，审美就像一坨答辩？#5 张杰&薛之谦篇](http://www.play.hengshemaoyi.cn/kongbu/6160337.htm)
+- [甘肃会宁地震已致甘肃6380间房屋倒损](http://www.play.hengshemaoyi.cn/kongbu/7581667.htm)
+- [画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？](http://www.movie.hkepx.cn/movie/1557680.htm)
+- [悟空：我留下的证据【AI全民制作人】](http://www.movie.hkepx.cn/movie/5183784.htm)
+- [母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？](http://www.movie.hkepx.cn/xiju/8111897.htm)
+- [高市早苗转着圈“鞠躬6连”](http://www.play.hengshemaoyi.cn/kongbu/4378701.htm)
+- [中央经济工作会议如何兼顾增长和就业](http://www.daogukj.com/7904792)
+- [“原来十几年前的动画，就说过纯爱是无敌的！”](http://www.movie.hkepx.cn/xiju/7283893.htm)
+- [微博之夜](http://www.daogukj.com/4389315)
+- [郭晶晶霍启刚把两个女儿养得好朴素](http://www.movie.hkepx.cn/xiju/0722929.htm)
+- [推动共同发展、全球治理的中国担当](http://www.play.hengshemaoyi.cn/kongbu/4443491.htm)
+- [【真人版】假如绝区零里也有短视频](http://www.daogukj.com/4354382)
+- [用GPT-6.3复原圆明园](http://www.daogukj.com/4226089)
+- [调整消费税 跟你我有啥关系](http://www.movie.hkepx.cn/xiju/3342028.htm)
+- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.daogukj.com/jkvkxuzz/)
 
 </details>
 
 ## 原始来源
 
-- [可生食鸡蛋也不建议生吃](https://www.baidu.com/s?wd=%E5%8F%AF%E7%94%9F%E9%A3%9F%E9%B8%A1%E8%9B%8B%E4%B9%9F%E4%B8%8D%E5%BB%BA%E8%AE%AE%E7%94%9F%E5%90%83&sa=fyb_news&rsv_dl=fyb_news)
+- [多家沪市公司谋划经营新布局](https://www.toutiao.com/trending/7718794076125708827/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718794076125708827%22%2C%22hot_board_impr_id%22%3A%2220261214172818EFB25E4E3C048A5AA824%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 9df238f1fdefb921ec16 -->
+<!-- content-fingerprint: e5c26ff22b20c48d56a2 -->
