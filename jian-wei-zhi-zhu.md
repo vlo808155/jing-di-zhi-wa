@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 郭晶晶参加婚礼穿搭
+# 如何看待Levent发布41个数学问题的lean验证代码？
 
-> 来源：百度热搜 · 排名：第 18 位 · 热度：6094042 · 更新：2026-12-14T17:28:19+08:00
+> 来源：知乎热榜 · 排名：第 18 位 · 热度：142 万热度 · 分类：问答 · 更新：2026-12-15T14:56:03+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“郭晶晶参加婚礼穿搭”位列第 18 位，公开热度指标为 6094042。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何看待Levent发布41个数学问题的lean验证代码？”位列第 18 位，公开热度指标为 142 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月12日，郭晶晶出席小叔霍启山在香港举办的婚礼，她身着黑色闪片无袖长裙，外搭粉紫色丝质披肩，穿搭低调得体，不抢新人风头。
+来源公开摘要显示：https://math.mit.edu/~drew/alpoge-anon-claude/index.html 有报道称代码似乎被刻意混淆。 1. AbcInequalityFields（数域上的 abc 不等式） 2. AbcInequalityRationals（有理数上的 abc 不等式） 3. AbcInequalityRelative（相对 abc 不等式） 4. ArtinHolomorphy（阿廷全纯性猜想） 5. BogomolovMiyaokaYau（博戈莫洛夫-宫冈-丘不等式） 6. BombieriLangConjecture（邦
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [我的老天奶女演员工伤](du-ju-hui-yan.md)
-- [以色列新总理为何继续空袭加沙](bie-ju-jiang-xin.md)
-- [医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？](qiao-duo-tian-gong.md)
-- [糖丸的故事](gui-fu-shen-gong.md)
+- [【自制ai动画】聊斋系列之《陆判》（下）](du-ju-hui-yan.md)
+- [明天山东又要“刷”火箭了](bie-ju-jiang-xin.md)
+- [苹果国行AI256G慎开](qiao-duo-tian-gong.md)
+- [医生提醒手脚红肿发痒别用热水泡](gui-fu-shen-gong.md)
 
 ## 站内推荐
 
-- [GPT6.3复原圆明园](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [长城汽车获41亿补贴引爆股价](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [男子把婚外情对象照片发给妻子炫耀](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [武汉迎暴雪百年江汉关氛围感拉满](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [马斯克现身G20欢迎晚宴](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [短剧演员赵早儿离世 年仅26岁](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [马斯克认为人类已进入AI奇点时代，5年到10年内可实现「全民极致高收入」，如何看待这一判断？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [迈阿密迎接队伍中台胞激动表心声](http://www.daogukj.com/sqkgthem/)
-- [甘肃会宁地震已致甘肃6380间房屋倒损](http://www.play.hengshemaoyi.cn/xiju/2157274.htm)
-- [体坛](http://www.daogukj.com/qzvccsto/)
-- [“铁路畅行积分12月31日清零”不实](http://www.daogukj.com/9017409)
-- [多家沪市公司谋划经营新布局](http://www.movie.hkepx.cn/movie/5908744.htm)
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.movie.hkepx.cn/movie/7241164.htm)
-- [郭晶晶霍启刚把两个女儿养得好朴素](http://www.movie.hkepx.cn/xiju/4493313.htm)
-- [两京十五日庆功宴](http://www.movie.hkepx.cn/movie/0771662.htm)
-- [会宁5.8级地震61遇难121伤](http://www.movie.hkepx.cn/xiju/0992447.htm)
-- [卢秀燕或将面对八年市政的全面翻查](http://www.movie.hkepx.cn/movie/0097227.htm)
-- [“骑手生日当天被封号”系P图](http://www.play.hengshemaoyi.cn/xiju/0858406.htm)
-- [邓亚萍：孙颖莎拿到了属于她的冠军](http://www.movie.hkepx.cn/xiju/5889900.htm)
-- [为什么本科生明明没接受过论文写作训练，却被要求写论文？](http://www.movie.hkepx.cn/movie/4398357.htm)
-- [如何看待中科院官网撤下陈学思、徐红星两名院士的简历？](http://www.play.hengshemaoyi.cn/xiju/3710304.htm)
-- [母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？](http://www.daogukj.com/1582634)
-- [紧急拨付1.4亿元支持甘肃宁夏救灾](http://www.movie.hkepx.cn/xiju/7460057.htm)
-- [王楚然现发4发文告别](http://www.daogukj.com/iuhthsij/)
-- [孙颖莎王曼昱位列前二](http://www.movie.hkepx.cn/xiju/2237917.htm)
-- [骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？](http://www.movie.hkepx.cn/movie/0845608.htm)
-- [谁写出了武器Aの小曲？【梗曲背后】](http://www.daogukj.com/8581680)
-- [异人之下游戏｜代言人彭于晏｜千招万式，唯有「纯」字](http://www.movie.hkepx.cn/xiju/4507906.htm)
-- [黄景瑜现发4发文告别](http://www.movie.hkepx.cn/xiju/3471686.htm)
-- [哈尔滨造空中重卡1.4吨能起飞](http://www.play.hengshemaoyi.cn/xiju/5571527.htm)
-- [长城汽车获41亿补贴引爆股价](http://www.play.hengshemaoyi.cn/kongbu/8650783.htm)
-- [《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本更新情报](http://www.daogukj.com/3850284)
-- [一图了解G20](http://www.movie.hkepx.cn/xiju/1958046.htm)
-- [照片迷雾-英国SBS特别舟艇团为什么坐地铁](http://www.movie.hkepx.cn/movie/3150925.htm)
-- [如何看待福建漳州要求农村白事聚餐提前5个工作日报备，后因「无法预知死亡时间」引发争议并删除文章？](http://www.daogukj.com/twsaunno/)
-- [甘肃会宁未来三天最低气温降至-15℃](http://www.play.hengshemaoyi.cn/xiju/2788260.htm)
-- [古代没有自来水，百万人口的用水问题怎么解决？](http://www.movie.hkepx.cn/movie/8401072.htm)
-- [GPT6.3复原圆明园](http://www.daogukj.com/5256425)
-- [多方救援力量集结赶往震区开展救援](http://www.play.hengshemaoyi.cn/kongbu/6811189.htm)
-- [男子把婚外情对象照片发给妻子炫耀](http://www.movie.hkepx.cn/movie/7189595.htm)
-- [《狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？](http://www.movie.hkepx.cn/xiju/1481443.htm)
-- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](http://www.movie.hkepx.cn/movie/5934231.htm)
-- [黑龙江省省长梁惠玲进京履新](http://www.daogukj.com/suhrxest/)
-- [哪些歌手离开了唱片公司，审美就像一坨答辩？#5 张杰&薛之谦篇](http://www.play.hengshemaoyi.cn/xiju/8374811.htm)
-- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.movie.hkepx.cn/movie/5917708.htm)
-- [《白银之城》公测PV | 破幕时刻](http://www.movie.hkepx.cn/movie/2673504.htm)
-- [甘肃会宁震区航拍](http://www.movie.hkepx.cn/xiju/9719392.htm)
-- [兰州大学发布紧急通知](http://www.play.hengshemaoyi.cn/xiju/5111103.htm)
-- [哪有什么高精力全是资源托的](http://www.movie.hkepx.cn/xiju/7322023.htm)
-- [奥迪A6L价格下探](http://www.daogukj.com/lqwdxuku/)
-- [以色列新总理为何继续空袭加沙](http://www.movie.hkepx.cn/xiju/8204204.htm)
-- [明年起部分消费税调整 涉及小汽车](http://www.play.hengshemaoyi.cn/kongbu/5762471.htm)
-- [假如你每年增长一岁，会怎样？](http://www.play.hengshemaoyi.cn/xiju/3015624.htm)
-- [用GPT-6.3复原圆明园](http://www.movie.hkepx.cn/movie/9539562.htm)
-- [调整消费税 跟你我有啥关系](http://www.daogukj.com/1841885)
-- [【真人版】假如绝区零里也有短视频](http://www.play.hengshemaoyi.cn/kongbu/3844400.htm)
-- [高市早苗抵达迈阿密现场冷清无红毯](http://www.daogukj.com/2839192)
+- [G20高市早苗费尽心思的丢脸之旅](http://www.daogukj.com/sqkgthem/)
+- [0帧起手，用毛笔在卫生纸上画白银之城全角色](http://www.play.hengshemaoyi.cn/xiju/2157274.htm)
+- [3主播散布医疗养生谣言被微信禁播](http://www.daogukj.com/qzvccsto/)
+- [自首无效](http://www.daogukj.com/9017409)
+- [美公司基因编辑培育出新恐狼幼崽](http://www.movie.hkepx.cn/movie/5908744.htm)
+- [许飞：我身上流着中国人的血](http://www.movie.hkepx.cn/movie/7241164.htm)
+- [两年的时间收养了80多只小流浪，记录这两年我和流浪猫的故事](http://www.movie.hkepx.cn/xiju/4493313.htm)
+- [为自证清白 老师含泪写下3万字材料](http://www.movie.hkepx.cn/movie/0771662.htm)
+- [特朗普送的东道主礼物曝光](http://www.movie.hkepx.cn/xiju/0992447.htm)
+- [内塔尼亚胡最怕的事还是来了](http://www.movie.hkepx.cn/movie/0097227.htm)
+- [短剧演员赵早儿离世](http://www.play.hengshemaoyi.cn/xiju/0858406.htm)
+- [王菲时隔23年空降新专辑](http://www.movie.hkepx.cn/xiju/5889900.htm)
+- [孙颖莎王楚钦香港校园打乒乓球](http://www.movie.hkepx.cn/movie/4398357.htm)
+- [浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，血糖「爆表」真是无糖可乐的锅吗？](http://www.play.hengshemaoyi.cn/xiju/3710304.htm)
+- [河南“烩面哥”将送3千份烩面到灾区](http://www.daogukj.com/1582634)
+- [中国经验助力能源转型与新兴产业合作](http://www.movie.hkepx.cn/xiju/7460057.htm)
+- [AI《我爱我家》续集被要求即刻下架](http://www.daogukj.com/iuhthsij/)
+- [PEL](http://www.movie.hkepx.cn/xiju/2237917.htm)
+- [短剧演员赵早儿离世 年仅26岁](http://www.movie.hkepx.cn/movie/0845608.htm)
+- [我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？](http://www.daogukj.com/8581680)
+- [普京G20视频发言特朗普微笑观看](http://www.movie.hkepx.cn/xiju/4507906.htm)
+- [90岁航母专家辅导重孙作业直言崩溃](http://www.movie.hkepx.cn/xiju/3471686.htm)
+- [特朗普亲自安排G20领导人晚宴座次](http://www.play.hengshemaoyi.cn/xiju/5571527.htm)
+- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](http://www.play.hengshemaoyi.cn/kongbu/8650783.htm)
+- [山东三家肉企被曝与哈尔滨病猪企业存在关联，当地开启调查，哪些信息值得关注？](http://www.daogukj.com/3850284)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.movie.hkepx.cn/xiju/1958046.htm)
+- [美国新版甲状腺癌指南遭154位中国专家质疑，体检查出 1 厘米以下的可疑甲状腺结节，到底要不要做穿刺？](http://www.movie.hkepx.cn/movie/3150925.htm)
+- [厉娜 许飞](http://www.daogukj.com/twsaunno/)
+- [网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？](http://www.play.hengshemaoyi.cn/xiju/2788260.htm)
+- [欢迎大熊猫睿宝辉宝回家](http://www.movie.hkepx.cn/movie/8401072.htm)
+- [武汉迎暴雪百年江汉关氛围感拉满](http://www.daogukj.com/5256425)
+- [中国与贸发会议联合发布报告](http://www.play.hengshemaoyi.cn/kongbu/6811189.htm)
+- [马斯克认为人类已进入AI奇点时代，5年到10年内可实现「全民极致高收入」，如何看待这一判断？](http://www.movie.hkepx.cn/movie/7189595.htm)
+- [高市早苗向美国国旗鞠躬整懵士兵](http://www.movie.hkepx.cn/xiju/1481443.htm)
+- [巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？](http://www.movie.hkepx.cn/movie/5934231.htm)
+- [母亲卖身养家博士女儿称没想过挣钱](http://www.daogukj.com/suhrxest/)
+- [为什么如今姥姥带娃的现象越来越普遍？](http://www.play.hengshemaoyi.cn/xiju/8374811.htm)
+- [车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？](http://www.movie.hkepx.cn/movie/5917708.htm)
+- [从榨干全球到剥削全民，大英帝国的辉煌是怎么来的？【维多利亚时代】](http://www.movie.hkepx.cn/movie/2673504.htm)
+- [收官文王楚然没发明年见](http://www.movie.hkepx.cn/xiju/9719392.htm)
+- [《白银之城》公测主题曲MV——「破晓」](http://www.play.hengshemaoyi.cn/xiju/5111103.htm)
+- [扎啤小镇之我是鸡煲](http://www.movie.hkepx.cn/xiju/7322023.htm)
+- [从深圳打卡车直奔喀什，司机觉得我疯了？](http://www.daogukj.com/lqwdxuku/)
+- [明天山东又要“刷”火箭了](http://www.movie.hkepx.cn/xiju/8204204.htm)
+- [雪中黄鹤楼](http://www.play.hengshemaoyi.cn/kongbu/5762471.htm)
+- [奶龙：给豆包买瓜子儿去！](http://www.play.hengshemaoyi.cn/xiju/3015624.htm)
+- [为何李逍遥武功会突然变得那么高？](http://www.movie.hkepx.cn/movie/9539562.htm)
+- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.daogukj.com/1841885)
+- [GPT6.3复原圆明园](http://www.play.hengshemaoyi.cn/kongbu/3844400.htm)
+- [特朗普亲自安排G20晚宴座次](http://www.daogukj.com/2839192)
 
 </details>
 
 ## 原始来源
 
-- [郭晶晶参加婚礼穿搭](https://www.baidu.com/s?wd=%E9%83%AD%E6%99%B6%E6%99%B6%E5%8F%82%E5%8A%A0%E5%A9%9A%E7%A4%BC%E7%A9%BF%E6%90%AD&sa=fyb_news&rsv_dl=fyb_news)
+- [如何看待Levent发布41个数学问题的lean验证代码？](https://www.zhihu.com/question/2116088327233446121)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: f74cc71304067730f871 -->
+<!-- content-fingerprint: 7402150f56dbe4cbabd9 -->
