@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 为什么外卖都要二三十分钟才能到?
+# 李雪琴脸没什么变化只有身体瘦了
 
-> 来源：知乎热榜 · 排名：第 18 位 · 热度：73 万热度 · 分类：问答 · 更新：2026-12-17T05:56:39+08:00
+> 来源：微博热搜 · 排名：第 18 位 · 热度：252918 · 分类：艺人 · 更新：2026-12-17T10:02:55+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“为什么外卖都要二三十分钟才能到?”位列第 18 位，公开热度指标为 73 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“李雪琴脸没什么变化只有身体瘦了”位列第 18 位，公开热度指标为 252918，榜单分类为“艺人”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：为什么app就在楼下的商家，十分钟不能送达
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`微博热搜` `实时热搜` `热点资讯` `艺人`
 
 ## 相关热点
 
-- [兵不厌诈，声东击西，将计就计](jian-wei-zhi-zhu.md)
-- [高市早苗G20峰会6个鞠躬被批作秀](du-ju-hui-yan.md)
-- [倪虹洁领奖发言cue任嘉伦](bie-ju-jiang-xin.md)
-- [湖北5地积雪深度突破12月极值](qiao-duo-tian-gong.md)
+- [古特雷斯回应维和人员遇袭身亡](jian-wei-zhi-zhu.md)
+- [在大学里面，手搓代码还有意义吗？](du-ju-hui-yan.md)
+- [所有人，立即观察乳头！](bie-ju-jiang-xin.md)
+- [C罗斩生涯991球并加冕头球王](qiao-duo-tian-gong.md)
 
 ## 站内推荐
 
-- [甲亢哥弟弟沉迷中式零食吃不停](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
-- [60万的保时捷卖13万都没人要](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
-- [网络辟谣沙龙第四季在西安举行](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
-- [怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
-- [张无忌身怀两大神功都无法打败少林三位神僧，为什么阳顶天可以？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
+- [高市早苗被35分钟日美会谈泼冷水](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
+- [C罗生涯991球](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
+- [娜然现在的黑头发都是染的](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
+- [许晋亨有多爱李嘉欣](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
+- [特朗普点名赖清德 “台独”遭暴击](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [罗永浩怒批索尼 3 万元随身听和砖头一样，宣称有「镀金螺丝」的这类高端随身听实际使用体验如何？](http://www.daogukj.com/4857502)
-- [手握5部以上爆剧的演员](http://www.daogukj.com/fxomsuem/)
+- [女子带狗吃自助火锅门店永久关停](http://www.daogukj.com/4857502)
+- [冬天洗澡别犯4个错误](http://www.daogukj.com/fxomsuem/)
 - [数读消费市场新动向](http://www.play.hengshemaoyi.cn/xiju/4881423.htm)
-- [复仇者联盟5真是塑料感满满](http://www.movie.hkepx.cn/xiju/2224998.htm)
+- [看不见的六张网 托起热气腾腾的日子](http://www.movie.hkepx.cn/xiju/2224998.htm)
 - [“六张网”托起热气腾腾的日子](http://www.daogukj.com/xislksiq/)
-- [年度精品国剧](http://www.play.hengshemaoyi.cn/xiju/6197430.htm)
-- [千禧年发型三件套杀疯了](http://www.play.hengshemaoyi.cn/kongbu/7579186.htm)
-- [须鲸：独属此生此世的奇观](http://www.movie.hkepx.cn/xiju/3925704.htm)
-- [武汉这轮暴雪为什么下得又急又大？](http://www.daogukj.com/zjqbftsa/)
-- [关晓彤被李佳琦的狗震惊了](http://www.daogukj.com/odtszjmj/)
-- [复联5 滥用死亡](http://www.movie.hkepx.cn/movie/8285885.htm)
-- [网络辟谣沙龙第四季在西安举行](http://www.movie.hkepx.cn/xiju/1770369.htm)
-- [甲亢哥弟弟沉迷中式零食吃不停](http://www.daogukj.com/8527580)
-- [特朗普：美国愿向中国出口更多芯片](http://www.daogukj.com/9299314)
-- [3纯](http://www.daogukj.com/5812229)
-- [《复联5》看完了，失望……](http://www.play.hengshemaoyi.cn/kongbu/7722959.htm)
-- [网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？](http://www.daogukj.com/5338633)
-- [体坛超话](http://www.movie.hkepx.cn/xiju/7272064.htm)
-- [兵不厌诈，声东击西，将计就计](http://www.play.hengshemaoyi.cn/xiju/6013797.htm)
-- [我高先生一尺身，先生高我一昆仑](http://www.daogukj.com/3351222)
-- [33svan回应](http://www.play.hengshemaoyi.cn/xiju/0501282.htm)
-- [“不要可怜孩子冷 可怜的是家长”](http://www.movie.hkepx.cn/movie/7142641.htm)
-- [怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？](http://www.play.hengshemaoyi.cn/xiju/6184047.htm)
-- [中美元首在迈阿密举行会晤，有哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/5072930.htm)
-- [孩子小时候是立规矩严管好还是顺其自然好？](http://www.daogukj.com/mkxvsuhn/)
-- [大雪停课日一年级萌娃包场上学](http://www.daogukj.com/9044973)
-- [72岁林青霞再获博士学位](http://www.daogukj.com/6197852)
+- [《复联5》 滥用死亡](http://www.play.hengshemaoyi.cn/xiju/6197430.htm)
+- [我和甲亢哥cos 了我最喜欢的角色](http://www.play.hengshemaoyi.cn/kongbu/7579186.htm)
+- [华春莹再度出任外交部新闻发言人，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/3925704.htm)
+- [胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？](http://www.daogukj.com/zjqbftsa/)
+- [被机场拦下的充电宝去哪了](http://www.daogukj.com/odtszjmj/)
+- [圆明园出现罕见冰蝴蝶景观](http://www.movie.hkepx.cn/movie/8285885.htm)
+- [娜然现在的黑头发都是染的](http://www.movie.hkepx.cn/xiju/1770369.htm)
+- [高市早苗被35分钟日美会谈泼冷水](http://www.daogukj.com/8527580)
+- [胖东来发布“洗发水”调查报告](http://www.daogukj.com/9299314)
+- [特朗普没叫高市早苗名字](http://www.daogukj.com/5812229)
+- [为什么杜姆认为美队穿越害死了自己的妻儿，他的复仇方式却是要让所有的地球陪葬？](http://www.play.hengshemaoyi.cn/kongbu/7722959.htm)
+- [怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？](http://www.daogukj.com/5338633)
+- [等了十年的《信号2》刚开篇就非常烧脑](http://www.movie.hkepx.cn/xiju/7272064.htm)
+- [古特雷斯回应维和人员遇袭身亡](http://www.play.hengshemaoyi.cn/xiju/6013797.htm)
+- [莆田马拉松赛前 5 天封路被指扰民影响送娃上学，赛事管制该如何平衡办赛和民生需求？](http://www.daogukj.com/3351222)
+- [浙大博士称彻底解决JEPA 杨立昆围观](http://www.play.hengshemaoyi.cn/xiju/0501282.htm)
+- [腾讯旗下阅文宣布汇报不超三层，干部深入一线， CEO 称「 AI 越强大越需善用 AI 」，你怎么看？](http://www.movie.hkepx.cn/movie/7142641.htm)
+- [许晋亨有多爱李嘉欣](http://www.play.hengshemaoyi.cn/xiju/6184047.htm)
+- [特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？](http://www.movie.hkepx.cn/xiju/5072930.htm)
+- [中国气象局：大范围雨雪冰冻天气来袭](http://www.daogukj.com/mkxvsuhn/)
+- [女子带狗吃自助火锅 门店被永久关停](http://www.daogukj.com/9044973)
+- [G20落幕： 各国都想要得到什么？](http://www.daogukj.com/6197852)
 - [精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】](http://www.daogukj.com/ryrqoiii/)
-- [如何评价刚发布的GPT（Skydive）在具身智能上展现出惊人的zero-shot 泛化能力？](http://www.play.hengshemaoyi.cn/kongbu/4650876.htm)
-- [网传“河南濮阳地震”不实](http://www.play.hengshemaoyi.cn/kongbu/7063878.htm)
-- [向太透露霍启山娜然婚礼有几千人去](http://www.movie.hkepx.cn/movie/2552102.htm)
-- [看不见的六张网 托起热气腾腾的日子](http://www.movie.hkepx.cn/xiju/2129564.htm)
-- [特朗普罕见点名台湾地区领导人](http://www.daogukj.com/1731517)
-- [混乱稀碎！《复联5》看完主观评价！电影到底如何？](http://www.daogukj.com/0178251)
-- [G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？](http://www.movie.hkepx.cn/movie/2491274.htm)
-- [DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？](http://www.daogukj.com/1710555)
-- [哈尔滨冰雪奇缘来了海量艾莎公主](http://www.daogukj.com/iqnxgakx/)
-- [男子钓上3斤半大黄鱼3000元卖掉](http://www.daogukj.com/evhpdqcv/)
-- [这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！](http://www.movie.hkepx.cn/movie/9669872.htm)
-- [“中原粮仓”韧性足](http://www.play.hengshemaoyi.cn/xiju/7739320.htm)
-- [鲁豫对话张家齐：十米台上的月亮，会照向更远的地方 | 陈鲁豫·慢谈EP30【视频播客】](http://www.movie.hkepx.cn/xiju/6624711.htm)
-- [网传“河南濮阳地震了”不实](http://www.movie.hkepx.cn/movie/0041132.htm)
-- [湖北5地积雪深度突破12月极值](http://www.movie.hkepx.cn/xiju/9486629.htm)
-- [《闺蜜，这瓜保熟？》华强丢瓜摊打架，古风闺蜜接盘！](http://www.movie.hkepx.cn/movie/9796335.htm)
-- [顺直大改造S2EP4----金牌调解rapper和小蛋糕的世纪争端！](http://www.daogukj.com/0823826)
-- [千万粉丝博主养的孟加拉白虎被带走](http://www.play.hengshemaoyi.cn/xiju/2096327.htm)
+- [说好的暖冬怎么最近那么冷](http://www.play.hengshemaoyi.cn/kongbu/4650876.htm)
+- [完美的时间线](http://www.play.hengshemaoyi.cn/kongbu/7063878.htm)
+- [C罗打破尘封近90年头球纪录](http://www.movie.hkepx.cn/movie/2552102.htm)
+- [毁灭博士准备征服宇宙，灭霸却让他的军团写作业了【复联5平行宇宙】](http://www.movie.hkepx.cn/xiju/2129564.htm)
+- [个人养老金1.2万元额度将清零](http://www.daogukj.com/1731517)
+- [RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，该显卡值得入手吗？](http://www.daogukj.com/0178251)
+- [网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？](http://www.movie.hkepx.cn/movie/2491274.htm)
+- [李连杰AI新片首映](http://www.daogukj.com/1710555)
+- [我超威！《复联5》49分拉胯开局！真的那么烂？](http://www.daogukj.com/iqnxgakx/)
+- [到2030年全国算力要吃掉8个三峡大坝](http://www.daogukj.com/evhpdqcv/)
+- [毁灭博士喝大了！非得跟他们打](http://www.movie.hkepx.cn/movie/9669872.htm)
+- [托比版蜘蛛侠复联5打戏](http://www.play.hengshemaoyi.cn/xiju/7739320.htm)
+- [小狗雪地玩耍后裹上一圈雪花](http://www.movie.hkepx.cn/xiju/6624711.htm)
+- [19天婴儿遭虐待后着急会用头撞墙](http://www.movie.hkepx.cn/movie/0041132.htm)
+- [C罗斩生涯991球并加冕头球王](http://www.movie.hkepx.cn/xiju/9486629.htm)
+- [如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？](http://www.movie.hkepx.cn/movie/9796335.htm)
+- [湖北5地积雪深度突破12月极值](http://www.daogukj.com/0823826)
+- [为什么有的说法认为黄瓜和花生是相克的呢？吃了会肚子疼吗？](http://www.play.hengshemaoyi.cn/xiju/2096327.htm)
 - [两场峰会中国主张如一](http://www.movie.hkepx.cn/movie/5397309.htm)
-- [齐 天 大 圣【astra6.3＋kling4.5】](http://www.daogukj.com/0899815)
-- [高市早苗G20记者会避谈无核三原则](http://www.play.hengshemaoyi.cn/xiju/2828553.htm)
-- [刘德华朱丽蒨被偶遇](http://www.daogukj.com/cachqmkl/)
+- [全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？](http://www.daogukj.com/0899815)
+- [郭宇欣获奖发言感谢刘敏涛](http://www.play.hengshemaoyi.cn/xiju/2828553.htm)
+- [杨幂手握多部爆剧](http://www.daogukj.com/cachqmkl/)
 
 </details>
 
 ## 原始来源
 
-- [为什么外卖都要二三十分钟才能到?](https://www.zhihu.com/question/1979274555198567875)
+- [李雪琴脸没什么变化只有身体瘦了](https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%84%B8%E6%B2%A1%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%E5%8F%AA%E6%9C%89%E8%BA%AB%E4%BD%93%E7%98%A6%E4%BA%86)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: abd9b61d9466503305cb -->
+<!-- content-fingerprint: a3c7a8dcf33274d12081 -->
