@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 两轮强雨雪为何“盯”上同一片区域
+# 欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？
 
-> 来源：百度热搜 · 排名：第 18 位 · 热度：6097026 · 更新：2026-12-18T10:12:04+08:00
+> 来源：知乎热榜 · 排名：第 18 位 · 热度：191 万热度 · 分类：问答 · 更新：2026-12-18T16:20:57+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“两轮强雨雪为何“盯”上同一片区域”位列第 18 位，公开热度指标为 6097026。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？”位列第 18 位，公开热度指标为 191 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月17日至19日，新一轮雨雪冰冻天气将影响黄河以南大部地区。此前12日至16日，中东部刚经历一轮雨雪，两轮落区高度重叠。气象专家分析，重叠因冷暖空气交汇区域稳定形成对峙。
+来源公开摘要显示：12月17日，欧盟委员会决定对TikTok处以19.1亿欧元的罚款。TikTok表示强烈反对，称该决定基于“政治原因而非客观证据”，并将向欧盟法院提起上诉。 欧委会认定，TikTok违反《数字服务法案》（DSA），其成瘾性设计和算法对所有用户、尤其是未成年人的身心健康构成严重风险，平台未采取充分措施予以缓解。 TikTok发言人回应称，“我们强烈反对欧盟委员会的决定，并将向欧盟法院提起上诉。我们本着诚意参与了磋商，并提出了切实可行的方案以回应其关切。但是，欧盟委员会选择无视这些方案，作出了一项基于政治原因而非客观证据的决定。” 近年来，欧盟在数字监管领域
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [小狼舔铁栏杆舌头被冻住](du-ju-hui-yan.md)
-- [孩子被错抱近4年当事人发声](bie-ju-jiang-xin.md)
-- [怎么看待多支团队再次各自报道三元 La–Sc–H 体系在超高压下近室温超导？](qiao-duo-tian-gong.md)
-- [全年最后一次大促！超多劲爆新史低总有合适的价格能戳中你！【Steam冬促史低游戏推荐#1】](gui-fu-shen-gong.md)
+- [复联5打团没有一个人叫我吗？](du-ju-hui-yan.md)
+- [高市早苗干了件“羞耻可悲”的事](bie-ju-jiang-xin.md)
+- [导演说复联5不打安全牌](qiao-duo-tian-gong.md)
+- [福布斯2026女运动员收入榜发布](gui-fu-shen-gong.md)
 
 ## 站内推荐
 
-- [特朗普的否决被否决](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [日本通过新版“安保三文件”](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
 - [周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [考研数学最后一观](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [中国留学生死亡数月 已高度木乃伊化](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [以色列间谍软件公司用AI攻破微信](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [你怎么看「杜姆带着毫无防护的老婆孩子观看实验，出了事故不怪自己反而怪美队」这种言论？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [冯骥称以后 AI 使用技巧都会过时，只要「会许愿」就行，这个观点有道理吗？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [智驾免费将成历史](http://www.daogukj.com/sqkgthem/)
-- [《异环》妮夏EP丨Halfway to Somewhere](http://www.play.hengshemaoyi.cn/xiju/2157274.htm)
-- [字节TikTok被欧盟罚137亿](http://www.daogukj.com/qzvccsto/)
-- [“甘肃定西发生5.8级地震”不实](http://www.daogukj.com/9017409)
-- [媒体：郑智口碑满分却无人下单](http://www.movie.hkepx.cn/movie/5908744.htm)
-- [《长官我不想干了》](http://www.movie.hkepx.cn/movie/7241164.htm)
-- [低温冰冻暴雪三预警齐发](http://www.movie.hkepx.cn/xiju/4493313.htm)
-- [复联5退票率](http://www.movie.hkepx.cn/movie/0771662.htm)
-- [LGD老板白小纯](http://www.movie.hkepx.cn/xiju/0992447.htm)
-- [人工除冰VS机器人作业](http://www.movie.hkepx.cn/movie/0097227.htm)
-- [如何评价9.69万起售的比亚迪第三代秦PLUS EV，没有二代刀片电池能卖得动吗？](http://www.play.hengshemaoyi.cn/xiju/0858406.htm)
-- [中国芯片用系统巧劲破解美国封锁](http://www.movie.hkepx.cn/xiju/5889900.htm)
-- [鱼类一生都在水中，为什么它们的皮肤不会泡胀腐烂？](http://www.movie.hkepx.cn/movie/4398357.htm)
+- [李斌：明年计划部署近200家线下门店](http://www.daogukj.com/sqkgthem/)
+- [武大靖回应“光速变老”](http://www.play.hengshemaoyi.cn/xiju/2157274.htm)
+- [西南交大已严肃批评泼咖啡女生](http://www.daogukj.com/qzvccsto/)
+- [“四川一医院有人被砍13刀”系谣言](http://www.daogukj.com/9017409)
+- [集体出行可以包高铁了](http://www.movie.hkepx.cn/movie/5908744.htm)
+- [普京喊话西方国家不要挑衅俄罗斯](http://www.movie.hkepx.cn/movie/7241164.htm)
+- [高校女生向服务员泼咖啡 店长回应](http://www.movie.hkepx.cn/xiju/4493313.htm)
+- [宗馥莉哈兜兜投产](http://www.movie.hkepx.cn/movie/0771662.htm)
+- [湖南卫视跨年第一波阵容](http://www.movie.hkepx.cn/xiju/0992447.htm)
+- [男子36.8万买二手爱马仕回收仅23万](http://www.movie.hkepx.cn/movie/0097227.htm)
+- [编造涉地震谣言 多人被处罚](http://www.play.hengshemaoyi.cn/xiju/0858406.htm)
+- [南京地铁故障有烟雾 乘客破窗撤离](http://www.movie.hkepx.cn/xiju/5889900.htm)
+- [普京喊话欧洲冷静别挑衅俄罗斯](http://www.movie.hkepx.cn/movie/4398357.htm)
 - [如何看待美国总统特朗普在《爱泼斯坦档案透明法案II》即将生效前几分钟将其否决？](http://www.play.hengshemaoyi.cn/xiju/3710304.htm)
-- [武契奇重任塞尔维亚前进党主席](http://www.daogukj.com/1582634)
-- [塑造合作共赢新格局](http://www.movie.hkepx.cn/xiju/7460057.htm)
-- [手机出现这行字 马上拔卡](http://www.daogukj.com/iuhthsij/)
-- [上海女子买54元彩票中1717万大奖](http://www.movie.hkepx.cn/xiju/2237917.htm)
-- [考研数学最后一观](http://www.movie.hkepx.cn/movie/0845608.htm)
-- [几十元手搓“保暖房”火了 太危险](http://www.daogukj.com/8581680)
-- [牌面拉满！空军一号、F-35轮番通场，特朗普亲自下场抛硬币，就为一场大学橄榄球赛！](http://www.movie.hkepx.cn/xiju/4507906.htm)
-- [日本最害怕的事还是来了](http://www.movie.hkepx.cn/xiju/3471686.htm)
-- [扎克伯格宣布第四个孩子出生](http://www.play.hengshemaoyi.cn/xiju/5571527.htm)
-- [中国留学生死亡数月 已高度木乃伊化](http://www.play.hengshemaoyi.cn/kongbu/8650783.htm)
-- [00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？](http://www.daogukj.com/3850284)
-- [女子被领导叫乖宝5年确诊抑郁](http://www.movie.hkepx.cn/xiju/1958046.htm)
-- [【纪录片】人生一串 第四季 07 八仙串店](http://www.movie.hkepx.cn/movie/3150925.htm)
-- [扬子鳄的战斗力真的只能和成年大鹅打成平手么？](http://www.daogukj.com/twsaunno/)
-- [博主举报货车遮牌闯红灯反被交警质问](http://www.play.hengshemaoyi.cn/xiju/2788260.htm)
-- [水谷隼投资失败称「8000万奖金一瞬间就没了，速度和孙颖莎拉球一样快」，亏钱真能和孙颖莎拉球一样快吗？](http://www.movie.hkepx.cn/movie/8401072.htm)
-- [特朗普的否决被否决](http://www.daogukj.com/5256425)
-- [“十五五”开局三农发展新成效](http://www.play.hengshemaoyi.cn/kongbu/6811189.htm)
-- [以色列间谍软件公司用AI攻破微信](http://www.movie.hkepx.cn/movie/7189595.htm)
-- [吴宜泽锁定年终世界第一](http://www.movie.hkepx.cn/xiju/1481443.htm)
-- [美通过法案禁止中国汽车输美直至2042年，外交部敦促美方停止将经贸问题政治化，若该法案落地影响有多大？](http://www.movie.hkepx.cn/movie/5934231.htm)
-- [如何看待xQc 用 Claude “咆哮式编程”做游戏？](http://www.daogukj.com/suhrxest/)
-- [实测结果来看，Deepseek v4.1flash1214究竟怎么样？](http://www.play.hengshemaoyi.cn/xiju/8374811.htm)
-- [一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？](http://www.movie.hkepx.cn/movie/5917708.htm)
-- [假如每天你的灵能都+1%你能在战锤40K的世界中走多远？第2集](http://www.movie.hkepx.cn/movie/2673504.htm)
-- [LGD老板回应凌杀比赛争议](http://www.movie.hkepx.cn/xiju/9719392.htm)
-- [《我家闹人了》](http://www.play.hengshemaoyi.cn/xiju/5111103.htm)
-- [蔚来全新ET5T媒体评测来了](http://www.movie.hkepx.cn/xiju/7322023.htm)
-- [杨紫内娱唯一拥有四大平台顶级爆剧](http://www.daogukj.com/lqwdxuku/)
-- [孩子被错抱近4年当事人发声](http://www.movie.hkepx.cn/xiju/8204204.htm)
-- [人民日报评“声称捐百万实为一毛”](http://www.play.hengshemaoyi.cn/kongbu/5762471.htm)
-- [【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】](http://www.play.hengshemaoyi.cn/xiju/3015624.htm)
-- [男子被羁押后获无罪 法院瞒着他道歉](http://www.movie.hkepx.cn/movie/9539562.htm)
-- [白小纯凌杀被通知延期](http://www.daogukj.com/1841885)
-- [剑网3 ×道诡异仙×火旺|嘘！祂们来了！联动主题曲MV《信假为真》上映](http://www.play.hengshemaoyi.cn/kongbu/3844400.htm)
-- [广东女孩考上东北气象员爆火](http://www.daogukj.com/2839192)
+- [鱼类一生都在水中，为什么它们的皮肤不会泡胀腐烂？](http://www.daogukj.com/1582634)
+- [我国灌区建设交出亮眼成绩单](http://www.movie.hkepx.cn/xiju/7460057.htm)
+- [曝后会友期团综](http://www.daogukj.com/iuhthsij/)
+- [青稚 银河左岸](http://www.movie.hkepx.cn/xiju/2237917.htm)
+- [雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？](http://www.movie.hkepx.cn/movie/0845608.htm)
+- [北方人是怎样判断陌生地方的东南西北方位的？（不许掏手机，古代也没手机，不是人人都带着指南针在身上）？](http://www.daogukj.com/8581680)
+- [福建宁德中出80注双色球一等奖](http://www.movie.hkepx.cn/xiju/4507906.htm)
+- [张云龙去了虞书欣演唱会](http://www.movie.hkepx.cn/xiju/3471686.htm)
+- [央企高管泄露内幕给准女婿双双获刑](http://www.play.hengshemaoyi.cn/xiju/5571527.htm)
+- [你怎么看「杜姆带着毫无防护的老婆孩子观看实验，出了事故不怪自己反而怪美队」这种言论？](http://www.play.hengshemaoyi.cn/kongbu/8650783.htm)
+- [沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！](http://www.daogukj.com/3850284)
+- [全球首款卷轴屏手机要来了](http://www.movie.hkepx.cn/xiju/1958046.htm)
+- [《复联5》剧透点评！漫威的绝望！哈哈！](http://www.movie.hkepx.cn/movie/3150925.htm)
+- [西南交大呼吁保护涉事人员隐私](http://www.daogukj.com/twsaunno/)
+- [程序员1年迟到2852分钟被辞退，迟到时长折算为旷工有何依据？零散的加班时间能否累计计算加班费？](http://www.play.hengshemaoyi.cn/xiju/2788260.htm)
+- [深圳海边泥巴可能上生物教科书](http://www.movie.hkepx.cn/movie/8401072.htm)
+- [日本通过新版“安保三文件”](http://www.daogukj.com/5256425)
+- [沃野“耕”新好“丰”景](http://www.play.hengshemaoyi.cn/kongbu/6811189.htm)
+- [冯骥称以后 AI 使用技巧都会过时，只要「会许愿」就行，这个观点有道理吗？](http://www.movie.hkepx.cn/movie/7189595.htm)
+- [如何看待腾势Z纽北取得6分50秒964成绩，跻身最速量产电动车？](http://www.movie.hkepx.cn/xiju/1481443.htm)
+- [云南一男子称医院抱错致两个家庭交叉错养孩子3年，目前已换回，哪些环节可能导致抱错？医院要承担哪些责任？](http://www.movie.hkepx.cn/movie/5934231.htm)
+- [西南交大通报女生向店员泼咖啡](http://www.daogukj.com/suhrxest/)
+- [taffy什么都不会！但是taffy可以学！](http://www.play.hengshemaoyi.cn/xiju/8374811.htm)
+- [《鸣潮》共鸣者战斗演示 | 安娜](http://www.movie.hkepx.cn/movie/5917708.htm)
+- [苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随](http://www.movie.hkepx.cn/movie/2673504.htm)
+- [谁在“围剿”大衣哥朱之文](http://www.movie.hkepx.cn/xiju/9719392.htm)
+- [两三百块的充电宝 暴击打工人的钱包](http://www.play.hengshemaoyi.cn/xiju/5111103.htm)
+- [2026年底大赛抽象总合集](http://www.movie.hkepx.cn/xiju/7322023.htm)
+- [《长官我不想干了》](http://www.daogukj.com/lqwdxuku/)
+- [高市早苗干了件“羞耻可悲”的事](http://www.movie.hkepx.cn/xiju/8204204.htm)
+- [林肯把豪华车卖进15万元级仍没销量](http://www.play.hengshemaoyi.cn/kongbu/5762471.htm)
+- [【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】](http://www.play.hengshemaoyi.cn/xiju/3015624.htm)
+- [山西晋中被曝付费可进入未开放国保古建触碰壁画，会对文物造成哪些损害？组织者和参与者需承担哪些责任？](http://www.movie.hkepx.cn/movie/9539562.htm)
+- [徐州整条街打雪仗 网友：兵家必争之地](http://www.daogukj.com/1841885)
+- [中央农村工作会议要求大力发展现代农业](http://www.play.hengshemaoyi.cn/kongbu/3844400.htm)
+- [莎拉遭罢免后首次公开现身](http://www.daogukj.com/2839192)
 
 </details>
 
 ## 原始来源
 
-- [两轮强雨雪为何“盯”上同一片区域](https://www.baidu.com/s?wd=%E4%B8%A4%E8%BD%AE%E5%BC%BA%E9%9B%A8%E9%9B%AA%E4%B8%BA%E4%BD%95%E2%80%9C%E7%9B%AF%E2%80%9D%E4%B8%8A%E5%90%8C%E4%B8%80%E7%89%87%E5%8C%BA%E5%9F%9F&sa=fyb_news&rsv_dl=fyb_news)
+- [欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？](https://www.zhihu.com/question/2116973431816189895)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: aedeae828510c94178e5 -->
+<!-- content-fingerprint: e84e630ab73f9646969a -->
