@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 霍启刚接棒霍震霆任香港奥委会会长，将如何推动香港体育发展？
+# 租客做饭遇燃气爆炸离世 法院判了
 
-> 来源：知乎热榜 · 排名：第 19 位 · 热度：162 万热度 · 分类：问答 · 更新：2026-12-20T16:31:03+08:00
+> 来源：百度热搜 · 排名：第 18 位 · 热度：6088503 · 更新：2026-12-20T22:47:17+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“霍启刚接棒霍震霆任香港奥委会会长，将如何推动香港体育发展？”位列第 19 位，公开热度指标为 162 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“租客做饭遇燃气爆炸离世 法院判了”位列第 18 位，公开热度指标为 6088503。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：据第一现场报道，12月17日，中国香港体育协会暨奥林匹克委员会举行周年大会，完成换届，霍启刚接任会长，霍震霆结束28年会长任期卸任。今年恰逢港协暨奥委会成立75周年。 港协暨奥委会是获国际奥委会承认的中国香港地区奥林匹克委员会，统筹香港体育总会发展，负责组织中国香港代表团参与奥运、亚运等综合性国际赛事。 霍启刚在就职致辞中表示，港协暨奥委会未来首要责任就是做好团结工作，践行“更团结”的体育精神。他坦言，香港体育界长期面临场地、资源、人才等不少挑战，协会将认真聆听各个体育总会诉求，做好后盾伙伴，协助业界提升能力，携手推动香港体育发展。 他同时感谢特区政府长
+来源公开摘要显示：租客任某在江苏丹阳出租房做饭遇燃气爆炸身亡，家属索赔186万元。近日，法院判死者担全责。7月4日，任某将稀饭端出厨房冷却，返回1至2分钟后发生爆炸，抢救十日后身亡。法院认定其用火离开厨房未尽安全义务，且燃气瓶合格，房东及燃气公司无需赔偿。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [真的，白银之城，我和解了](gui-fu-shen-gong.md)
-- [“10万元善款 患者仅能留下1.5万”](jin-shang-tian-hua.md)
-- [魅族前高管称烧Token能写出鸿蒙系统](hua-long-dian-jing.md)
-- [张智霖与19岁儿子同框表演](miao-bi-sheng-hua.md)
+- [李楠 鸿蒙](gui-fu-shen-gong.md)
+- [台舆论称特朗普提中国台湾并非口误](jin-shang-tian-hua.md)
+- [萝卜有哪些家常烹饪做法？](hua-long-dian-jing.md)
+- [【全网首发!】一个猜想 颠覆你对复联五的认知！](miao-bi-sheng-hua.md)
 
 ## 站内推荐
 
-- [立春除夕春节连一块 专家：不罕见](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
-- [张凌赫田曦薇跟宋威龙赵今麦打招呼](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
-- [专家说立春除夕春节连一起不罕见](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
-- [腾讯视频星光大赏节目单出炉](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
-- [为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
+- [濒死病猪事件60人被采取刑事强制措施](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
+- [梅拉尼娅发G20合影高市早苗只露头发](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
+- [年终奖到账前 银行先忙起来了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
+- [孙俪自嘲将来是全家最矮的人](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
+- [喜鹊在颐和园昆明湖冰面行走一直打滑](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [唐艺昕被礼服勒到缺氧](http://www.movie.hkepx.cn/movie/3926125.htm)
-- [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](http://www.daogukj.com/jbrqqhbh/)
-- [A股行情展望：向上突破概率偏大](http://www.daogukj.com/6283106)
-- [在宿舍举办了一场校运会！](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
-- [地方政府隐性债务于2028年底前清零](http://www.daogukj.com/tfcvjhpk/)
-- [女子坐绿皮车劝阻吸烟被列车长驳回](http://www.daogukj.com/4841868)
-- [广州有地砖冷到裂开](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
-- [一组数据读懂经济脉动新活力](http://www.daogukj.com/jehuxdgs/)
-- [中通快递暂停涉事网点国际业务](http://www.movie.hkepx.cn/xiju/1384580.htm)
-- [美国向中国销售次一级芯片有何意图](http://www.daogukj.com/qyeqjnqv/)
-- [一刀划开猪肉 竟然掏出一只大金镯](http://www.movie.hkepx.cn/movie/7212048.htm)
-- [马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】](http://www.movie.hkepx.cn/xiju/5780029.htm)
-- [如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？](http://www.daogukj.com/efezhgld/)
-- [《复联5》 信息过载](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
-- [以再爆发示威 内塔尼亚胡发表讲话](http://www.movie.hkepx.cn/xiju/5360773.htm)
-- [在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】](http://www.movie.hkepx.cn/movie/9566975.htm)
-- [念不雅ID是在消耗职业身份公信力](http://www.daogukj.com/8649041)
-- [鞠婧祎 美神降临](http://www.daogukj.com/zvuykujr/)
-- [单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？](http://www.daogukj.com/smataala/)
-- [怎么才能破解bug史上最高的山？什么叫去哪其实都是世界顶端！](http://www.daogukj.com/mzqlfhhq/)
-- [全网最爱发钱老板回应避税质疑](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
-- [真的，白银之城，我和解了](http://www.movie.hkepx.cn/movie/8042143.htm)
-- [约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
-- [横店暴雪必出爆剧](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
-- [36岁文科状元称空气有毒食物有害](http://www.daogukj.com/0313251)
-- [江淮汽车发公告称召回尊界对公司当期经营业绩不产生重大影响，客观来看，此事可能会对江淮产生多大的影响？](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
-- [张雪建议董路跟孙继海带队踢一场，称谁赢给谁赞助 1000 万，你们觉得孙继海敢应战吗？](http://www.daogukj.com/btolggbq/)
-- [“10万元善款 患者仅能留下1.5万”](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
-- [2026年全球总决赛LPL纪录片《风起今朝》](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
-- [曝许飞被加拿大开发商告了](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
-- [【独家】牧神记 第114集 父与子](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
-- [如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
-- [官方辟谣“长葛市要划给郑州”](http://www.movie.hkepx.cn/xiju/9886322.htm)
-- [李斌称旅行车最有希望挑战BBA](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
-- [挣2.7亿发1.8亿老板：我来了就发钱](http://www.movie.hkepx.cn/movie/2301491.htm)
-- [星光大赏节目单](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
-- [如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？](http://www.daogukj.com/fownzino/)
-- [考研数学](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
-- [为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？](http://www.daogukj.com/7447842)
-- [立春除夕春节连一块 专家：不罕见](http://www.daogukj.com/kzpjmnze/)
-- [保持安静，直到好运来](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
-- [当年看熊出没只顾着笑，根本没看懂熊大的布局](http://www.daogukj.com/5391271)
-- [小时候我就这样打架](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
-- [Ming加入WBG](http://www.daogukj.com/4166842)
-- [上海市出租汽车新规今起正式实施](http://www.movie.hkepx.cn/xiju/6638941.htm)
-- [史密斯先生在备考](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
-- [刘德华演唱会女儿现身捧场](http://www.daogukj.com/jguwcjlw/)
-- [全球农产品出口商青睐中国大市场](http://www.movie.hkepx.cn/xiju/6322184.htm)
-- [领导要求43秒无删减剪成30秒](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
-- [蔚来车主家宴露露过期一年多](http://www.daogukj.com/5202971)
+- [即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？](http://www.movie.hkepx.cn/movie/3926125.htm)
+- [林允摔倒台下艺人的反应](http://www.daogukj.com/jbrqqhbh/)
+- [“短剧女王”徐艺真获奖](http://www.daogukj.com/6283106)
+- [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
+- [日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？](http://www.daogukj.com/tfcvjhpk/)
+- [【独家】牧神记 第114集 父与子](http://www.daogukj.com/4841868)
+- [林允摔了](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
+- [我国能源家底更加殷实](http://www.daogukj.com/jehuxdgs/)
+- [歼-20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？](http://www.movie.hkepx.cn/xiju/1384580.htm)
+- [“宁王”电池之外又造了个千亿帝国](http://www.daogukj.com/qyeqjnqv/)
+- [高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题？](http://www.movie.hkepx.cn/movie/7212048.htm)
+- [徐志胜红毯预算提高了](http://www.movie.hkepx.cn/xiju/5780029.htm)
+- [黑龙江提级调查宰销濒死病猪问题](http://www.daogukj.com/efezhgld/)
+- [如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
+- [低密度脂蛋白高于多少有危险](http://www.movie.hkepx.cn/xiju/5360773.htm)
+- [官方辟谣“长葛市要划给郑州”](http://www.movie.hkepx.cn/movie/9566975.htm)
+- [《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」](http://www.daogukj.com/8649041)
+- [发展AI不是为了让你们做这些神经游戏的啊喂](http://www.daogukj.com/zvuykujr/)
+- [网友自制羊年春晚宣传片火了](http://www.daogukj.com/smataala/)
+- [年轻人发朋友圈幸福者退让](http://www.daogukj.com/mzqlfhhq/)
+- [PEL处罚争议](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
+- [李楠 鸿蒙](http://www.movie.hkepx.cn/movie/8042143.htm)
+- [我们拍到了蓝鲸！](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
+- [C罗身体年龄28.9岁](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
+- [单曲循环 | 《call your name》雪化了怎么办？说明东方的太阳升起了。](http://www.daogukj.com/0313251)
+- [王楚然现场教沈腾黄景瑜说山东话](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
+- [今年汽车召回记录一百多个](http://www.daogukj.com/btolggbq/)
+- [台舆论称特朗普提中国台湾并非口误](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
+- [专家说立春除夕春节连一起不罕见](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
+- [妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
+- [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
+- [斯诺克决赛：周跃龙vs吴宜泽](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
+- [浴帽式保鲜膜增塑剂超标不能用？不实](http://www.movie.hkepx.cn/xiju/9886322.htm)
+- [沈腾孙红雷退场偷感好重](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
+- [养老金明年将适当提高](http://www.movie.hkepx.cn/movie/2301491.htm)
+- [我在一个县城环球旅行！被狂加微信](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
+- [关晓彤星光大赏坐第二排](http://www.daogukj.com/fownzino/)
+- [你觉得青稚和白小纯应该和好吗？](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
+- [喜鹊在颐和园昆明湖冰面行走一直打滑](http://www.daogukj.com/7447842)
+- [濒死病猪事件60人被采取刑事强制措施](http://www.daogukj.com/kzpjmnze/)
+- [沈腾大喊小宋还伸腿假意绊宋亚轩](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
+- [秦海璐斩获年度影响力剧集演员](http://www.daogukj.com/5391271)
+- [美联储2027年或再加息两次谁将受冲击](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
+- [小时候我就这样打架](http://www.daogukj.com/4166842)
+- [《天下第一刀》【年度动画巡礼】](http://www.movie.hkepx.cn/xiju/6638941.htm)
+- [外国网友看游客爬黄山直呼腿软](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
+- [张雪悬赏1000万让孙继海、董路踢一场](http://www.daogukj.com/jguwcjlw/)
+- [如何理解“两个更好统筹”](http://www.movie.hkepx.cn/xiju/6322184.htm)
+- [AG领域被禁赛](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
+- [GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！](http://www.daogukj.com/5202971)
 
 </details>
 
 ## 原始来源
 
-- [霍启刚接棒霍震霆任香港奥委会会长，将如何推动香港体育发展？](https://www.zhihu.com/question/2117005208928646718)
+- [租客做饭遇燃气爆炸离世 法院判了](https://www.baidu.com/s?wd=%E7%A7%9F%E5%AE%A2%E5%81%9A%E9%A5%AD%E9%81%87%E7%87%83%E6%B0%94%E7%88%86%E7%82%B8%E7%A6%BB%E4%B8%96+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 84235dfa33a2e4865a4d -->
+<!-- content-fingerprint: 6de108f1d1255b6caea4 -->
