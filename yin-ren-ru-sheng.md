@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 免费的HPV疫苗靠谱吗 专家回应
+# 史泰龙称成名后母亲希望他立即死去
 
-> 来源：百度热搜 · 排名：第 20 位 · 热度：5905125 · 更新：2026-12-20T07:35:58+08:00
+> 来源：百度热搜 · 排名：第 20 位 · 热度：5898104 · 更新：2026-12-20T10:19:50+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“免费的HPV疫苗靠谱吗 专家回应”位列第 20 位，公开热度指标为 5905125。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“史泰龙称成名后母亲希望他立即死去”位列第 20 位，公开热度指标为 5898104。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：此前，2025年11月国家将HPV疫苗纳入免疫规划，为适龄女孩免费接种二价疫苗。疾控及医学专家表示，免费二价疫苗精准针对最凶险高危型别且安全有效，早接种比选高价更重要，接种后仍需定期筛查。
+来源公开摘要显示：日前，好莱坞影星史泰龙受访自曝生于纽约，从小受母亲漠视。此前，1976年他凭借《洛奇》成名后，母亲在人前假装与他亲密，甚至希望他赶紧死掉，以便在公众面前扮演“悲痛欲绝的母亲”。2020年，其母以98岁高龄辞世，史泰龙未参加葬礼。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [领域谢礼物](jing-di-zhi-wa.md)
-- [3元一条差评搞垮60万小店](hai-kuo-tian-kong.md)
-- [网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？](gao-zhan-yuan-zhu.md)
-- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](xiong-you-cheng-zhu.md)
+- [纯稚](jing-di-zhi-wa.md)
+- [李斌穿妻子旗下服饰出席活动](hai-kuo-tian-kong.md)
+- [为什么学校只教going to，而口语中从来都是gonna？](gao-zhan-yuan-zhu.md)
+- [《今天有神仙来视察》](xiong-you-cheng-zhu.md)
 
 ## 站内推荐
 
-- [在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
-- [《今天有神仙来视察》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
-- [茶卡盐湖边捡的盐能炒菜？不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
-- [考研英语](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
-- [不咳嗽也可能查出肺癌](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
+- [小时候我就这样打架](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
+- [怎么才能破解bug史上最高的山？什么叫去哪其实都是世界顶端！](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
+- [“长葛市要划给郑州”系谣言](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
+- [重温解放军进驻澳门珍贵瞬间](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
+- [日本再开历史倒车](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [又一位《中国好声音》歌手去世年仅40岁](http://www.daogukj.com/vrzctubb/)
-- [承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】](http://www.daogukj.com/6886560)
-- [小时候我就这样打架](http://www.movie.hkepx.cn/movie/9717106.htm)
-- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](http://www.play.hengshemaoyi.cn/xiju/5241849.htm)
-- [mj宇宙灭建国在主宇宙开启了新冒险](http://www.daogukj.com/0392707)
-- [如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？](http://www.play.hengshemaoyi.cn/kongbu/2803464.htm)
-- [特朗普称中国台湾让台当局气急败坏](http://www.movie.hkepx.cn/xiju/1334432.htm)
-- [白小纯输了粉丝群发言](http://www.play.hengshemaoyi.cn/kongbu/2200403.htm)
-- [脑瘫女孩被帅小伙倒追已结婚怀孕](http://www.play.hengshemaoyi.cn/kongbu/7911895.htm)
-- [3元一条差评搞垮60万小店](http://www.movie.hkepx.cn/movie/9434304.htm)
-- [为什么哈尔滨宰销病猪格外引发舆论的长期关注？这和往期其它的食安问题有什么不同？](http://www.daogukj.com/9720422)
-- [特朗普一天两次盛赞中美关系](http://www.daogukj.com/5290019)
-- [男子将烟气吹进瓶中11天瓶内挂满油垢](http://www.movie.hkepx.cn/movie/2595562.htm)
-- [澳门回归27周年](http://www.movie.hkepx.cn/movie/1663396.htm)
-- [“004型航母”会成为全球史上最大战舰吗？](http://www.daogukj.com/xmeoocun/)
-- [Science 把 2026 年度科学突破授予「AI 改变数学」，对于这个结果你会意外吗？](http://www.daogukj.com/srvnzwkb/)
-- [互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林](http://www.daogukj.com/9309214)
-- [男子花10余万闪婚 两晚后新娘跑了](http://www.play.hengshemaoyi.cn/kongbu/8088630.htm)
-- [金饰克价年内已暴跌超600元](http://www.play.hengshemaoyi.cn/xiju/2775140.htm)
-- [用胳膊测试椰子蟹夹力，手差点被夹断 #趣味实验](http://www.play.hengshemaoyi.cn/kongbu/3428499.htm)
-- [怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？](http://www.daogukj.com/3278515)
-- [俄方回应英首相拒邀普京参加明年G20](http://www.movie.hkepx.cn/xiju/0756083.htm)
-- [如何看待特朗普称「芯片产自中国，准确地说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？](http://www.daogukj.com/yszfskeo/)
-- [朝鲜俄罗斯韩国同一天谴责日本](http://www.daogukj.com/exnmuhvg/)
-- [一口气跳完2026年热门舞蹈！](http://www.play.hengshemaoyi.cn/kongbu/0838017.htm)
-- [注意！手机出现这行字马上拔卡](http://www.movie.hkepx.cn/xiju/4430016.htm)
-- [天气转折要出现了](http://www.play.hengshemaoyi.cn/xiju/8509628.htm)
-- [博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？](http://www.daogukj.com/4084559)
-- [纯稚混合双打吒宝](http://www.play.hengshemaoyi.cn/kongbu/7290776.htm)
-- [网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？](http://www.movie.hkepx.cn/xiju/8703656.htm)
+- [“烂智驾不配收费 好智驾不该免费”](http://www.daogukj.com/vrzctubb/)
+- [互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林](http://www.daogukj.com/6886560)
+- [《天下第一刀》【年度动画巡礼】](http://www.movie.hkepx.cn/movie/9717106.htm)
+- [《今天有神仙来视察》](http://www.play.hengshemaoyi.cn/xiju/5241849.htm)
+- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](http://www.daogukj.com/0392707)
+- [江淮汽车发公告称召回尊界对公司当期经营业绩不产生重大影响，客观来看，此事可能会对江淮产生多大的影响？](http://www.play.hengshemaoyi.cn/kongbu/2803464.htm)
+- [日本上空出现大量乌鸦宛如末日景象](http://www.movie.hkepx.cn/xiju/1334432.htm)
+- [刘德华14岁女儿正面照](http://www.play.hengshemaoyi.cn/kongbu/2200403.htm)
+- [好声音学员伍佳丽离世](http://www.play.hengshemaoyi.cn/kongbu/7911895.htm)
+- [李斌穿妻子旗下服饰出席活动](http://www.movie.hkepx.cn/movie/9434304.htm)
+- [《平泽唯vs伏黑甚尔》 根本没有这样的轻音少女！](http://www.daogukj.com/9720422)
+- [广东室友第一次见到大雪不愿进屋](http://www.daogukj.com/5290019)
+- [清华博士用AI攻破数学难题为何被封号](http://www.movie.hkepx.cn/movie/2595562.htm)
+- [10多只老虎组团上冰玩把冰踩塌了](http://www.movie.hkepx.cn/movie/1663396.htm)
+- [中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？](http://www.daogukj.com/xmeoocun/)
+- [《东方体育日报》称国足非赛时集训只会起反向作用，该观点是否合理？](http://www.daogukj.com/srvnzwkb/)
+- [在这个世界上，满10岁时，你会被锁在门外【AI全民制作人】](http://www.daogukj.com/9309214)
+- [刘德华14岁女儿现身演唱会](http://www.play.hengshemaoyi.cn/kongbu/8088630.htm)
+- [白小纯输了粉丝群发言](http://www.play.hengshemaoyi.cn/xiju/2775140.htm)
+- [mj宇宙灭建国在主宇宙开启了新冒险](http://www.play.hengshemaoyi.cn/kongbu/3428499.htm)
+- [单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？](http://www.daogukj.com/3278515)
+- [多数985高校已出现本研倒挂现象](http://www.movie.hkepx.cn/xiju/0756083.htm)
+- [如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？](http://www.daogukj.com/yszfskeo/)
+- [二手车市场彻底崩盘了吗](http://www.daogukj.com/exnmuhvg/)
+- [-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...](http://www.play.hengshemaoyi.cn/kongbu/0838017.htm)
+- [取这种微信名称将被封号](http://www.movie.hkepx.cn/xiju/4430016.htm)
+- [巡查组检查被告知领导不在 当地通报](http://www.play.hengshemaoyi.cn/xiju/8509628.htm)
+- [自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？](http://www.daogukj.com/4084559)
+- [唐艺昕瘦成这样了礼服还勒](http://www.play.hengshemaoyi.cn/kongbu/7290776.htm)
+- [为什么学校只教going to，而口语中从来都是gonna？](http://www.movie.hkepx.cn/xiju/8703656.htm)
 - [【独家】《凡人修仙传之慕兰之战》第29集【总第205集】](http://www.daogukj.com/xgwhpfta/)
-- [持械入宋编剧：失败是我前半生底色](http://www.play.hengshemaoyi.cn/kongbu/5234043.htm)
-- [领域谢礼物](http://www.play.hengshemaoyi.cn/xiju/0981929.htm)
-- [中国好声音女歌手伍佳丽病逝 年仅40岁](http://www.daogukj.com/8836439)
+- [梁朝伟刘嘉玲都去看刘德华演唱会](http://www.play.hengshemaoyi.cn/kongbu/5234043.htm)
+- [纯稚](http://www.play.hengshemaoyi.cn/xiju/0981929.htm)
+- [台舆论称特朗普提中国台湾并非口误](http://www.daogukj.com/8836439)
 - [钟丽缇冻得全程捂着肚子](http://www.daogukj.com/syjkuwqb/)
-- [考研英语](http://www.play.hengshemaoyi.cn/kongbu/5357592.htm)
+- [重温解放军进驻澳门珍贵瞬间](http://www.play.hengshemaoyi.cn/kongbu/5357592.htm)
 - [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](http://www.daogukj.com/5545136)
-- [蔚来et5t](http://www.daogukj.com/myafughb/)
-- [英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？](http://www.daogukj.com/drenvtnu/)
-- [睡大觉正在成为一种新型成功学](http://www.movie.hkepx.cn/movie/8190790.htm)
-- [电诈新据点！反复政变的非洲岛国【东非08丨马达加斯加】](http://www.daogukj.com/uthpzicf/)
-- [服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？](http://www.play.hengshemaoyi.cn/kongbu/9527939.htm)
-- [日本防卫省盯上了硫磺岛](http://www.daogukj.com/2678664)
-- [男子醉酒落水 仰面漂在河上打起呼噜](http://www.daogukj.com/qevzlmky/)
-- [罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？](http://www.play.hengshemaoyi.cn/kongbu/2252968.htm)
+- [微信马赛克无法被AI还原](http://www.daogukj.com/myafughb/)
+- [结局！假如每过一天，你家附近就会出现一只怪物，第二十天](http://www.daogukj.com/drenvtnu/)
+- [吴宜泽晋级苏格兰赛决赛](http://www.movie.hkepx.cn/movie/8190790.htm)
+- [中央巡查组反馈情况 山西省省长表态](http://www.daogukj.com/uthpzicf/)
+- [和最好的朋友慢慢走散之后，你有没有想过主动联系他一次？](http://www.play.hengshemaoyi.cn/kongbu/9527939.htm)
+- [朋友圈只敢晒“二级快乐”](http://www.daogukj.com/2678664)
+- [父亲私下写保证书阻止女儿离婚](http://www.daogukj.com/qevzlmky/)
+- [2026年全球总决赛LPL纪录片《风起今朝》](http://www.play.hengshemaoyi.cn/kongbu/2252968.htm)
 - [为世界经济开辟更广阔的发展空间](http://www.movie.hkepx.cn/movie/6923701.htm)
-- [这些习惯可能伤肾](http://www.daogukj.com/2329215)
-- [金鹅荣誉没有尚公主](http://www.movie.hkepx.cn/movie/1652771.htm)
-- [社保最低缴费年限已满就不用缴费了吗](http://www.play.hengshemaoyi.cn/xiju/2768861.htm)
-- [兰香如故一晚拿了8个奖](http://www.daogukj.com/8449888)
+- [张亚中：台海唯一现状就是一个中国](http://www.daogukj.com/2329215)
+- [费曼看复联五气得睡不着](http://www.movie.hkepx.cn/movie/1652771.htm)
+- [河南爱发钱老板称退休后把企业分员工](http://www.play.hengshemaoyi.cn/xiju/2768861.htm)
+- [中央考核巡查组暗访江苏](http://www.daogukj.com/8449888)
 
 </details>
 
 ## 原始来源
 
-- [免费的HPV疫苗靠谱吗 专家回应](https://www.baidu.com/s?wd=%E5%85%8D%E8%B4%B9%E7%9A%84HPV%E7%96%AB%E8%8B%97%E9%9D%A0%E8%B0%B1%E5%90%97+%E4%B8%93%E5%AE%B6%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news)
+- [史泰龙称成名后母亲希望他立即死去](https://www.baidu.com/s?wd=%E5%8F%B2%E6%B3%B0%E9%BE%99%E7%A7%B0%E6%88%90%E5%90%8D%E5%90%8E%E6%AF%8D%E4%BA%B2%E5%B8%8C%E6%9C%9B%E4%BB%96%E7%AB%8B%E5%8D%B3%E6%AD%BB%E5%8E%BB&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 5914bcc84a1be0cf2903 -->
+<!-- content-fingerprint: 65954ae1a63c708fb4a6 -->
