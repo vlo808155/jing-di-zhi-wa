@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 刘德华演唱会唱嗨了忘记走位
+# 陕北「孙小果案」主犯郭二娃被执行死刑，这起历经数十年的案件有哪些值得关注的细节？如何避免类似事件重演？
 
-> 来源：百度热搜 · 排名：第 20 位 · 热度：5906057 · 更新：2026-12-24T10:07:48+08:00
+> 来源：知乎热榜 · 排名：第 21 位 · 热度：269 万热度 · 分类：问答 · 更新：2026-12-24T16:45:08+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“刘德华演唱会唱嗨了忘记走位”位列第 20 位，公开热度指标为 5906057。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“陕北「孙小果案」主犯郭二娃被执行死刑，这起历经数十年的案件有哪些值得关注的细节？如何避免类似事件重演？”位列第 21 位，公开热度指标为 269 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，刘德华演唱会唱嗨了忘记走位，被赖文慧一把拽走，一边被拽着还不忘拍手。
+来源公开摘要显示：12月23日，津云记者从知情人士处获悉，此前备受关注的“陕北版孙小果案”主犯郭二娃，于今日执行死刑。 据此前多家媒体报道，郭二娃（又名郭华建）1975年出生，1994年持刀抢劫后逃跑，7年后被抓，却从看守所离奇脱逃，后涉嫌杀害举报人景某成再次被抓。景某成爱人姬女士走上了漫漫维权路。 2004年2月，郭二娃再次被捕归案，2005年4月被延安中院以抢劫罪、脱逃罪判处有期徒刑16年，2007年因另犯纸面服刑”。相关资料显示，郭二娃先后向14名国家工作人员行贿20余次，看守所民警、监狱医疗站站长、司法所所长、检察院相关公职人员，皆牵涉其中。 在姬女士的不断举报之
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [赵丽颖破格申报](jing-di-zhi-wa.md)
-- [华谊兄弟要拍“持械入唐”](hai-kuo-tian-kong.md)
-- [月薪6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说“虚荣不会过日子”，我错了吗？](gao-zhan-yuan-zhu.md)
-- [就你小子叫胖虎啊？【AI MV大赛】](xiong-you-cheng-zhu.md)
+- [月薪6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说“虚荣不会过日子”，我错了吗？](jing-di-zhi-wa.md)
+- [病名为爱](hai-kuo-tian-kong.md)
+- [日本黄瓜比金枪鱼贵](gao-zhan-yuan-zhu.md)
+- [李乃文玩的游戏明星含量有点高](xiong-you-cheng-zhu.md)
 
 ## 站内推荐
 
-- [电影里的菜都是真的吗？国宴大厨点评美食电影](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
-- [微光原创寓言·古埃及系列｜替法老疼的人](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
-- [【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
-- [《反向入侵》第一集](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
-- [山西爆炸企业生产化学原料和化学制品](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
+- [《猫咪代码开源》](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
+- [赵丽颖工作室：名字重叠是美好的误会](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
+- [江苏一车辆高架飙车189km/h系谣言](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
+- [上海交通委回应打车变慢](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
+- [如何评价全球主要电影市场复苏，唯有内地电影市场下滑超30%？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [居民类养老金中位数125元](http://www.daogukj.com/vrzctubb/)
-- [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](http://www.daogukj.com/6886560)
-- [《最后的无上至尊》01](http://www.movie.hkepx.cn/movie/9717106.htm)
-- [就你小子叫胖虎啊？【AI MV大赛】](http://www.play.hengshemaoyi.cn/xiju/5241849.htm)
-- [成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？](http://www.daogukj.com/0392707)
-- [“共智求真”较真工作坊在京举行](http://www.play.hengshemaoyi.cn/kongbu/2803464.htm)
-- [男友月给2万5女方放弃事业怕后悔](http://www.movie.hkepx.cn/xiju/1334432.htm)
-- [新绛爆炸化工厂曾多次查出安全隐患](http://www.play.hengshemaoyi.cn/kongbu/2200403.htm)
-- [江苏一车辆高架飙车189km/h系谣言](http://www.play.hengshemaoyi.cn/kongbu/7911895.htm)
-- [华谊兄弟要拍“持械入唐”](http://www.movie.hkepx.cn/movie/9434304.htm)
-- [刘国梁16岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？](http://www.daogukj.com/9720422)
-- [航拍爆炸化工厂现场画面](http://www.daogukj.com/5290019)
-- [上海：打车改革阵痛期请大家谅解](http://www.movie.hkepx.cn/movie/2595562.htm)
-- [“结婚22年两儿子非亲生”最新进展](http://www.movie.hkepx.cn/movie/1663396.htm)
-- [为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？](http://www.daogukj.com/xmeoocun/)
-- [76年前的今天长津湖战役胜利了](http://www.daogukj.com/srvnzwkb/)
-- [现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~](http://www.daogukj.com/9309214)
-- [「特别的一天」纪念录像2026](http://www.play.hengshemaoyi.cn/kongbu/8088630.htm)
-- [曾宥臻半夜发文](http://www.play.hengshemaoyi.cn/xiju/2775140.htm)
-- [《 赛 博 朋 嘎 2077 》终极典藏版](http://www.play.hengshemaoyi.cn/kongbu/3428499.htm)
-- [为什么古人名字可以叫夫差、勾践、庆忌、要离，和现在名字完全不一样？](http://www.daogukj.com/3278515)
-- [参加2027春晚彩排的明星](http://www.movie.hkepx.cn/xiju/0756083.htm)
-- [山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？](http://www.daogukj.com/yszfskeo/)
-- [盒马 活鱼眼打标签](http://www.daogukj.com/exnmuhvg/)
-- [罗德岛CEO驾到](http://www.play.hengshemaoyi.cn/kongbu/0838017.htm)
-- [持刀侵闯中国驻日使馆凶犯获刑18个月](http://www.movie.hkepx.cn/xiju/4430016.htm)
-- [化工厂爆炸1公里外民房玻璃被震碎](http://www.play.hengshemaoyi.cn/xiju/8509628.htm)
-- [谢霆锋惊喜现身刘德华演唱会](http://www.daogukj.com/4084559)
-- [9岁男孩得知邻居爷爷去世：惊讶后哭了](http://www.play.hengshemaoyi.cn/kongbu/7290776.htm)
-- [月薪6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说“虚荣不会过日子”，我错了吗？](http://www.movie.hkepx.cn/xiju/8703656.htm)
-- [复联五观后感](http://www.daogukj.com/xgwhpfta/)
-- [上海回应网约车运力](http://www.play.hengshemaoyi.cn/kongbu/5234043.htm)
-- [赵丽颖破格申报](http://www.play.hengshemaoyi.cn/xiju/0981929.htm)
-- [雷军：中国手机市场竞争太离谱](http://www.daogukj.com/8836439)
-- [山西运城一化工厂爆炸 已致2人死亡](http://www.daogukj.com/syjkuwqb/)
-- [《反向入侵》第一集](http://www.play.hengshemaoyi.cn/kongbu/5357592.htm)
-- [上海将巡游出租车、网约车、聚合平台纳入同一套监管体系，将对打车市场产生哪些影响？](http://www.daogukj.com/5545136)
-- [雷军称苹果三星华为都是科技巨头](http://www.daogukj.com/myafughb/)
-- [武汉多所学校用AI改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？](http://www.daogukj.com/drenvtnu/)
-- [新绛爆炸当班15人已救出9人](http://www.movie.hkepx.cn/movie/8190790.htm)
-- [《权御天下》经典开唱，洛天依联动实机来袭！](http://www.daogukj.com/uthpzicf/)
-- [中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？](http://www.play.hengshemaoyi.cn/kongbu/9527939.htm)
-- [山西化工厂爆炸致5人失联1人轻伤](http://www.daogukj.com/2678664)
-- [哭哭马已被羊羊羊包围](http://www.daogukj.com/qevzlmky/)
-- [河南景区、加油站等纷纷尝试「胖东来化」，这股风潮为何集中出现在河南？是行业竞争倒逼出的经营转型吗？](http://www.play.hengshemaoyi.cn/kongbu/2252968.htm)
-- [高能同步辐射光源通过国家验收](http://www.movie.hkepx.cn/movie/6923701.htm)
-- [C罗生涯第38冠](http://www.daogukj.com/2329215)
-- [今天是长津湖战役胜利76周年纪念日](http://www.movie.hkepx.cn/movie/1652771.htm)
-- [华盛顿对华芯片态度为何“变脸”](http://www.play.hengshemaoyi.cn/xiju/2768861.htm)
-- [红果短剧严管AI短剧](http://www.daogukj.com/8449888)
+- [今晚油价下调](http://www.daogukj.com/vrzctubb/)
+- [当豌豆射手模仿寒冰?【动画】](http://www.daogukj.com/6886560)
+- [哈尔滨齐天大圣雪雕归来 细节超震撼](http://www.movie.hkepx.cn/movie/9717106.htm)
+- [李乃文玩的游戏明星含量有点高](http://www.play.hengshemaoyi.cn/xiju/5241849.htm)
+- [就你小子叫胖虎啊？【AI MV大赛】](http://www.daogukj.com/0392707)
+- [上海回应近期网约车运营情况，在线运力逐步回升，市民打车体验有何变化？特惠低价订单降约六成，还会回升吗？](http://www.play.hengshemaoyi.cn/kongbu/2803464.htm)
+- [追觅再获巨额贷款](http://www.movie.hkepx.cn/xiju/1334432.htm)
+- [别在厨房偷吃东西！但不吃你就会饿死！](http://www.play.hengshemaoyi.cn/kongbu/2200403.htm)
+- [山西爆炸化工厂曾求助警方培训](http://www.play.hengshemaoyi.cn/kongbu/7911895.htm)
+- [病名为爱](http://www.movie.hkepx.cn/movie/9434304.htm)
+- [【特效向】新宿·终鸡之战](http://www.daogukj.com/9720422)
+- [杭州一女子冬天不开地暖，靠邻居家的热量也能维持17度室温，住在中间楼层真的能「蹭」到邻居家的地暖吗？](http://www.daogukj.com/5290019)
+- [125名志愿军战斗姿势冻死在阵地](http://www.movie.hkepx.cn/movie/2595562.htm)
+- [Anthropic破坏性扫描书籍](http://www.movie.hkepx.cn/movie/1663396.htm)
+- [河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？](http://www.daogukj.com/xmeoocun/)
+- [【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】](http://www.daogukj.com/srvnzwkb/)
+- [年度最好笑！拦一群演员在台上折磨！声乐老师解析周深&群星《小美满+好运来》！](http://www.daogukj.com/9309214)
+- [婆婆用4000多元洗衣机烘干酸菜](http://www.play.hengshemaoyi.cn/kongbu/8088630.htm)
+- [美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？](http://www.play.hengshemaoyi.cn/xiju/2775140.htm)
+- [85花唯一二级演员](http://www.play.hengshemaoyi.cn/kongbu/3428499.htm)
+- [京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看？](http://www.daogukj.com/3278515)
+- [谭Sir回应账号接商单](http://www.movie.hkepx.cn/xiju/0756083.htm)
+- [上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？](http://www.daogukj.com/yszfskeo/)
+- [家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？](http://www.daogukj.com/exnmuhvg/)
+- [33白小纯家属感](http://www.play.hengshemaoyi.cn/kongbu/0838017.htm)
+- [厉娜被易立竞看穿了](http://www.movie.hkepx.cn/xiju/4430016.htm)
+- [钱永刚谈父亲钱学森：出生脑子就好使](http://www.play.hengshemaoyi.cn/xiju/8509628.htm)
+- [我好不容易打的连胜啊，竟然遇到外挂了](http://www.daogukj.com/4084559)
+- [中方对村田晃大仅获缓刑强烈不满](http://www.play.hengshemaoyi.cn/kongbu/7290776.htm)
+- [日本黄瓜比金枪鱼贵](http://www.movie.hkepx.cn/xiju/8703656.htm)
+- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.daogukj.com/xgwhpfta/)
+- [《命运扳机》法莉角色PV：Re Mi Fa](http://www.play.hengshemaoyi.cn/kongbu/5234043.htm)
+- [月薪6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说“虚荣不会过日子”，我错了吗？](http://www.play.hengshemaoyi.cn/xiju/0981929.htm)
+- [山西新绛已撤离2000余人](http://www.daogukj.com/8836439)
+- [大S豪宅亏400万卖出](http://www.daogukj.com/syjkuwqb/)
+- [上海交通委回应打车变慢](http://www.play.hengshemaoyi.cn/kongbu/5357592.htm)
+- [用了二十年苹果突然打开新世界了](http://www.daogukj.com/5545136)
+- [富人写逆袭belike:](http://www.daogukj.com/myafughb/)
+- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](http://www.daogukj.com/drenvtnu/)
+- [OpenAI CEO警示AI部分能力已超人类](http://www.movie.hkepx.cn/movie/8190790.htm)
+- [98年大学老师辞职手搓“白菜”小洋裙](http://www.daogukj.com/uthpzicf/)
+- [许飞工作室 尝试了尽力了接受了](http://www.play.hengshemaoyi.cn/kongbu/9527939.htm)
+- [外交部：对日方判决强烈不满](http://www.daogukj.com/2678664)
+- [如何在蝗灾中安全地吃蝗虫？](http://www.daogukj.com/qevzlmky/)
+- [消失这么久我去复活仓鼠店了](http://www.play.hengshemaoyi.cn/kongbu/2252968.htm)
+- [中国经济向新而行的“园区”答卷](http://www.movie.hkepx.cn/movie/6923701.htm)
+- [山西新绛化工厂爆炸波及过路车辆](http://www.daogukj.com/2329215)
+- [山西化工厂爆炸威力非常大](http://www.movie.hkepx.cn/movie/1652771.htm)
+- [小鹏副董事长套现约7930万港元](http://www.play.hengshemaoyi.cn/xiju/2768861.htm)
+- [两市成交创年内新低](http://www.daogukj.com/8449888)
 
 </details>
 
 ## 原始来源
 
-- [刘德华演唱会唱嗨了忘记走位](https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%94%B1%E5%97%A8%E4%BA%86%E5%BF%98%E8%AE%B0%E8%B5%B0%E4%BD%8D&sa=fyb_news&rsv_dl=fyb_news)
+- [陕北「孙小果案」主犯郭二娃被执行死刑，这起历经数十年的案件有哪些值得关注的细节？如何避免类似事件重演？](https://www.zhihu.com/question/2119128078853186055)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 0f751daa98eb31ca640c -->
+<!-- content-fingerprint: a2473dcd981a99946336 -->
