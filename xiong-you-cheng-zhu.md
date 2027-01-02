@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 中国大使点明美企图重演洗衣粉事件
+# 肖战跨年vlog
 
-> 来源：今日头条热榜 · 排名：第 18 位 · 热度：4896071 · 更新：2027-01-02T13:31:26+08:00
+> 来源：微博热搜 · 排名：第 18 位 · 热度：271842 · 分类：综艺 · 更新：2027-01-02T20:35:55+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“中国大使点明美企图重演洗衣粉事件”位列第 18 位，公开热度指标为 4896071。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“肖战跨年vlog”位列第 18 位，公开热度指标为 271842，榜单分类为“综艺”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`微博热搜` `实时热搜` `热点资讯` `综艺`
 
 ## 相关热点
 
-- [为什么草原只长草不长树呢？为什么会出现这种情况？](yun-chou-wei-wo.md)
-- [咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】](shen-mou-yuan-lv.md)
-- [伊朗称摧毁以色列国防部建筑](ming-cha-qiu-hao.md)
-- [詹姆斯背传恩比德暴扣](jian-wei-zhi-zhu.md)
+- [伊朗称将给敌人永生难忘的教训](yun-chou-wei-wo.md)
+- [如何评价综艺《喜人奇妙夜 3》第4期（下）？](shen-mou-yuan-lv.md)
+- [喂！靓女，愣着干嘛接着写啊！！！！！](ming-cha-qiu-hao.md)
+- [女子怀孕36周做一大桌菜 老公夸厉害](jian-wei-zhi-zhu.md)
 
 ## 站内推荐
 
-- [我有一个超能力，按住这本书，我的声音就会变成字](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [替奶蛙唐的人【鬼畜星探】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [以媒称评估认为伊朗最高领袖遇袭身亡](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [穆杰塔巴](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [南大碎尸案死者母亲靠干活疲劳入睡](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [冬天给电车充电是个体力活](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [杨阳洋脖子上好多草莓印](http://www.play.hengshemaoyi.cn/kongbu/3483820.htm)
-- [狼队选手试训名单](http://www.movie.hkepx.cn/xiju/3408565.htm)
-- [车厘子为啥变难吃了](http://www.play.hengshemaoyi.cn/kongbu/9358766.htm)
-- [微醺的姐 自信的超 憋笑的妹](http://www.movie.hkepx.cn/movie/6761076.htm)
-- [【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】](http://www.movie.hkepx.cn/movie/4354942.htm)
-- [韩国人在海底捞0元吃番茄锅](http://www.play.hengshemaoyi.cn/kongbu/7691913.htm)
-- [羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？](http://www.daogukj.com/zxhxffqk/)
-- [怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？](http://www.play.hengshemaoyi.cn/kongbu/0581403.htm)
-- [比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？](http://www.play.hengshemaoyi.cn/xiju/8368894.htm)
-- [我有一个超能力，可以身体互换90秒](http://www.movie.hkepx.cn/movie/3724589.htm)
-- [贾玲 如果把我换成马丽呢](http://www.movie.hkepx.cn/movie/4073082.htm)
-- [咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】](http://www.movie.hkepx.cn/movie/7225991.htm)
-- [以媒称评估认为伊朗最高领袖遇袭身亡](http://www.movie.hkepx.cn/movie/5475557.htm)
-- [张艺凡不知情唱了5分钟的歌](http://www.play.hengshemaoyi.cn/xiju/1901702.htm)
-- [【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】](http://www.daogukj.com/1487547)
-- [美以再袭伊朗有何图谋](http://www.daogukj.com/sqqsfnyh/)
-- [贝儿 张家齐](http://www.movie.hkepx.cn/movie/3969864.htm)
-- [《真正の信息位》](http://www.daogukj.com/iqmqrbhp/)
-- [当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】](http://www.play.hengshemaoyi.cn/xiju/8313158.htm)
-- [刘耀文被中医说有出息](http://www.movie.hkepx.cn/xiju/9816658.htm)
-- [直击美以对伊朗联合军事行动](http://www.daogukj.com/3514427)
-- [【独家】《凡人修仙传之慕兰之战》第31集【总第207集】](http://www.movie.hkepx.cn/movie/5821299.htm)
-- [特朗普：对伊军事打击远未结束](http://www.movie.hkepx.cn/movie/7016997.htm)
-- [本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？](http://www.daogukj.com/klgjmmqw/)
-- [如何评价追光最新水浒题材动画电影《林冲：风雪山神庙》？](http://www.play.hengshemaoyi.cn/kongbu/2965446.htm)
-- [为什么我看鲁提辖拳打镇关西会觉得后者罪不至死？](http://www.daogukj.com/8554716)
-- [曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，具体情况如何？若属实对伊朗及战事走势会有怎样的影响？](http://www.daogukj.com/4018030)
-- [美以打击伊朗 AI硬件股暗盘市场跳水](http://www.play.hengshemaoyi.cn/xiju/7007818.htm)
-- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](http://www.daogukj.com/7787398)
-- [日本三大经济团体拟3月访华](http://www.play.hengshemaoyi.cn/xiju/3303937.htm)
-- [南大碎尸案靠谱线索有哪些?](http://www.play.hengshemaoyi.cn/xiju/6811831.htm)
-- [车主出国后去世机场停车费用上万](http://www.play.hengshemaoyi.cn/kongbu/5731979.htm)
-- [国补退出后部分手机降价千元](http://www.play.hengshemaoyi.cn/kongbu/8531788.htm)
-- [美国以色列再袭伊朗 为何是现在](http://www.play.hengshemaoyi.cn/xiju/3940464.htm)
-- [爸爸去哪儿杨阳洋官宣恋情](http://www.play.hengshemaoyi.cn/xiju/5367021.htm)
-- [英伟达26全年跌超27%，市值较峰值蒸发2.6万亿美元，今年它还能重回全美市值第一科技巨头的巅峰吗？](http://www.movie.hkepx.cn/xiju/7619002.htm)
-- [伊朗发动猛烈反击](http://www.play.hengshemaoyi.cn/xiju/7491703.htm)
-- [如何看待王钰栋将以先租后买形式加盟中日德兰？](http://www.movie.hkepx.cn/xiju/9433984.htm)
-- [AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？](http://www.play.hengshemaoyi.cn/xiju/8043846.htm)
-- [【纪录片】守护解放西·传承季 第7集 非典型迷局](http://www.play.hengshemaoyi.cn/kongbu/5790640.htm)
-- [直击美以重启伊朗战争最新进展](http://www.play.hengshemaoyi.cn/kongbu/2929388.htm)
-- [沙梨滞销 老君山每天蒸2000斤送游客](http://www.play.hengshemaoyi.cn/xiju/2191121.htm)
-- [迎新文旅热力全开](http://www.play.hengshemaoyi.cn/kongbu/3389194.htm)
-- [伊朗最高领袖地堡遭袭](http://www.daogukj.com/2463480)
-- [我有一个超能力，按住这本书，我的声音就会变成字](http://www.movie.hkepx.cn/xiju/2416068.htm)
-- [很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？](http://www.daogukj.com/4620332)
-- [“战争又开始了”](http://www.movie.hkepx.cn/movie/5413853.htm)
-- [跨年夜1.5万一晚的酒店都被订光了](http://www.play.hengshemaoyi.cn/kongbu/3114909.htm)
-- [伊朗最高国家安全委员会副秘书身亡](http://www.movie.hkepx.cn/movie/3357497.htm)
-- [俄罗斯民众不畏严寒观看中国烟花](http://www.daogukj.com/aagwkkjr/)
+- [新年启新程 开篇先清朗](http://www.play.hengshemaoyi.cn/kongbu/3483820.htm)
+- [冷空气后接着又一股冷空气](http://www.movie.hkepx.cn/xiju/3408565.htm)
+- [【独家】《凡人修仙传之慕兰之战》第31集【总第207集】](http://www.play.hengshemaoyi.cn/kongbu/9358766.htm)
+- [当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】](http://www.movie.hkepx.cn/movie/6761076.htm)
+- [🐔替宗主"你干嘛"的坤🐔【鬼畜星探】](http://www.movie.hkepx.cn/movie/4354942.htm)
+- [美顺与长生](http://www.play.hengshemaoyi.cn/kongbu/7691913.htm)
+- [在伊华人梦中被爆炸惊醒不敢出门](http://www.daogukj.com/zxhxffqk/)
+- [南大碎尸案](http://www.play.hengshemaoyi.cn/kongbu/0581403.htm)
+- [绫濑遥杰西结婚](http://www.play.hengshemaoyi.cn/xiju/8368894.htm)
+- [雨果说现在国乒只王楚钦一人高一档](http://www.movie.hkepx.cn/movie/3724589.htm)
+- [《真正の信息位》](http://www.movie.hkepx.cn/movie/4073082.htm)
+- [如何评价综艺《喜人奇妙夜 3》第4期（下）？](http://www.movie.hkepx.cn/movie/7225991.htm)
+- [《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】](http://www.movie.hkepx.cn/movie/5475557.htm)
+- [一部温暖又治愈的美国佳作，故事或许是假的，但这份热爱是真的](http://www.play.hengshemaoyi.cn/xiju/1901702.htm)
+- [美国众议员称将于 1 月 3 日提交针对特朗普的弹劾条款，特朗普被弹劾的可能性有多大？](http://www.daogukj.com/1487547)
+- [钟薛高回归雪糕降至6.9元](http://www.daogukj.com/sqqsfnyh/)
+- [南大碎尸案嫌疑人已招供？公安局回应](http://www.movie.hkepx.cn/movie/3969864.htm)
+- [摄影师拍到罕见场景「一只蜜獾独自挑战两只老虎」，蜜獾为何敢于挑战老虎？它的战斗力究竟怎么样？](http://www.daogukj.com/iqmqrbhp/)
+- [除了「水开了」，汉语中还有哪些极具画面感的日常表达？](http://www.play.hengshemaoyi.cn/xiju/8313158.htm)
+- [吴宜泽 孙怡](http://www.movie.hkepx.cn/xiju/9816658.htm)
+- [大革新！《植物娘大战僵尸》正式版2.0宣传片！](http://www.daogukj.com/3514427)
+- [手机国补退出后，部分机型降价千元，如何看待这一现象?](http://www.movie.hkepx.cn/movie/5821299.htm)
+- [赵一鸣门店420万营业额能剩多少](http://www.movie.hkepx.cn/movie/7016997.htm)
+- [周鸿祎：英伟达在中国的垄断线被打破](http://www.daogukj.com/klgjmmqw/)
+- [伊朗第一副总统发表声明](http://www.play.hengshemaoyi.cn/kongbu/2965446.htm)
+- [曝伊朗武装部队总参谋部副部长身亡](http://www.daogukj.com/8554716)
+- [博主用AI视频「复活」因与母亲吵架而自杀的孩子向其道歉，这种做法合适吗？AI创作的伦理边界应如何划定？](http://www.daogukj.com/4018030)
+- [伊朗革命卫队总司令瓦希迪发声](http://www.play.hengshemaoyi.cn/xiju/7007818.htm)
+- [以方消息称伊朗最高领袖穆杰塔巴已遇袭身亡，伊朗军方却称在其领导下打击敌人，具体情况如何？](http://www.daogukj.com/7787398)
+- [伊朗革命卫队总司令通过伊媒发声](http://www.play.hengshemaoyi.cn/xiju/3303937.htm)
+- [伊朗将进行毁灭性回击](http://www.play.hengshemaoyi.cn/xiju/6811831.htm)
+- [多架次飞阿联酋航班挂出“7700”代码](http://www.play.hengshemaoyi.cn/kongbu/5731979.htm)
+- [【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】](http://www.play.hengshemaoyi.cn/kongbu/8531788.htm)
+- [知情人士：美国传话伊朗不要报复](http://www.play.hengshemaoyi.cn/xiju/3940464.htm)
+- [杨阳洋脖子上好多草莓印](http://www.play.hengshemaoyi.cn/xiju/5367021.htm)
+- [D社曝朴宝英孔明恋爱](http://www.movie.hkepx.cn/xiju/7619002.htm)
+- [我有一个超能力，按住这本书，我的声音就会变成字](http://www.play.hengshemaoyi.cn/xiju/7491703.htm)
+- [行星的定义中的最后一条“清空了轨道附近的其他小天体”是什么意思？](http://www.movie.hkepx.cn/xiju/9433984.htm)
+- [冬天给电车充电是个体力活](http://www.play.hengshemaoyi.cn/xiju/8043846.htm)
+- [法国和德国谁对谁的伤害比较大？](http://www.play.hengshemaoyi.cn/kongbu/5790640.htm)
+- [伊朗发布反击视频 导弹飞向美以目标](http://www.play.hengshemaoyi.cn/kongbu/2929388.htm)
+- [《原神》过场动画-「于此击落神明」](http://www.play.hengshemaoyi.cn/xiju/2191121.htm)
+- [人间烟火里的温情 千万奋斗者的奉献](http://www.play.hengshemaoyi.cn/kongbu/3389194.htm)
+- [郭富城二女儿拒绝一直被镜头聚焦](http://www.daogukj.com/2463480)
+- [曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？](http://www.movie.hkepx.cn/xiju/2416068.htm)
+- [挪威司机拒载中国游客撂话我说了算](http://www.daogukj.com/4620332)
+- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.movie.hkepx.cn/movie/5413853.htm)
+- [《千万别报恩》「开番了!可灵原创动画大赛」](http://www.play.hengshemaoyi.cn/kongbu/3114909.htm)
+- [龙芯3B6600首次公开](http://www.movie.hkepx.cn/movie/3357497.htm)
+- [伊朗最高领袖社媒账号再次更新动态](http://www.daogukj.com/aagwkkjr/)
 
 </details>
 
 ## 原始来源
 
-- [中国大使点明美企图重演洗衣粉事件](https://www.toutiao.com/trending/7725430593525219347/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725430593525219347%22%2C%22hot_board_impr_id%22%3A%22202701021331221FB2CD55FE1D759497F0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [肖战跨年vlog](https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%B7%A8%E5%B9%B4vlog)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 7d0a0449f03754c1b784 -->
+<!-- content-fingerprint: 6ac453808a2c1d8349c6 -->
