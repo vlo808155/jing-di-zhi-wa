@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 法国和德国谁对谁的伤害比较大？
+# 傅首尔发了减重四十斤的千张蔬菜卷
 
-> 来源：知乎热榜 · 排名：第 19 位 · 热度：55 万热度 · 分类：问答 · 更新：2027-01-02T20:35:55+08:00
+> 来源：微博热搜 · 排名：第 19 位 · 热度：99282 · 分类：艺人 · 更新：2027-01-03T02:41:29+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“法国和德国谁对谁的伤害比较大？”位列第 19 位，公开热度指标为 55 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“傅首尔发了减重四十斤的千张蔬菜卷”位列第 19 位，公开热度指标为 99282，榜单分类为“艺人”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：纵观历史，法国和德国都没少伤害对方，那么问题来了，它俩谁对谁伤害比较大？
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`微博热搜` `实时热搜` `热点资讯` `艺人`
 
 ## 相关热点
 
-- [【纪录片】守护解放西·传承季 第7集 非典型迷局](gui-fu-shen-gong.md)
-- [伊朗革命卫队总司令瓦希迪发声](jin-shang-tian-hua.md)
-- [冬天给电车充电是个体力活](hua-long-dian-jing.md)
-- [伊朗前科学技术部长身亡](miao-bi-sheng-hua.md)
+- [伊朗最高领袖社媒账号再次更新动态](gui-fu-shen-gong.md)
+- [安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？](jin-shang-tian-hua.md)
+- [♠️史上最牢 VS 史上最强♠️如何用隐者之紫击败天堂制造【AI整活放映厅】](hua-long-dian-jing.md)
+- [美以袭击造成伊朗161人死亡](miao-bi-sheng-hua.md)
 
 ## 站内推荐
 
-- [知情人士：美国传话伊朗不要报复](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
-- [美以真正图谋是什么](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
-- [多架次飞阿联酋航班挂出“7700”代码](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
-- [伊朗将进行毁灭性回击](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
-- [行星的定义中的最后一条“清空了轨道附近的其他小天体”是什么意思？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
+- [特朗普：伊朗最高领袖已经身亡](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
+- [若穆杰塔巴被证实身亡 伊朗会怎么做](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
+- [在伊华人：被爆炸声惊醒 现在不敢出门](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
+- [南京公安刑侦局回应南大碎尸案](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
+- [猫之茗作者遇袭行凶理由](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [美以袭击已致伊朗97死389伤](http://www.movie.hkepx.cn/movie/3926125.htm)
-- [南大碎尸案嫌疑人已招供？警方回应](http://www.daogukj.com/jbrqqhbh/)
-- [伊朗第一副总统发表声明](http://www.daogukj.com/6283106)
-- [除了「水开了」，汉语中还有哪些极具画面感的日常表达？](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
-- [安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？](http://www.daogukj.com/tfcvjhpk/)
+- [【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】](http://www.movie.hkepx.cn/movie/3926125.htm)
+- [南大碎尸案被害人家属被送医治疗](http://www.daogukj.com/jbrqqhbh/)
+- [曝马丁Somi恋情](http://www.daogukj.com/6283106)
+- [知名刑侦博主没药花园称南大碎尸案嫌疑人已交代，证据还在落实，南京刑侦局称「正在办」，哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/3501535.htm)
+- [除了「水开了」，汉语中还有哪些极具画面感的日常表达？](http://www.daogukj.com/tfcvjhpk/)
 - [【独家】《凡人修仙传之慕兰之战》第31集【总第207集】](http://www.daogukj.com/4841868)
-- [英媒称伊朗最高领袖未在袭击中身亡](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
-- [元旦消费市场热力全开](http://www.daogukj.com/jehuxdgs/)
-- [女子一口气花1000多买捏捏乐](http://www.movie.hkepx.cn/xiju/1384580.htm)
-- [冷空气后接着又一股冷空气](http://www.daogukj.com/qyeqjnqv/)
-- [我有一个超能力，按住这本书，我的声音就会变成字](http://www.movie.hkepx.cn/movie/7212048.htm)
-- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.movie.hkepx.cn/xiju/5780029.htm)
-- [美媒：重启打击后美国传话伊朗勿报复](http://www.daogukj.com/efezhgld/)
+- [杨阳洋每个月生活费3500](http://www.play.hengshemaoyi.cn/kongbu/6429820.htm)
+- [新场景激活元旦假日消费动能](http://www.daogukj.com/jehuxdgs/)
+- [【纪录片】守护解放西·传承季 第7集 非典型迷局](http://www.movie.hkepx.cn/xiju/1384580.htm)
+- [动物园的狼因长得像哈士奇走红](http://www.daogukj.com/qyeqjnqv/)
+- [《真正の信息位》](http://www.movie.hkepx.cn/movie/7212048.htm)
+- [手机国补退出后，部分机型降价千元，如何看待这一现象?](http://www.movie.hkepx.cn/xiju/5780029.htm)
+- [曝特朗普新年前夜已决定袭击伊朗](http://www.daogukj.com/efezhgld/)
 - [美国众议员称将于 1 月 3 日提交针对特朗普的弹劾条款，特朗普被弹劾的可能性有多大？](http://www.play.hengshemaoyi.cn/kongbu/8328027.htm)
-- [伊朗最高领袖穆杰塔巴生死成谜](http://www.movie.hkepx.cn/xiju/5360773.htm)
+- [2627赛季英超联赛英超第19轮布莱顿 4:2 曼联，如何评价这场比赛？](http://www.movie.hkepx.cn/xiju/5360773.htm)
 - [美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？](http://www.movie.hkepx.cn/movie/9566975.htm)
-- [【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】](http://www.daogukj.com/8649041)
-- [海南一中学校徽用北美洲地图引争议](http://www.daogukj.com/zvuykujr/)
-- [如何评价综艺《喜人奇妙夜 3》第4期（下）？](http://www.daogukj.com/smataala/)
-- [喂！靓女，愣着干嘛接着写啊！！！！！](http://www.daogukj.com/mzqlfhhq/)
-- [张萌许飞带青稚跳无价之姐](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
-- [【纪录片】守护解放西·传承季 第7集 非典型迷局](http://www.movie.hkepx.cn/movie/8042143.htm)
-- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
-- [以媒称伊朗最高领袖已遇袭身亡](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
-- [李艺彤 黄婷婷](http://www.daogukj.com/0313251)
-- [南大碎尸案](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
-- [我怀疑中国人的一些爱好是祖传的](http://www.daogukj.com/btolggbq/)
-- [伊朗革命卫队总司令瓦希迪发声](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
-- [女员工生娃每胎企业奖励6万](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
-- [第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
-- [手机国补退出后，部分机型降价千元，如何看待这一现象?](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
-- [如何看待高中班主任叫班里跑得快的学生帮忙抢食堂干拌面，和学生像朋友一样相处？](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
+- [“姑娘你爸出轨了 为了你我没离婚”](http://www.daogukj.com/8649041)
+- [伊朗外长：相信最高领袖安然无恙](http://www.daogukj.com/zvuykujr/)
+- [陈小春看到应采儿跳舞哭成瘪嘴了](http://www.daogukj.com/smataala/)
+- [长期服用瑞舒伐他汀需牢记这7点](http://www.daogukj.com/mzqlfhhq/)
+- [刘浩存看孟子义演无理取闹的反应](http://www.play.hengshemaoyi.cn/kongbu/8184754.htm)
+- [伊朗最高领袖社媒账号再次更新动态](http://www.movie.hkepx.cn/movie/8042143.htm)
+- [嫉妒是自卑的外化](http://www.play.hengshemaoyi.cn/xiju/7145463.htm)
+- [这几种肉看着不肥 其实脂肪含量超高](http://www.play.hengshemaoyi.cn/kongbu/4548535.htm)
+- [特朗普宣称将继续打击伊朗](http://www.daogukj.com/0313251)
+- [伊朗最高领袖发布战争画面](http://www.play.hengshemaoyi.cn/kongbu/0820222.htm)
+- [伊朗晒出红布遮面的神秘大杀器](http://www.daogukj.com/btolggbq/)
+- [安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？](http://www.play.hengshemaoyi.cn/xiju/2703241.htm)
+- [中国海水直接制氢技术突破意味着什么](http://www.play.hengshemaoyi.cn/xiju/1475778.htm)
+- [🐔替宗主"你干嘛"的坤🐔【鬼畜星探】](http://www.play.hengshemaoyi.cn/xiju/4475779.htm)
+- [南大碎尸案靠谱线索有哪些?](http://www.play.hengshemaoyi.cn/xiju/3969235.htm)
+- [10元一杯鲜榨橙汁竟是从桌下舀的](http://www.play.hengshemaoyi.cn/kongbu/1797022.htm)
 - [新年启新程 开篇先清朗](http://www.movie.hkepx.cn/xiju/9886322.htm)
-- [法医刘良谈被悬赏：大不了一条命给他](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
-- [黑天鹅突袭全球市场](http://www.movie.hkepx.cn/movie/2301491.htm)
-- [《千万别报恩》「开番了!可灵原创动画大赛」](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
-- [中国哪个省市的二次元氛围最浓厚？](http://www.daogukj.com/fownzino/)
-- [肖战跨年vlog](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
-- [行星的定义中的最后一条“清空了轨道附近的其他小天体”是什么意思？](http://www.daogukj.com/7447842)
-- [知情人士：美国传话伊朗不要报复](http://www.daogukj.com/kzpjmnze/)
-- [【时代少年团】《浅炸一下吧！》86：民宿风云](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
-- [中方回应美以再次打击伊朗](http://www.daogukj.com/5391271)
-- [绫濑遥杰西结婚](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
-- [消息人士：伊朗革命卫队司令或已身亡](http://www.daogukj.com/4166842)
-- [伊朗称将给敌人永生难忘的教训](http://www.movie.hkepx.cn/xiju/6638941.htm)
-- [在伊华人梦中被爆炸惊醒不敢出门](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
-- [杨阳洋脖子上好多草莓印](http://www.daogukj.com/jguwcjlw/)
-- [人间烟火里的温情 千万奋斗者的奉献](http://www.movie.hkepx.cn/xiju/6322184.htm)
-- [中东媒体称伊朗最高领袖身亡](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
-- [D社曝朴宝英孔明恋爱](http://www.daogukj.com/5202971)
+- [伊朗国防部副部长在美以袭击中身亡](http://www.play.hengshemaoyi.cn/xiju/1914744.htm)
+- [男子连喝3天酒突发脑溢血](http://www.movie.hkepx.cn/movie/2301491.htm)
+- [第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？](http://www.play.hengshemaoyi.cn/xiju/2353249.htm)
+- [伊朗回应最高领袖遇害说法](http://www.daogukj.com/fownzino/)
+- [动画| 穿越战锤24年，你从克里格一路干成星球总督，你的余生如何度过？](http://www.play.hengshemaoyi.cn/xiju/3652466.htm)
+- [猫之茗作者遇袭行凶理由](http://www.daogukj.com/7447842)
+- [特朗普：伊朗最高领袖已经身亡](http://www.daogukj.com/kzpjmnze/)
+- [有人提出国宴不够吃能不能再要一份，现实中这一操作行得通吗？](http://www.play.hengshemaoyi.cn/kongbu/4160936.htm)
+- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](http://www.daogukj.com/5391271)
+- [韦东奕7年一剑论文差点被AI抢发](http://www.play.hengshemaoyi.cn/xiju/1037193.htm)
+- [伊朗晒红布遮面的神秘杀器](http://www.daogukj.com/4166842)
+- [24岁巴西前锋头部重伤离世](http://www.movie.hkepx.cn/xiju/6638941.htm)
+- [伊朗向以色列发射超30枚弹道导弹](http://www.play.hengshemaoyi.cn/kongbu/4151588.htm)
+- [刁爱华因过度悲伤流产](http://www.daogukj.com/jguwcjlw/)
+- [元旦假期各地冰雪运动热度攀升](http://www.movie.hkepx.cn/xiju/6322184.htm)
+- [特朗普跨年夜把全世界都骗了](http://www.play.hengshemaoyi.cn/xiju/2530472.htm)
+- [特朗普：再袭伊朗规模远超去年](http://www.daogukj.com/5202971)
 
 </details>
 
 ## 原始来源
 
-- [法国和德国谁对谁的伤害比较大？](https://www.zhihu.com/question/1916885449806447545)
+- [傅首尔发了减重四十斤的千张蔬菜卷](https://s.weibo.com/weibo?q=%E5%82%85%E9%A6%96%E5%B0%94%E5%8F%91%E4%BA%86%E5%87%8F%E9%87%8D%E5%9B%9B%E5%8D%81%E6%96%A4%E7%9A%84%E5%8D%83%E5%BC%A0%E8%94%AC%E8%8F%9C%E5%8D%B7)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 655bdc09c0b16a0f7bd4 -->
+<!-- content-fingerprint: 44883c55e46b34210262 -->

@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 假如《复仇者联盟》是一部国产古装剧
+# 王传福向经销商发放近10亿元红包
 
-> 来源：哔哩哔哩热门 · 排名：第 17 位 · 热度：633558 · 分类：影视剪辑 · 更新：2027-01-02T20:35:55+08:00
+> 来源：今日头条热榜 · 排名：第 17 位 · 热度：15813662 · 更新：2027-01-03T02:41:29+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“假如《复仇者联盟》是一部国产古装剧”位列第 17 位，公开热度指标为 633558，榜单分类为“影视剪辑”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“王传福向经销商发放近10亿元红包”位列第 17 位，公开热度指标为 15813662。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：江湖相传，天地间有六颗无量舍利，分别掌管天时、虚空、阴阳、神力、心识与魂魄。六珠归一，便可逆转乾坤，改写众生命数。西域魔僧释灭，目睹世间连年战乱、饿殍遍野，竟悟出一套荒唐佛法，欲以六颗舍利修成大日如来神掌，灭尽天下半数生灵，以求世间永享太平。一时间，武林各派惨遭血洗，江湖人人自危。曾令天下邪魔闻风丧胆的「天仇盟」，早已名存实亡。然而，此时的释灭已身怀五颗舍利。而最后一颗舍利，竟与一名盟中故人的性命相连。取珠则人亡，留珠则天下危矣。唐门门主唐天豪与武林盟主史长风能否放下昔日恩怨，重聚天下奇人异士，共赴这场关
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `影视剪辑`
+`今日头条热榜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [伊朗革命卫队公布反击覆盖范围](gao-zhan-yuan-zhu.md)
-- [肖战跨年vlog](xiong-you-cheng-zhu.md)
-- [伊朗称将给敌人永生难忘的教训](yun-chou-wei-wo.md)
-- [如何评价综艺《喜人奇妙夜 3》第4期（下）？](shen-mou-yuan-lv.md)
+- [网友称演员会与第一个爆剧的角色产生命运共振，有道理吗？这种说法究竟是巧合，还是观众对角色的情感延续？](gao-zhan-yuan-zhu.md)
+- [动画| 穿越战锤24年，你从克里格一路干成星球总督，你的余生如何度过？](xiong-you-cheng-zhu.md)
+- [24岁巴西前锋头部重伤离世](yun-chou-wei-wo.md)
+- [陈小春看到应采儿跳舞哭成瘪嘴了](shen-mou-yuan-lv.md)
 
 ## 站内推荐
 
-- [元旦消费市场热力全开](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qian-jun-wan-ma.md)
-- [赵一鸣门店420万营业额能剩多少](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/san-gu-mao-lu.md)
-- [南大碎尸案](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dong-shi-xiao-pin.md)
-- [南大碎尸案靠谱线索有哪些?](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ji-si-guang-yi.md)
-- [【纪录片】守护解放西·传承季 第7集 非典型迷局](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gui-fu-shen-gong.md)
+- [新场景激活元旦假日消费动能](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qian-jun-wan-ma.md)
+- [孙俪回应邓超油腻](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/san-gu-mao-lu.md)
+- [伊朗最高领袖发布战争画面](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dong-shi-xiao-pin.md)
+- [南大碎尸案嫌疑人已招供？警方回应](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ji-si-guang-yi.md)
+- [伊朗最高领袖社媒账号再次更新动态](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gui-fu-shen-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [曝伊朗武装部队总参谋部副部长身亡](http://www.play.hengshemaoyi.cn/kongbu/1578357.htm)
-- [♠️史上最牢 VS 史上最强♠️如何用隐者之紫击败天堂制造【AI整活放映厅】](http://www.movie.hkepx.cn/xiju/7876471.htm)
-- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.movie.hkepx.cn/xiju/5115238.htm)
-- [美以真正图谋是什么](http://www.movie.hkepx.cn/movie/0606742.htm)
-- [法医刘良谈被悬赏：大不了一条命给他](http://www.play.hengshemaoyi.cn/xiju/7807975.htm)
-- [为什么我看鲁提辖拳打镇关西会觉得后者罪不至死？](http://www.movie.hkepx.cn/xiju/9954551.htm)
-- [英媒称伊朗最高领袖未在袭击中身亡](http://www.movie.hkepx.cn/movie/7533960.htm)
-- [如何评价综艺《喜人奇妙夜 3》第4期（下）？](http://www.movie.hkepx.cn/xiju/8246281.htm)
+- [美以打击伊朗加剧全球能源供应担忧](http://www.play.hengshemaoyi.cn/kongbu/1578357.htm)
+- [怎样看待湖南卫视跨年晚会上，许飞与厉娜同台合唱却分站两端零互动？](http://www.movie.hkepx.cn/xiju/7876471.htm)
+- [手机国补退出后，部分机型降价千元，如何看待这一现象?](http://www.movie.hkepx.cn/xiju/5115238.htm)
+- [若穆杰塔巴被证实身亡 伊朗会怎么做](http://www.movie.hkepx.cn/movie/0606742.htm)
+- [伊朗国防部副部长在美以袭击中身亡](http://www.play.hengshemaoyi.cn/xiju/7807975.htm)
+- [南大碎尸案](http://www.movie.hkepx.cn/xiju/9954551.htm)
+- [杨阳洋每个月生活费3500](http://www.movie.hkepx.cn/movie/7533960.htm)
+- [陈小春看到应采儿跳舞哭成瘪嘴了](http://www.movie.hkepx.cn/xiju/8246281.htm)
 - [美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？](http://www.play.hengshemaoyi.cn/xiju/4160683.htm)
-- [人间烟火里的温情 千万奋斗者的奉献](http://www.movie.hkepx.cn/movie/4035506.htm)
-- [【纪录片】守护解放西·传承季 第7集 非典型迷局](http://www.movie.hkepx.cn/movie/7792290.htm)
+- [元旦假期各地冰雪运动热度攀升](http://www.movie.hkepx.cn/movie/4035506.htm)
+- [伊朗最高领袖社媒账号再次更新动态](http://www.movie.hkepx.cn/movie/7792290.htm)
 - [曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？](http://www.play.hengshemaoyi.cn/kongbu/1158345.htm)
-- [南大碎尸案](http://www.play.hengshemaoyi.cn/xiju/2216098.htm)
-- [D社曝朴宝英孔明恋爱](http://www.daogukj.com/7206749)
-- [女员工生娃每胎企业奖励6万](http://www.daogukj.com/3682471)
-- [中东媒体称伊朗最高领袖身亡](http://www.play.hengshemaoyi.cn/kongbu/5760703.htm)
-- [大革新！《植物娘大战僵尸》正式版2.0宣传片！](http://www.play.hengshemaoyi.cn/xiju/5757022.htm)
-- [郭富城二女儿拒绝一直被镜头聚焦](http://www.play.hengshemaoyi.cn/kongbu/7848326.htm)
+- [伊朗最高领袖发布战争画面](http://www.play.hengshemaoyi.cn/xiju/2216098.htm)
+- [特朗普：再袭伊朗规模远超去年](http://www.daogukj.com/7206749)
+- [中国海水直接制氢技术突破意味着什么](http://www.daogukj.com/3682471)
+- [特朗普跨年夜把全世界都骗了](http://www.play.hengshemaoyi.cn/kongbu/5760703.htm)
+- [【4K 60帧】殿堂级视听盛宴！周深一人分饰多角高燃演绎《Satisfied》【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/xiju/5757022.htm)
+- [赵丽颖香港逛街被偶遇](http://www.play.hengshemaoyi.cn/kongbu/7848326.htm)
 - [为什么草原只长草不长树呢？为什么会出现这种情况？](http://www.movie.hkepx.cn/xiju/6958589.htm)
-- [伊朗宣布进入跨境战争状态](http://www.movie.hkepx.cn/movie/7310674.htm)
+- [韦神新论文因为AI紧急上线](http://www.movie.hkepx.cn/movie/7310674.htm)
 - [新年启新程 开篇先清朗](http://www.play.hengshemaoyi.cn/kongbu/2440700.htm)
-- [海南一中学校徽用北美洲地图引争议](http://www.play.hengshemaoyi.cn/kongbu/6463071.htm)
-- [很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？](http://www.daogukj.com/uiqoxaho/)
+- [伊朗外长：相信最高领袖安然无恙](http://www.play.hengshemaoyi.cn/kongbu/6463071.htm)
+- [王励勤被曝已就任国家乒羽中心主任，消息靠谱吗？若就任属实，他会为我国乒羽带来哪些改变？](http://www.daogukj.com/uiqoxaho/)
 - [挪威司机拒载中国游客撂话我说了算](http://www.movie.hkepx.cn/xiju/9888707.htm)
-- [若穆杰塔巴被证实身亡 伊朗会怎么做](http://www.movie.hkepx.cn/xiju/8080320.htm)
-- [雨果说现在国乒只王楚钦一人高一档](http://www.play.hengshemaoyi.cn/xiju/5503009.htm)
-- [龙芯3B6600首次公开](http://www.play.hengshemaoyi.cn/xiju/8114286.htm)
-- [南大碎尸案嫌疑人已招供？警方回应](http://www.play.hengshemaoyi.cn/xiju/9867402.htm)
-- [张萌许飞带青稚跳无价之姐](http://www.daogukj.com/5414956)
-- [第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？](http://www.movie.hkepx.cn/movie/5135374.htm)
-- [伊朗革命卫队总司令通过伊媒发声](http://www.movie.hkepx.cn/movie/5537104.htm)
+- [南大碎尸案嫌疑人已招供？公安局回应](http://www.movie.hkepx.cn/xiju/8080320.htm)
+- [伊朗最高领袖穆杰塔巴生死成谜](http://www.play.hengshemaoyi.cn/xiju/5503009.htm)
+- [“黄金入睡窗口”出炉](http://www.play.hengshemaoyi.cn/xiju/8114286.htm)
+- [南大碎尸案被害人家属被送医治疗](http://www.play.hengshemaoyi.cn/xiju/9867402.htm)
+- [刘浩存看孟子义演无理取闹的反应](http://www.daogukj.com/5414956)
+- [🐔替宗主"你干嘛"的坤🐔【鬼畜星探】](http://www.movie.hkepx.cn/movie/5135374.htm)
+- [曝朴宝英孔明恋爱](http://www.movie.hkepx.cn/movie/5537104.htm)
 - [一起感受元旦假期活力满满的中国](http://www.daogukj.com/nlpmxiub/)
-- [吴宜泽 孙怡](http://www.daogukj.com/9528136)
-- [伊朗前科学技术部长身亡](http://www.movie.hkepx.cn/xiju/7046583.htm)
-- [美媒：重启打击后美国传话伊朗勿报复](http://www.movie.hkepx.cn/movie/7006918.htm)
-- [在伊华人梦中被爆炸惊醒不敢出门](http://www.play.hengshemaoyi.cn/kongbu/0001475.htm)
-- [南大碎尸案靠谱线索有哪些?](http://www.play.hengshemaoyi.cn/xiju/7201519.htm)
-- [【时代少年团】《浅炸一下吧！》86：民宿风云](http://www.movie.hkepx.cn/xiju/0892442.htm)
-- [摄影师拍到罕见场景「一只蜜獾独自挑战两只老虎」，蜜獾为何敢于挑战老虎？它的战斗力究竟怎么样？](http://www.daogukj.com/vukboudm/)
-- [南大碎尸案嫌疑人已招供？公安局回应](http://www.movie.hkepx.cn/movie/9956763.htm)
-- [【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】](http://www.daogukj.com/6468305)
-- [我怀疑中国人的一些爱好是祖传的](http://www.movie.hkepx.cn/xiju/5050923.htm)
-- [《千万别报恩》「开番了!可灵原创动画大赛」](http://www.play.hengshemaoyi.cn/kongbu/1188761.htm)
-- [伊朗称将给敌人永生难忘的教训](http://www.daogukj.com/gueipuzl/)
-- [美以袭击已致伊朗97死389伤](http://www.daogukj.com/0647494)
-- [伊朗将进行毁灭性回击](http://www.play.hengshemaoyi.cn/xiju/5125908.htm)
-- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](http://www.movie.hkepx.cn/movie/9717231.htm)
-- [冷空气后接着又一股冷空气](http://www.play.hengshemaoyi.cn/kongbu/0333129.htm)
-- [女子一口气花1000多买捏捏乐](http://www.play.hengshemaoyi.cn/xiju/0914168.htm)
-- [伊朗最高领袖穆杰塔巴生死成谜](http://www.daogukj.com/0263464)
+- [《请勿折叠》](http://www.daogukj.com/9528136)
+- [美以袭击造成伊朗161人死亡](http://www.movie.hkepx.cn/xiju/7046583.htm)
+- [曝特朗普新年前夜已决定袭击伊朗](http://www.movie.hkepx.cn/movie/7006918.htm)
+- [伊朗向以色列发射超30枚弹道导弹](http://www.play.hengshemaoyi.cn/kongbu/0001475.htm)
+- [南大碎尸案嫌疑人已招供？警方回应](http://www.play.hengshemaoyi.cn/xiju/7201519.htm)
+- [有人提出国宴不够吃能不能再要一份，现实中这一操作行得通吗？](http://www.movie.hkepx.cn/xiju/0892442.htm)
+- [周鸿祎：英伟达在中国的垄断线被打破](http://www.daogukj.com/vukboudm/)
+- [《千万别报恩》「开番了!可灵原创动画大赛」](http://www.movie.hkepx.cn/movie/9956763.htm)
+- [“姑娘你爸出轨了 为了你我没离婚”](http://www.daogukj.com/6468305)
+- [伊朗晒出红布遮面的神秘大杀器](http://www.movie.hkepx.cn/xiju/5050923.htm)
+- [第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？](http://www.play.hengshemaoyi.cn/kongbu/1188761.htm)
+- [24岁巴西前锋头部重伤离世](http://www.daogukj.com/gueipuzl/)
+- [【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】](http://www.daogukj.com/0647494)
+- [南京公安刑侦局回应南大碎尸案](http://www.play.hengshemaoyi.cn/xiju/5125908.htm)
+- [嫉妒是自卑的外化](http://www.movie.hkepx.cn/movie/9717231.htm)
+- [动物园的狼因长得像哈士奇走红](http://www.play.hengshemaoyi.cn/kongbu/0333129.htm)
+- [【纪录片】守护解放西·传承季 第7集 非典型迷局](http://www.play.hengshemaoyi.cn/xiju/0914168.htm)
+- [2627赛季英超联赛英超第19轮布莱顿 4:2 曼联，如何评价这场比赛？](http://www.daogukj.com/0263464)
 
 </details>
 
 ## 原始来源
 
-- [假如《复仇者联盟》是一部国产古装剧](https://b23.tv/BV1qx2Yz4EZE)
+- [王传福向经销商发放近10亿元红包](https://www.toutiao.com/trending/7725444155925250082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725444155925250082%22%2C%22hot_board_impr_id%22%3A%22202701030241266A1EFD79FB6E3427C537%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: aabb45d7d4cc4ba52b81 -->
+<!-- content-fingerprint: 4bdcab7ca3919bb5e3fd -->
